@@ -14,7 +14,7 @@
 - `assets/videos.js`: `videos.json`을 읽어 유튜브 화면을 채우는 코드
 - `assets/lists.js`: 위 두 코드가 함께 쓰는 도구. 두 파일보다 먼저 불러야 함
 - `assets/photos/`: 화면을 채우는 그림 5장(캐릭터를 실사 배경에 합성함)과 연혁의 배경 사진 2장(`career-`로 시작)
-- `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 대표 앱 화면 그림 3장(WebP)
+- `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 큰 카드에 쓰는 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
@@ -36,7 +36,9 @@
 
 ### 항목의 필드
 
-`apps` 배열에 적은 순서대로 보임. 주소는 모두 `https://`로 시작하는 전체 주소로 적음
+두 곳 모두 최신 업데이트순으로 보이고, 화면의 단추로 출시일순과 이름순으로 바꿀 수 있음. 날짜가 없는 앱은 날짜순에서 맨 뒤에 오고, 날짜가 같으면 이름순임. hossam.kr에서는 정렬한 앞의 세 개가 크게 보이고 나머지는 작은 목록에 들어감. 정렬 규칙을 바꿀 때는 `assets/apps.js`와 블로그의 `_layouts/apps.html`을 함께 고침
+
+주소는 모두 `https://`로 시작하는 전체 주소로 적음
 
 | 필드 | 필수 | 뜻 |
 | --- | --- | --- |
@@ -46,11 +48,10 @@
 | `summary` | 예 | 소개 글. 164자를 넘지 않는 것이 원칙 |
 | `platforms` | 예 | 쓸 수 있는 환경의 배열 |
 | `ai` | 아니요 | AI와 연결하는 방식 |
-| `released`, `updated` | 아니요 | 공개일과 수정일(YYYY-MM-DD) |
+| `released`, `updated` | 아니요 | 공개일과 수정일(YYYY-MM-DD). 정렬에 씀 |
 | `url` | 예 | 앱 소개 페이지 주소 |
 | `image` | 예 | 카드 그림 주소 |
-| `featured` | 아니요 | `true`이면 hossam.kr에서 크게 보임. 세 개까지만 크게 보이고 나머지는 작은 목록에 들어감 |
-| `screen` | `featured`일 때 | 크게 보일 화면 그림 주소 |
+| `screen` | 아니요 | hossam.kr에서 크게 보일 때 쓸 화면 그림 주소. 없으면 `image`를 씀 |
 | `sites` | 아니요 | 보일 사이트의 배열. `"blog"`, `"hossam.kr"` 가운데 적으며, 없으면 두 곳 모두에 보임 |
 
 ### 앱 그림

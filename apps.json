@@ -9,7 +9,6 @@
       "ai": "MCP(PC판)",
       "url": "https://lecture-studio.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-lecture-studio.jpg",
-      "featured": true,
       "screen": "https://hossam.kr/assets/apps/hossam-lecture-studio.webp"
     },
     {
@@ -21,7 +20,6 @@
       "updated": "2026-12-24",
       "url": "https://hpv.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg",
-      "featured": true,
       "screen": "https://hossam.kr/assets/apps/hossam-pdf-viewer.webp"
     },
     {
@@ -34,7 +32,6 @@
       "updated": "2026-12-24",
       "url": "https://hsm.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg",
-      "featured": true,
       "screen": "https://hossam.kr/assets/apps/hossam-site-manager.webp"
     },
     {

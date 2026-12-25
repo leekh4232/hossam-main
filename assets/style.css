@@ -112,6 +112,12 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 
 .apps header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 32px; }
 .apps header p, .apps .lead p { color: var(--mute); }
+.apps header p { margin-right: auto; }
+.sort { display: flex; margin-inline: -12px; } /* 단추 안쪽 여백만큼 내밀어 글자를 본문 끝에 맞춘다 */
+.sort[hidden] { display: none; }
+.sort button { min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--mute); font: 500 15px var(--font); white-space: nowrap; cursor: pointer; text-underline-offset: 8px; }
+.sort button:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.sort [aria-pressed="true"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
 .apps .lead { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px clamp(20px, 2.6vw, 36px); margin-top: clamp(16px, 3vh, 32px); }
 .apps .lead a { display: flex; flex-direction: column; }
 .apps .lead img { border-radius: var(--radius); object-fit: cover; object-position: 0 0; }
@@ -206,7 +212,9 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .ask p { margin-bottom: 0; }
   .apps, .career { align-content: stretch; }
   .apps .wrap { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
-  .apps .lead img { flex: 1; min-height: 0; aspect-ratio: auto; contain: size; } /* 그림 비율이 화면 높이를 밀어내지 않게 한다 */
+  .apps .lead a { container-type: inline-size; }
+  /* 그림 비율이 화면 높이를 밀어내지 않게 하고, 그림 속 앱 이름이 옆으로 잘리지 않게 제 비율보다 높아지지도 않게 한다. */
+  .apps .lead img { flex: 1; min-height: 0; max-height: calc(100cqw * 420 / 800); aspect-ratio: auto; contain: size; }
   /* 영상 두 줄이 한 화면에 들어가도록, 글자와 간격(200px)을 뺀 높이에 맞춰 너비를 줄인다. */
   .clips { justify-self: end; width: 100%; max-width: calc((100svh - var(--bar) - 2 * var(--pad) - 200px) * 16 / 9 + 24px); }
   .last { grid-template-rows: 1fr auto; align-content: stretch; }
@@ -225,6 +233,17 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .rail .step::before { content: ""; width: 10px; height: 10px; border: solid var(--ink); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
   .rail .prev::before { transform: translateY(2px) rotate(225deg); }
   .rail .step:not([href]) { opacity: .3; }
+}
+
+/* 앱 화면이 제 높이로 다 들어가는 창에서는 그림을 줄이지 않고 가운데에 모은다. */
+@media (min-width: 1024px) and (min-height: 860px) {
+  .apps { align-content: center; }
+  .apps .lead img { flex: none; aspect-ratio: 800 / 420; contain: none; }
+}
+
+/* 제목과 정렬 단추를 한 줄에 두고, 자리가 모자란 소개 글을 다음 줄로 내린다. */
+@media (min-width: 800px) and (max-width: 1359px) {
+  .apps header p { order: 1; flex-basis: 100%; }
 }
 
 /* 넓고 낮은 창에서는 그림의 얼굴을 지키면서 글이 화면 안에 들어오게 글 칸을 줄인다. */
@@ -250,8 +269,6 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .split .text, .split .text:first-child { padding: 40px var(--gutter); }
   .posts a { padding-block: 14px; }
   .contact figure { min-height: 56vw; }
-  .apps { align-content: center; }
-  .apps .lead img { flex: none; aspect-ratio: 800 / 420; contain: none; }
 }
 
 /* 큰 모니터에서는 목록 글자도 함께 키운다. */
