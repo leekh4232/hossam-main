@@ -130,8 +130,11 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .career .wrap { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 4fr) minmax(0, 7fr); gap: clamp(16px, 3vh, 32px) var(--gap); }
 .career h2 { grid-column: 1 / -1; }
 .now { display: grid; gap: clamp(12px, 2vh, 20px); }
-.now li { display: flex; flex-direction: column; padding: clamp(18px, 3vh, 32px) clamp(20px, 2.2vw, 32px); background: #fbf7ef; border-radius: var(--radius); }
-.now h3 { margin-top: auto; padding-top: 16px; color: var(--accent); font-size: clamp(23px, 2.1vw, 34px); }
+.now li { display: flex; flex-direction: column; padding: clamp(18px, 3vh, 32px) clamp(20px, 2.2vw, 32px); background: #22302c center / cover; color: #fff; border-radius: var(--radius); }
+/* 사진 위의 흰 글이 읽히도록 어둡게 덮는다. 글이 모인 아래쪽을 더 어둡게 한다. */
+.now .itwill { background-image: linear-gradient(rgb(20 30 26 / .6), rgb(20 30 26 / .86)), url("photos/career-itwill.webp"); }
+.now .megastudy { background-image: linear-gradient(rgb(20 30 26 / .66), rgb(20 30 26 / .88)), url("photos/career-megastudy.webp"); }
+.now h3 { margin-top: auto; padding-top: 16px; font-size: clamp(23px, 2.1vw, 34px); }
 .now .role { margin-top: 6px; }
 .past { display: grid; }
 .past li { display: grid; grid-template-columns: 5.9em minmax(10.8em, 5fr) minmax(0, 7fr) auto; align-content: center; align-items: baseline; gap: 2px 12px; padding: 5px 0; border-top: 1px solid var(--rule); font-size: 16px; line-height: 1.5; }

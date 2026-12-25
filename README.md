@@ -9,7 +9,7 @@
 - `apps.json`: 이 사이트와 블로그가 함께 읽는 앱 목록
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
 - `assets/apps.js`: `apps.json`을 읽어 앱 화면과 앱 개수를 채우는 코드
-- `assets/photos/`: 화면을 채우는 그림 5장. 캐릭터를 실사 배경에 합성함
+- `assets/photos/`: 화면을 채우는 그림 5장(캐릭터를 실사 배경에 합성함)과 연혁의 배경 사진 2장(`career-`로 시작)
 - `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 대표 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
@@ -56,6 +56,11 @@
 - 저장 위치: `assets/apps/`
 
 ## 그림 출처
+
+연혁의 배경 사진은 무료 사진(CC0 1.0)이며 해당 학원의 실제 모습이 아님
+
+- `career-itwill.webp`: Jakub Pawelec, [강당 좌석](https://wordpress.org/photos/photo/43645e3739/)
+- `career-megastudy.webp`: Markus Spiske, [Code on computer monitor](https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg)
 
 앱 그림은 직접 만든 앱의 실제 화면임
 
