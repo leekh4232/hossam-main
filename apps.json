@@ -184,6 +184,17 @@
       "image": "https://hossam.kr/assets/apps/hossam-idea-board.jpg"
     },
     {
+      "name": "Hossam Android Drive",
+      "tagline": "안드로이드 파일을 Finder에서",
+      "summary": "안드로이드 휴대폰과 태블릿을 USB로 꽂으면 그 안의 파일을 맥 Finder에서 바로 넣고 가져오고 지우는 앱. 케이블이 빠져도 남은 파일을 이어서 보내며, 명령줄과 MCP로 AI도 다룸",
+      "platforms": ["macOS"],
+      "ai": "MCP",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://had.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-android-drive.jpg"
+    },
+    {
       "name": "운세서가",
       "tagline": "옛글을 펼쳐 읽는 곳",
       "summary": "사주풀이, 토정비결, 꿈풀이, 궁합, 택일, 만세력을 한곳에서 보는 무료 웹 서비스로, 『주공해몽』과 『동국세시기』는 원문과 우리말 옮김을 함께 보여 줌. 이름과 생년월일시는 서버로 보내지 않고, 이용 자료에 동의한 경우에만 사주 여덟 글자와 성별을 모음",
