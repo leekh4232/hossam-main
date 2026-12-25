@@ -93,10 +93,10 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .work h3 { font-size: 22px; }
 .work article p { margin: 8px 0 4px; color: var(--mute); }
 
-.groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px var(--gap); margin-top: clamp(20px, 8vh - 32px, 72px); }
+.groups { display: grid; grid-template-columns: minmax(0, 7fr) repeat(2, minmax(0, 5fr)); gap: 40px clamp(24px, 3vw, 64px); margin-top: clamp(20px, 8vh - 32px, 72px); }
 .subjects h3 { font-size: 22px; color: var(--accent); }
 .subjects dl { margin-top: clamp(8px, 1.6vh, 20px); }
-.subjects dl div { padding: clamp(8px, 5vh - 24px, 28px) 0; border-top: 1px solid var(--rule); }
+.subjects dl div { padding: clamp(5px, 5vh - 27px, 28px) 0; border-top: 1px solid var(--rule); }
 .subjects dt { font-weight: 600; font-size: 20px; line-height: 1.4; }
 .subjects dd { margin: 2px 0 0; color: var(--mute); font-size: 16px; line-height: 1.55; }
 
@@ -179,6 +179,11 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .work { grid-template-rows: minmax(0, 1fr) auto; align-content: stretch; }
   .work figure { height: auto; min-height: 220px; position: relative; }
   .work img { position: absolute; inset: 0; }
+  /* 과목이 많은 칸이 낮은 화면에서 넘치지 않게 상담 안내를 제목 옆에 둔다. */
+  .subjects .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 32px; }
+  .groups { grid-area: 2 / 1 / auto / -1; }
+  .ask { grid-area: 1 / 2; display: flex; align-items: center; justify-content: flex-end; gap: 24px; margin-top: 0; }
+  .ask p { margin-bottom: 0; }
   .apps, .career { align-content: stretch; }
   .apps .wrap { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   .apps .lead img { aspect-ratio: auto; contain: size; } /* 그림 비율이 화면 높이를 밀어내지 않게 한다 */
