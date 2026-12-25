@@ -187,12 +187,12 @@
       "image": "https://hossam.kr/assets/apps/hossam-idea-board.jpg"
     },
     {
-      "name": "토정비결",
-      "tagline": "쉽게 풀어 쓴 한 해의 글",
-      "summary": "생년월일과 보고 싶은 해를 넣으면 144괘에서 내 괘를 찾아 한 해의 총운과 음력 열두 달의 글을 쉬운 풀이로 보여 주는 무료 웹 서비스로, 이름과 생년월일은 서버로 보내지 않고 쓰는 브라우저 안에서만 다룸",
+      "name": "운세서가",
+      "tagline": "옛글을 펼쳐 읽는 곳",
+      "summary": "사주풀이, 토정비결, 꿈풀이, 궁합, 택일, 만세력을 한곳에서 보는 무료 웹 서비스로, 『주공해몽』과 『동국세시기』는 원문과 우리말 옮김을 함께 보여 줌. 이름과 생년월일시는 서버로 보내지 않고, 이용 자료에 동의한 경우에만 사주 여덟 글자와 성별을 모음",
       "platforms": ["Web"],
       "released": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://unse.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/tojeong.jpg",
       "sites": ["blog"]
