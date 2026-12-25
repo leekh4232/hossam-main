@@ -245,6 +245,10 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 @media (min-width: 800px) and (max-width: 1359px) {
   .apps header p { order: 1; flex-basis: 100%; }
 }
+/* 낮은 창에서는 그 한 줄만큼 그림이 납작해지므로 소개 글을 뺀다. */
+@media (min-width: 1024px) and (max-width: 1359px) and (max-height: 760px) {
+  .apps header p { display: none; }
+}
 
 /* 넓고 낮은 창에서는 그림의 얼굴을 지키면서 글이 화면 안에 들어오게 글 칸을 줄인다. */
 @media (min-width: 1024px) and (min-height: 640px) and (min-aspect-ratio: 5/2) {
