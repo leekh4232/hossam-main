@@ -40,7 +40,7 @@ time, .year { font-variant-numeric: tabular-nums; }
 .menu { display: none; }
 .menu summary { display: flex; align-items: center; min-height: 44px; padding: 0 4px 0 12px; list-style: none; cursor: pointer; font-weight: 600; font-size: 16px; }
 .menu summary::-webkit-details-marker { display: none; }
-.menu nav { position: absolute; inset: 100% 0 auto; padding: 8px var(--gutter) 24px; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.menu nav { position: absolute; inset: 100% 0 auto; max-height: calc(100svh - var(--bar)); overflow-y: auto; padding: 8px var(--gutter) 24px; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .menu nav a { display: block; padding: 15px 0; border-top: 1px solid var(--rule); font-size: 19px; font-weight: 600; }
 .menu nav a:first-child { border-top: 0; }
 
@@ -112,8 +112,8 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .apps header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 32px; }
 .apps header p, .apps .lead p { color: var(--mute); }
 .apps .lead { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px clamp(20px, 2.6vw, 36px); margin-top: clamp(16px, 3vh, 32px); }
-.apps .lead a { display: grid; grid-template-rows: minmax(0, 1fr) auto auto; }
-.apps .lead img { height: 100%; border-radius: var(--radius); object-fit: cover; object-position: 0 0; }
+.apps .lead a { display: flex; flex-direction: column; }
+.apps .lead img { border-radius: var(--radius); object-fit: cover; object-position: 0 0; }
 .apps .lead h3 { margin-top: 10px; font-size: 20px; }
 .apps .lead a:hover h3, .rest a:hover b, .posts a:hover h3 { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 .rest { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: clamp(20px, 2.2vw, 32px); margin-top: clamp(12px, 3vh, 32px); }
@@ -133,7 +133,7 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .now h3 { margin-top: auto; padding-top: 16px; color: var(--accent); font-size: clamp(23px, 2.1vw, 34px); }
 .now .role { margin-top: 6px; }
 .past { display: grid; }
-.past li { display: grid; grid-template-columns: 5.9em minmax(0, 5fr) minmax(0, 7fr) auto; align-content: center; align-items: baseline; gap: 2px 12px; padding: 5px 0; border-top: 1px solid var(--rule); font-size: 16px; line-height: 1.5; }
+.past li { display: grid; grid-template-columns: 5.9em minmax(10.8em, 5fr) minmax(0, 7fr) auto; align-content: center; align-items: baseline; gap: 2px 12px; padding: 5px 0; border-top: 1px solid var(--rule); font-size: 16px; line-height: 1.5; }
 .past li:last-child { border-bottom: 1px solid var(--rule); }
 .past h3 { font-size: 18px; line-height: 1.4; letter-spacing: -.02em; }
 .past .year, .past p { color: var(--mute); }
@@ -193,7 +193,7 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .ask p { margin-bottom: 0; }
   .apps, .career { align-content: stretch; }
   .apps .wrap { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
-  .apps .lead img { aspect-ratio: auto; contain: size; } /* 그림 비율이 화면 높이를 밀어내지 않게 한다 */
+  .apps .lead img { flex: 1; min-height: 0; aspect-ratio: auto; contain: size; } /* 그림 비율이 화면 높이를 밀어내지 않게 한다 */
   .last { grid-template-rows: 1fr auto; align-content: stretch; }
 
   .steps [data-step].on { transition-delay: calc(var(--i) * 45ms); }
@@ -210,6 +210,26 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .rail .step::before { content: ""; width: 10px; height: 10px; border: solid var(--ink); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
   .rail .prev::before { transform: translateY(2px) rotate(225deg); }
   .rail .step:not([href]) { opacity: .3; }
+}
+
+/* 넓고 낮은 창에서는 그림의 얼굴을 지키면서 글이 화면 안에 들어오게 글 칸을 줄인다. */
+@media (min-width: 1024px) and (min-height: 640px) and (min-aspect-ratio: 5/2) {
+  .work { padding-bottom: 12px; }
+  .work figure { min-height: 22.9vw; }
+  .work .wrap { grid-template-columns: 19fr 21fr 12fr 12fr; padding-top: 20px; }
+}
+
+/* 세로로 든 큰 태블릿에서는 반쪽 칸이 좁아 귀가 잘리므로 그림과 글을 위아래로 놓는다. */
+@media (min-width: 1024px) and (min-height: 640px) and (max-aspect-ratio: 5/6) {
+  .split { grid-template: minmax(0, 1fr) auto / minmax(0, 1fr); }
+  .split figure { order: -1; }
+  .hero { grid-template-rows: auto minmax(0, 1fr); }
+  .hero figure { order: 0; }
+  .split .text, .split .text:first-child { padding: 40px var(--gutter); }
+  .posts a { padding-block: 14px; }
+  .contact figure { min-height: 56vw; }
+  .apps { align-content: center; }
+  .apps .lead img { flex: none; aspect-ratio: 800 / 420; contain: none; }
 }
 
 /* 큰 모니터에서는 목록 글자도 함께 키운다. */
@@ -256,4 +276,12 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 @media (max-width: 640px) and (min-height: 640px) {
   .hero { grid-template-rows: auto minmax(max(200px, 42vw), 1fr); min-height: calc(100svh - var(--bar)); }
   .hero figure { height: auto; max-height: none; }
+}
+/* 가로로 든 휴대폰에서는 그림을 화면 높이에 맞춰 왼쪽이나 오른쪽에 붙여 두고 글만 스크롤한다. */
+@media (max-width: 1023px) and (max-height: 500px) and (orientation: landscape) {
+  .split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split figure { position: sticky; top: var(--bar); order: 0; min-height: 0; height: calc(100svh - var(--bar)); }
+  .split .text, .split .text:first-child { padding-block: 24px; }
+  .hero .text > p { margin: 12px 0 20px; }
+  .records { grid-template-columns: minmax(0, 1fr); }
 }

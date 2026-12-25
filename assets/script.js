@@ -32,15 +32,13 @@
     idle = setTimeout(() => { goal = null; }, 150);
   };
   const go = dir => e => {
-    const to = (goal ?? current) + dir;
-    if (!screens[to]) return e.preventDefault();
-    goal = to;
-    point(e.currentTarget, screens[to]); // 마우스로 누르면 링크의 기본 동작이 옮긴다
-    settle();
-    if (e.detail) return;
-    // 키보드로 누르면 기본 이동이 화살표에서 초점을 빼앗아 다음 입력이 사라지므로 직접 옮긴다.
+    // 링크의 기본 이동은 화살표에서 초점을 빼앗아 다음 키 입력이 사라지므로 직접 옮긴다.
     e.preventDefault();
-    history.pushState(null, "", e.currentTarget.href);
+    const to = (goal ?? current) + dir;
+    if (!screens[to]) return;
+    goal = to;
+    settle();
+    history.pushState(null, "", "#" + screens[to].id);
     screens[to].scrollIntoView();
   };
   prev.addEventListener("click", go(-1));
@@ -68,6 +66,13 @@
       moved = 0;
     }, 100);
   }, { passive: true });
+
+  // Safari는 scroll-snap-stop 때문에 Home과 End를 눌러도 한 화면만 가므로 직접 옮긴다.
+  addEventListener("keydown", e => {
+    if (!paged.matches || (e.key !== "Home" && e.key !== "End")) return;
+    e.preventDefault();
+    screens.at(e.key === "Home" ? 0 : -1).scrollIntoView();
+  });
 
   // 안쪽 요소의 등장. 한 화면씩 넘길 때는 화면 단위로 나타나고, 완전히 벗어나면 되감아 다시 올 때 또 나타난다.
   // 이어서 스크롤되는 크기에서는 요소마다 한 번만 나타난다. 처음 보이는 화면은 깜빡이지 않게 그대로 둔다.
@@ -106,7 +111,8 @@
   // 휴대폰 메뉴는 고르거나 바깥을 누르거나 Esc를 누르면 닫힌다.
   const menu = document.querySelector(".menu");
   menu.addEventListener("click", e => { if (e.target.closest("a")) menu.open = false; });
-  document.addEventListener("click", e => { if (!menu.contains(e.target)) menu.open = false; });
+  // Safari는 링크나 단추가 아닌 곳을 두드리면 click을 보내지 않는다.
+  document.addEventListener("pointerdown", e => { if (!menu.contains(e.target)) menu.open = false; });
   document.addEventListener("keydown", e => {
     if (e.key !== "Escape" || !menu.open) return;
     menu.open = false;
