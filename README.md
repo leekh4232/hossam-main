@@ -4,11 +4,15 @@
 
 ## 파일 구성
 
-- `index.html`: 여덟 화면으로 된 본문
+- `index.html`: 아홉 화면으로 된 본문
 - `404.html`: 없는 주소로 들어왔을 때의 안내
 - `apps.json`: 이 사이트와 블로그가 함께 읽는 앱 목록
+- `videos.json`: 유튜브 화면에 보이는 최신 영상 4개. 자동으로 갱신하므로 직접 고치지 않음
+- `.github/workflows/videos.yml`, `.github/scripts/update_videos.py`: `videos.json`을 갱신하는 예약 작업
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
 - `assets/apps.js`: `apps.json`을 읽어 앱 화면과 앱 개수를 채우는 코드
+- `assets/videos.js`: `videos.json`을 읽어 유튜브 화면을 채우는 코드
+- `assets/lists.js`: 위 두 코드가 함께 쓰는 도구. 두 파일보다 먼저 불러야 함
 - `assets/photos/`: 화면을 채우는 그림 5장(캐릭터를 실사 배경에 합성함)과 연혁의 배경 사진 2장(`career-`로 시작)
 - `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 대표 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
@@ -54,6 +58,15 @@
 - 카드 그림(`image`): 1600x840
 - 화면 그림(`screen`): 800x420
 - 저장 위치: `assets/apps/`
+
+## 최신 영상 갱신
+
+GitHub Actions가 3시간마다 [호쌤코딩클럽](https://www.youtube.com/@hossam-codingclub) 채널의 공개 피드를 읽음. 최신 영상 4개의 번호, 제목, 올린 때(한국 시각)가 달라졌을 때만 `videos.json`을 `main`에 커밋하고 배포를 요청함
+
+- 바로 갱신: 저장소의 Actions 탭에서 「최신 영상 갱신」의 Run workflow 실행
+- 갱신 실패: 피드를 세 번 읽어도 안 되거나 내용이 이상하면 앞선 목록을 그대로 두고 실패로 표시
+- 썸네일: 유튜브의 그림 주소를 바로 쓰며 저장소에는 두지 않음
+- 예약 중지: 저장소에 60일 동안 활동이 없으면 GitHub가 예약 실행을 끔. Actions 탭의 「최신 영상 갱신」에서 Enable workflow로 다시 켬
 
 ## 그림 출처
 

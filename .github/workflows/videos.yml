@@ -1,0 +1,56 @@
+name: 최신 영상 갱신
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: videos
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: 피드 읽기
+        run: python3 .github/scripts/update_videos.py
+
+      - name: 바뀐 목록 올리기
+        id: push
+        run: |
+          if git diff --quiet -- videos.json; then
+            echo "바뀐 영상 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "유튜브 최신 영상 목록을 갱신함" -- videos.json
+          for try in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          exit 1
+
+      # GITHUB_TOKEN으로 한 push는 Pages 빌드를 일으키지 않으므로 직접 요청한다.
+      - name: 사이트 배포 요청
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for try in 1 2 3; do
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" && exit 0
+            sleep 10
+          done
+          exit 1
