@@ -1,0 +1,201 @@
+{
+  "apps": [
+    {
+      "name": "Hossam Lecture Studio",
+      "tagline": "교안을 강의 영상으로",
+      "status": "준비 중",
+      "summary": "Claude Code·Codex 같은 AI가 교안으로 만든 강의 파일(대본·음성·판서 순서)을 재생하고 자막과 함께 MP4 강의 영상으로 만들며, 교안 보기와 펜 판서, 화면 녹화도 되는 macOS·Windows·Android 앱(Android판의 강의 영상은 PDF만)",
+      "platforms": ["macOS", "Windows", "Android"],
+      "ai": "MCP(PC판)",
+      "url": "https://lecture-studio.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-lecture-studio.jpg",
+      "featured": true,
+      "screen": "https://hossam.kr/assets/apps/hossam-lecture-studio.webp"
+    },
+    {
+      "name": "Hossam PDF Viewer",
+      "tagline": "크롬 PDF 뷰어",
+      "summary": "크롬에서 PDF를 읽고 붙임 메모, 강조, 글 상자, 펜 판서를 더하는 확장 프로그램으로, 메모와 판서는 PDF 표준 주석으로 파일 안에 저장되고 문서는 바깥 서버로 보내지 않으며, 크롬 웹 스토어에서 설치할 수 있음",
+      "platforms": ["Chrome"],
+      "released": "2026-12-19",
+      "updated": "2026-12-24",
+      "url": "https://hpv.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg",
+      "featured": true,
+      "screen": "https://hossam.kr/assets/apps/hossam-pdf-viewer.webp"
+    },
+    {
+      "name": "Hossam Site Manager",
+      "tagline": "로컬 사이트 관리",
+      "summary": "Claude Code나 Codex에 말하면 MCP로 사이트 등록, Apache·PHP 설정, 로그 확인을 대신 맡는, 내 컴퓨터의 HTML, Flask, Express, Hono, PHP 사이트를 창 하나에서 띄우고 HTTPS 인증서까지 발급해 관리하는 프로그램",
+      "platforms": ["macOS", "Windows"],
+      "ai": "MCP",
+      "released": "2026-12-13",
+      "updated": "2026-12-24",
+      "url": "https://hsm.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg",
+      "featured": true,
+      "screen": "https://hossam.kr/assets/apps/hossam-site-manager.webp"
+    },
+    {
+      "name": "Hossam Text2Epub",
+      "tagline": "전자책 변환기",
+      "summary": "Claude Code 같은 AI 에이전트가 명령줄로 원고 정리, EPUB 변환, 완성한 책 점검까지 맡는 전자책 변환기로, txt나 마크다운 원고를 목차, 표지, 글꼴이 담긴 EPUB으로 바꾸는 macOS·Windows 프로그램",
+      "platforms": ["macOS", "Windows"],
+      "ai": "명령줄",
+      "released": "2026-12-10",
+      "updated": "2026-12-23",
+      "url": "https://txt2epub.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/txt2epub.jpg"
+    },
+    {
+      "name": "Hossam OrcaBoard",
+      "tagline": "Orca 봇 작업 현황판",
+      "summary": "Claude·Codex 계정을 화면에서 바로 추가하고, 다시 로그인하거나 삭제할 수 있으며, 계정마다 남은 사용량과 쓰는 컴퓨터를 보여 줍니다. 총괄 팀장 봇이 명령으로 연결된 컴퓨터 봇의 역할·하는 일·지침·모델을 미리 본 뒤 바꿀 수 있습니다.",
+      "platforms": ["Orca"],
+      "ai": "Orca 봇",
+      "released": "2026-12-14",
+      "updated": "2026-12-24",
+      "url": "https://orcaboard.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-orcaboard.jpg"
+    },
+    {
+      "name": "Hossam MD Viewer",
+      "tagline": "크롬 노트북 뷰어",
+      "summary": "Jupyter 노트북과 마크다운 파일을 크롬에서 바로 읽는 확장 프로그램으로, 웹 주소의 .ipynb·.md 문서도 뷰어로 열 수 있음",
+      "platforms": ["Chrome"],
+      "released": "2026-12-07",
+      "updated": "2026-12-23",
+      "url": "https://hmv.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-md-viewer.jpg"
+    },
+    {
+      "name": "Hossam Repo Sync",
+      "tagline": "Git 저장소 일괄 관리",
+      "summary": "Claude Code나 Codex에 MCP로 등록하면 AI가 git 명령 대신 저장소 상태를 보고 동기화하는(강제 push는 안전장치를 둔 이력 초기화에서만 하고 변경 버리기는 없음), 홈 폴더의 Git 저장소를 모두 찾아 한 번에 pull, 커밋, push 하는 macOS·Windows 프로그램",
+      "platforms": ["macOS", "Windows"],
+      "ai": "MCP",
+      "released": "2026-12-08",
+      "updated": "2026-12-23",
+      "url": "https://hrs.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-repo-sync.jpg"
+    },
+    {
+      "name": "Hossam SoriAmp",
+      "tagline": "클래식 음악 플레이어",
+      "summary": "Claude Code나 Codex에 말로 부탁해 재생, 유튜브 받기, 챕터별 곡 나누기, 앨범 태그 맞추기까지 MCP로 맡길 수 있는, Winamp 2.x의 화면과 사용법을 다시 만든 macOS·Windows 음악 플레이어",
+      "platforms": ["macOS", "Windows"],
+      "ai": "MCP",
+      "released": "2026-12-06",
+      "updated": "2026-12-23",
+      "url": "https://soriamp.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/soriamp.jpg"
+    },
+    {
+      "name": "Hossam VSMdir",
+      "tagline": "VS Code 파일 관리자",
+      "summary": "Mdir의 키보드 조작을 VS Code 안으로 옮긴 파일 관리자 확장",
+      "platforms": ["VS Code"],
+      "released": "2026-12-03",
+      "updated": "2026-12-23",
+      "url": "https://hvm.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/vsmdir.jpg"
+    },
+    {
+      "name": "Hossam Firewall",
+      "tagline": "막힌 포트 찾기와 방화벽 관리",
+      "summary": "Claude Code 같은 AI가 JSON 명령으로 막힌 포트의 원인을 찾고 포트를 여닫을 수 있는(바꿀 때마다 사람이 관리자 인증), 맥과 윈도우의 방화벽을 한 화면에서 보고 관리하는 macOS·Windows 프로그램",
+      "platforms": ["macOS", "Windows"],
+      "ai": "명령줄",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://hfw.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-firewall.jpg"
+    },
+    {
+      "name": "Hossam App Manager",
+      "tagline": "휴대용 앱 실행기",
+      "summary": "Claude Code·Claude 데스크톱·Codex에 말하면 MCP로 등록된 앱을 찾아 열고 새 버전으로 업데이트해 주는, 휴대용 앱을 폴더째 들고 다니며 쓰는 Windows 프로그램",
+      "platforms": ["Windows"],
+      "ai": "MCP",
+      "released": "2026-12-14",
+      "updated": "2026-12-23",
+      "url": "https://ham.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-app-manager.jpg"
+    },
+    {
+      "name": "Hossam NotePDF",
+      "tagline": "노트북 PDF 변환",
+      "summary": "Claude Code 같은 AI 에이전트가 명령줄로 PDF 변환과 필기 영역 추가를 맡는 VS Code 확장으로, Jupyter 노트북, 마크다운, HTML을 우클릭 한 번으로 PDF로 바꿀 수도 있음",
+      "platforms": ["VS Code"],
+      "ai": "명령줄",
+      "released": "2026-05-21",
+      "updated": "2026-12-23",
+      "url": "https://hnp.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/notepdf.jpg"
+    },
+    {
+      "name": "Hossam Open with Slidev for Ops",
+      "tagline": "옵시디언 슬라이드",
+      "summary": "옵시디언 노트를 Slidev 슬라이드로 바꿔 노트 옆에 띄우고 HTML·PDF·Markdown으로 내보내는 옵시디언 플러그인으로, 그림 넣기, 노트 링크, 콜아웃 같은 옵시디언 문법을 원본을 고치지 않고 바꿔 보여 주며 내장 테마 32종을 고를 수 있음",
+      "platforms": ["Obsidian"],
+      "released": "2026-12-15",
+      "updated": "2026-12-23",
+      "url": "https://leekh4232.github.io/hossam-open-with-slidev-for-ops/",
+      "image": "https://hossam.kr/assets/apps/open-with-slidev-obsidian.jpg"
+    },
+    {
+      "name": "Hossam Open with Slidev for VSCode",
+      "tagline": "마크다운 슬라이드",
+      "summary": "VS Code에서 마크다운 파일을 우클릭해 Slidev 슬라이드로 바로 열고 HTML·PDF·PPTX로 내보내며, 같은 Wi-Fi의 태블릿으로 함께 넘겨 보는 발표까지 하는 확장. AI로 만들 때는 Hossam Open with Slidev for AI를 따로 설치함",
+      "platforms": ["VS Code"],
+      "released": "2026-10-22",
+      "updated": "2026-12-24",
+      "url": "https://open-with-slidev.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/open-with-slidev.jpg"
+    },
+    {
+      "name": "Hossam Open with Slidev for AI",
+      "tagline": "AI 앱에서 쓰는 슬라이드",
+      "summary": "Claude·ChatGPT 데스크톱 앱, Claude Code, Codex에서 말로 시키면 마크다운 슬라이드를 Slidev로 띄우고 HTML·PDF·PPTX로 내보내는 플러그인으로, VS Code나 Node.js 없이 명령 한 줄로 설치함(Windows는 등록 미확인)",
+      "platforms": ["macOS", "Windows"],
+      "ai": "플러그인",
+      "released": "2026-12-23",
+      "updated": "2026-12-24",
+      "url": "https://leekh4232.github.io/hossam-open-with-slidev-for-ai/",
+      "image": "https://hossam.kr/assets/apps/open-with-slidev-for-ai.jpg"
+    },
+    {
+      "name": "Hossam Notebook Theme",
+      "tagline": "노트북 마크다운 테마",
+      "summary": "VS Code에서 Jupyter 노트북의 마크다운 셀을 Hossam MD Viewer와 같은 Indigo 테마(제목 색 막대, 색 상자 인용, 평평한 표)로 보여 주는 확장으로, 코드 셀과 편집기 색은 쓰던 테마 그대로 둠",
+      "platforms": ["VS Code"],
+      "released": "2026-12-21",
+      "updated": "2026-12-23",
+      "url": "https://leekh4232.github.io/hossam-ipynb-theme/",
+      "image": "https://hossam.kr/assets/apps/hossam-notebook-theme.jpg"
+    },
+    {
+      "name": "Hossam Idea Board",
+      "tagline": "묻고 답하며 채우는 생각 보드",
+      "summary": "Claude Code나 Codex로 묻는 AI에게 답하면 생각이 포스트잇 보드와 끝없이 하위로 쌓는 마인드맵으로 정리되고, 보이는 모양 그대로 HTML·PNG·PDF로 내보내며, 대화마다 고른 폴더에 MD 파일로 남아 문서·슬라이드·프롬프트로 이어지는 macOS·Windows 프로그램",
+      "platforms": ["macOS", "Windows"],
+      "ai": "Claude Code·Codex",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://hib.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-idea-board.jpg"
+    },
+    {
+      "name": "토정비결",
+      "tagline": "쉽게 풀어 쓴 한 해의 글",
+      "summary": "생년월일과 보고 싶은 해를 넣으면 144괘에서 내 괘를 찾아 한 해의 총운과 음력 열두 달의 글을 쉬운 풀이로 보여 주는 무료 웹 서비스로, 이름과 생년월일은 서버로 보내지 않고 쓰는 브라우저 안에서만 다룸",
+      "platforms": ["Web"],
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://unse.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/tojeong.jpg",
+      "sites": ["blog"]
+    }
+  ]
+}
