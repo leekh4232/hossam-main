@@ -6,9 +6,11 @@
 
 - `index.html`: 여덟 화면으로 된 본문
 - `404.html`: 없는 주소로 들어왔을 때의 안내
+- `apps.json`: 이 사이트와 블로그가 함께 읽는 앱 목록
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
+- `assets/apps.js`: `apps.json`을 읽어 앱 화면과 앱 개수를 채우는 코드
 - `assets/photos/`: 화면을 채우는 그림 5장. 캐릭터를 실사 배경에 합성함
-- `assets/apps/`: 대표 앱 그림 3장
+- `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 대표 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
@@ -24,8 +26,34 @@
 
 ## 앱 추가와 삭제
 
-- 앱 목록: `index.html`의 `id="apps"` 구획
-- 앱 개수: `index.html`의 「열일곱 가지」 네 곳(설명 문구 2, 본문 2)
+`apps.json` 한 곳만 고쳐 push하면 hossam.kr의 앱 화면과 [블로그의 앱 목록](https://blog.hossam.kr/apps/)에 함께 반영됨. 본문의 앱 개수도 목록에서 세어 채우므로 `index.html`은 고치지 않음
+
+반영까지는 GitHub Pages 배포에 보통 1~2분, 앞서 저장된 사본이 남아 있으면 최대 10분쯤 더 걸림. 그 뒤 화면을 새로 열면 보임
+
+### 항목의 필드
+
+`apps` 배열에 적은 순서대로 보임. 주소는 모두 `https://`로 시작하는 전체 주소로 적음
+
+| 필드 | 필수 | 뜻 |
+| --- | --- | --- |
+| `name` | 예 | 앱 이름. hossam.kr에서는 앞의 「Hossam 」을 빼고 보임 |
+| `tagline` | 예 | 이름 아래의 짧은 부제 |
+| `status` | 아니요 | 「준비 중」 같은 상태. 부제 뒤 괄호 안에 보임 |
+| `summary` | 예 | 소개 글. 164자를 넘지 않는 것이 원칙 |
+| `platforms` | 예 | 쓸 수 있는 환경의 배열 |
+| `ai` | 아니요 | AI와 연결하는 방식 |
+| `released`, `updated` | 아니요 | 공개일과 수정일(YYYY-MM-DD) |
+| `url` | 예 | 앱 소개 페이지 주소 |
+| `image` | 예 | 카드 그림 주소 |
+| `featured` | 아니요 | `true`이면 hossam.kr에서 크게 보임. 세 개까지만 크게 보이고 나머지는 작은 목록에 들어감 |
+| `screen` | `featured`일 때 | 크게 보일 화면 그림 주소 |
+| `sites` | 아니요 | 보일 사이트의 배열. `"blog"`, `"hossam.kr"` 가운데 적으며, 없으면 두 곳 모두에 보임 |
+
+### 앱 그림
+
+- 카드 그림(`image`): 1600x840
+- 화면 그림(`screen`): 800x420
+- 저장 위치: `assets/apps/`
 
 ## 그림 출처
 
