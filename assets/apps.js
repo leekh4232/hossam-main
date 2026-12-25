@@ -63,12 +63,25 @@
     notice.insertAdjacentHTML("afterend", notice.textContent);
   };
 
+  // 휴대폰에서는 목록이 들어오며 앱 화면의 높이가 달라진다. 이미 그 아래를 보고 있으면 늘거나 준 만큼 스크롤을 옮겨
+  // 보던 자리를 지킨다. Safari에는 이 일을 하는 overflow-anchor가 없으므로 직접 하고, 다른 브라우저와 겹치지 않게 잠시 끈다.
+  const steady = change => value => {
+    const root = document.documentElement, below = section.nextElementSibling;
+    const top = below.getBoundingClientRect().top;
+    if (top > innerHeight / 2) return change(value);
+    root.style.overflowAnchor = "none";
+    change(value);
+    const moved = below.getBoundingClientRect().top - top;
+    if (moved) scrollBy({ top: moved, behavior: "instant" });
+    requestAnimationFrame(() => { root.style.overflowAnchor = ""; });
+  };
+
   fetch("apps.json", { cache: "no-cache", signal: AbortSignal.timeout(10000) })
     .then(res => {
       if (!res.ok) throw new Error(`apps.json ${res.status}`);
       return res.json();
     })
-    .then(draw)
-    .catch(fail)
+    .then(steady(draw))
+    .catch(steady(fail))
     .finally(() => { section.ariaBusy = null; });
 })();
