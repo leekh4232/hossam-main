@@ -78,6 +78,12 @@ figure { overflow: hidden; }
 .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 0; }
 .split figure { position: relative; min-height: 480px; }
 .split img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+/* 가로나 세로가 잘려도 얼굴이 남는 위치. 그림을 바꾸면 이 값도 맞춘다. */
+.hero img { object-position: 80% 12%; }
+.news img { object-position: 52% 3%; }
+.about img { object-position: 65% 37%; }
+.contact img { object-position: 75% 7%; }
+.contact figure { min-height: max(480px, 27.5vw); } /* 넓은 창에서도 머리끝부터 턱까지 들어가는 높이 */
 .split .text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: var(--pad) var(--edge) var(--pad) var(--gap); }
 .split .text:first-child { padding-inline: var(--edge) var(--gap); }
 .split .text > p { max-width: 27em; font-size: 19px; line-height: 1.75; }
@@ -87,7 +93,7 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 
 .work { padding-top: 0; }
 .work figure { height: 46vw; }
-.work img { height: 100%; object-fit: cover; object-position: 50% 60%; }
+.work img { height: 100%; object-fit: cover; object-position: 54% 21%; }
 .work .wrap { display: grid; grid-template-columns: 5fr 4fr 3fr 3fr; gap: 32px clamp(24px, 3vw, 48px); padding-top: 40px; }
 .work h2 { font-size: clamp(28px, 2.3vw, 38px); }
 .work h3 { font-size: 22px; }
@@ -176,8 +182,9 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .screen { display: grid; align-content: center; min-height: calc(100svh - var(--bar)); scroll-snap-align: start; scroll-snap-stop: always; }
   .split.screen { align-content: stretch; }
   .split figure { min-height: 0; }
+  .contact figure { min-height: 27.5vw; }
   .work { grid-template-rows: minmax(0, 1fr) auto; align-content: stretch; }
-  .work figure { height: auto; min-height: 220px; position: relative; }
+  .work figure { height: auto; min-height: 22.5vw; position: relative; } /* 머리끝부터 턱까지 들어가는 높이 */
   .work img { position: absolute; inset: 0; }
   /* 과목이 많은 칸이 낮은 화면에서 넘치지 않게 상담 안내를 제목 옆에 둔다. */
   .subjects .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 32px; }
@@ -247,6 +254,6 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 }
 /* 세로로 든 휴대폰의 첫 화면은 글과 사진이 화면 하나를 채운다. */
 @media (max-width: 640px) and (min-height: 640px) {
-  .hero { grid-template-rows: auto minmax(200px, 1fr); min-height: calc(100svh - var(--bar)); }
+  .hero { grid-template-rows: auto minmax(max(200px, 42vw), 1fr); min-height: calc(100svh - var(--bar)); }
   .hero figure { height: auto; max-height: none; }
 }

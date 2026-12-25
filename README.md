@@ -7,22 +7,20 @@
 - `index.html`: 여덟 화면으로 된 본문
 - `404.html`: 없는 주소로 들어왔을 때의 안내
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
-- `assets/photos/`: 화면을 채우는 사진 5장
+- `assets/photos/`: 화면을 채우는 그림 5장. 캐릭터를 실사 배경에 합성함
 - `assets/apps/`: 대표 앱 그림 3장
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630)
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
 
-## 사진 교체
+## 그림 교체
 
-같은 이름의 파일로 덮어쓰면 됨. HTML과 CSS는 고치지 않아도 됨
+`assets/photos/`에 같은 이름의 파일로 덮어씀. 칸에 맞춰 가장자리가 잘리므로 얼굴 위치가 달라지면 함께 맞춰야 함
 
-- 강의 사진: `assets/photos/teaching.webp`, 가로형 2560x1440 권장
-- 얼굴 사진: `assets/photos/about.webp`, 2000x2000 권장
-- 형식: WebP. 변환 예시는 `cwebp -q 80 -metadata none 원본.jpg -o about.webp`
-- 구도: 칸에 맞춰 가장자리가 잘리므로 얼굴은 가운데 배치
-- 위치 정보: 위 예시의 `-metadata none`으로 촬영 위치 등 사진 속 정보 제거
-- 출처: 교체한 뒤 아래 표에서 해당 줄 수정
+- 크기: `index.html`에서 해당 그림의 `width`, `height`, `alt` 수정
+- 위치: `assets/style.css`에서 해당 그림의 `object-position` 수정
+- 형식: WebP. 변환 예시는 `cwebp -q 88 -metadata none 원본.png -o hero.webp`
+- 위치 정보: 위 예시의 `-metadata none`으로 촬영 위치 등 파일 속 정보 제거
 
 ## 앱 추가와 삭제
 
@@ -31,15 +29,7 @@
 
 ## 사진 출처와 라이선스
 
-모두 CC0 1.0이며 크기와 비율에 맞게 잘라 씀
-
-| 파일 | 만든 이 | 출처 |
-|---|---|---|
-| `hero.webp`, `og.jpg` | Breather | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_conference_room_(Unsplash).jpg) |
-| `teaching.webp` | Jakub Pawelec | [WordPress Photo Directory](https://wordpress.org/photos/photo/43645e3739/) |
-| `content.webp` | JESHOOTS.COM | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg) |
-| `about.webp` | freddie marriage | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg) |
-| `contact.webp` | Breather | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg) |
+`assets/og.jpg`는 Breather의 [White conference room](https://commons.wikimedia.org/wiki/File:White_conference_room_(Unsplash).jpg)을 잘라 쓴 것이며 CC0 1.0임
 
 앱 그림은 직접 만든 앱의 실제 화면임
 
