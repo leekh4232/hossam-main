@@ -9,7 +9,7 @@
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
 - `assets/photos/`: 화면을 채우는 그림 5장. 캐릭터를 실사 배경에 합성함
 - `assets/apps/`: 대표 앱 그림 3장
-- `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630)
+- `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
 
@@ -27,9 +27,7 @@
 - 앱 목록: `index.html`의 `id="apps"` 구획
 - 앱 개수: `index.html`의 「열일곱 가지」 네 곳(설명 문구 2, 본문 2)
 
-## 사진 출처와 라이선스
-
-`assets/og.jpg`는 Breather의 [White conference room](https://commons.wikimedia.org/wiki/File:White_conference_room_(Unsplash).jpg)을 잘라 쓴 것이며 CC0 1.0임
+## 그림 출처
 
 앱 그림은 직접 만든 앱의 실제 화면임
 
