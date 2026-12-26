@@ -233,12 +233,19 @@ hafs pull DCIM/Camera ~/Desktop</code></pre>
     <h2>처음 한 번의 준비</h2>
     <p class="lead">단계마다 그림을 보며 따라 하려면 <a href="manual.html">사용법</a>을 열어 주세요.</p>
     <ol>
-      <li><h3>앱 옮기기</h3><p>내려받은 압축 파일을 풀어 앱을 맥의 응용 프로그램 폴더로 옮깁니다.</p></li>
-      <li><h3>앱 처음 열기</h3>
-        <p>Apple 개발자 인증서로 서명하지 않았고 공증도 받지 않은 앱이라 처음에는 macOS가 막습니다. 한 번 열어 본 뒤 시스템 설정의 「개인정보 보호 및 보안」에서 아래로 내려가 「그래도 열기」를 누르고, 다시 뜨는 경고에서도 「그래도 열기」를 눌러 주세요. 맥의 로그인 암호를 물을 수 있습니다.</p>
+      <li><h3>앱 설치</h3>
+        <p><a href="https://brew.sh/">Homebrew</a>로 설치하는 방법을 권합니다. Homebrew가 없으면 터미널에서 아래 명령으로 먼저 설치하고, 끝에 나오는 「Next steps」의 명령까지 실행합니다.</p>
+        <pre><code>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</code></pre>
+        <p>이어서 아래 두 명령을 차례로 실행합니다. 둘째 명령은 Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 풉니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요. 앱이 쓰는 adb도 함께 설치됩니다.</p>
+        <pre><code>brew install --cask leekh4232/tap/hossam-android-drive
+xattr -dr com.apple.quarantine "/Applications/Hossam Android Drive.app"</code></pre>
+        <p>직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+        <p>직접 받으려면 <a href="https://github.com/leekh4232/hossam-android-drive/releases/latest">최신 릴리스</a>의 압축 파일을 풀어 앱을 맥의 응용 프로그램 폴더로 옮깁니다.</p></li>
+      <li><h3>직접 받은 앱 처음 열기</h3>
+        <p>Homebrew로 설치하고 1번의 명령까지 실행했다면 앱을 바로 열면 됩니다. Apple 개발자 인증서로 서명하지 않았고 공증도 받지 않은 앱이라 처음에는 macOS가 막습니다. 한 번 열어 본 뒤 시스템 설정의 「개인정보 보호 및 보안」에서 아래로 내려가 「그래도 열기」를 누르고, 다시 뜨는 경고에서도 「그래도 열기」를 눌러 주세요. 맥의 로그인 암호를 물을 수 있습니다.</p>
         <p>「그래도 열기」는 앱을 열어 본 뒤 약 1시간 동안 보입니다. Apple은 확인되지 않은 앱을 여는 일이 위험할 수 있다고 안내합니다. 이 페이지에서 연결한 GitHub에서 받은 앱인지 확인해 주세요. <a href="https://support.apple.com/ko-kr/102445">Apple의 안내 보기</a></p></li>
       <li><h3>adb 설치</h3>
-        <p>adb는 맥과 안드로이드 기기를 잇는 Google의 도구이며 앱에 들어 있지 않습니다. <a href="https://brew.sh">Homebrew</a>가 있으면 터미널에서 아래 명령으로 설치합니다.</p>
+        <p>adb는 맥과 안드로이드 기기를 잇는 Google의 도구이며 앱에 들어 있지 않습니다. 앱을 Homebrew로 설치했다면 이미 있으니 건너뜁니다. 앱만 직접 받았다면 터미널에서 아래 명령으로 설치합니다.</p>
         <pre><code>brew install --cask android-platform-tools</code></pre>
         <p>Homebrew를 쓰지 않으면 <a href="https://developer.android.com/tools/releases/platform-tools">SDK Platform-Tools</a>를 받아 푼 <code>platform-tools</code> 폴더를 앱 옆에 둡니다.</p></li>
       <li><h3>개발자 옵션 켜기</h3><p>기기 설정의 「휴대전화 정보」나 「태블릿 정보」(소프트웨어 정보)에서 「빌드 번호」를 7번 누릅니다. 메뉴 이름은 기기마다 조금 다릅니다.</p></li>
@@ -246,6 +253,10 @@ hafs pull DCIM/Camera ~/Desktop</code></pre>
       <li><h3>이 컴퓨터 허용</h3><p>데이터 전송이 되는 케이블로 맥에 꽂고, 기기에 뜬 질문에서 「허용」을 누릅니다. 본인 컴퓨터에서만 허용해 주세요.</p></li>
     </ol>
     <div class="after">
+      <div>
+        <h3>업데이트와 삭제</h3>
+        <p>새 버전은 앱을 끝낸 뒤 <code>brew update</code>와 <code>brew upgrade --cask hossam-android-drive</code> 명령을 차례로 실행해 받습니다. 업데이트한 앱을 맥이 다시 막으면 <code>xattr</code> 명령을 한 번 더 실행합니다. 지울 때는 「로그인할 때 열기」를 켜 두었다면 먼저 끄고, 앱을 끝낸 뒤 <code>brew uninstall --cask hossam-android-drive</code> 명령을 실행합니다.</p>
+      </div>
       <div>
         <h3>다 쓴 뒤의 정리</h3>
         <p>앱이나 메뉴 막대에서 「꺼내기」를 누르고 케이블을 뽑은 뒤, 기기의 개발자 옵션에서 <strong>USB 디버깅을 꺼 주세요.</strong> 허용한 컴퓨터는 기기의 파일과 설정을 다룰 수 있습니다. 다음에 쓸 때 다시 켜면 됩니다.</p>
