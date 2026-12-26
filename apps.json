@@ -105,7 +105,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "명령줄",
       "released": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://hfw.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-firewall.jpg"
     },
@@ -127,7 +127,7 @@
       "platforms": ["VS Code"],
       "ai": "명령줄",
       "released": "2026-05-21",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://hnp.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/notepdf.jpg"
     },
@@ -168,7 +168,7 @@
       "summary": "VS Code에서 Jupyter 노트북의 마크다운 셀을 Hossam MD Viewer와 같은 Indigo 테마(제목 색 막대, 색 상자 인용, 평평한 표)로 보여 주는 확장으로, 코드 셀과 편집기 색은 쓰던 테마 그대로 둠",
       "platforms": ["VS Code"],
       "released": "2026-12-21",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://leekh4232.github.io/hossam-ipynb-theme/",
       "image": "https://hossam.kr/assets/apps/hossam-notebook-theme.jpg"
     },
