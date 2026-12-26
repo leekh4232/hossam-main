@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hossam Lecture Studio: 교안을 강의 영상으로 만드는 앱</title>
-<meta name="description" content="AI가 교안을 읽고 대본, 음성, 판서 순서를 만들면 앱이 그대로 재생하고 MP4 강의 영상으로 만듭니다. 문서 보기, 펜 판서, 화면 녹화도 함께 되는 Windows, macOS, Android 태블릿용 앱입니다.">
+<meta name="description" content="AI가 교안을 읽고 쓴 대본을 확인하면 앱이 음성을 더해 강의로 묶고 MP4 영상으로 만듭니다. 문서 보기, 펜 판서, 화면 녹화도 함께 되는 Windows, macOS, Android 태블릿용 앱입니다.">
 <link rel="canonical" href="https://hossam.kr/apps/hossam-lecture-studio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="Hossam Lecture Studio">
-<meta property="og:description" content="AI가 대본, 음성, 판서 순서를 만들고, 앱이 재생하고 강의 영상으로 만듭니다.">
+<meta property="og:description" content="AI가 쓴 대본을 확인하면, 앱이 음성을 더해 강의 영상으로 만듭니다.">
 <meta property="og:url" content="https://hossam.kr/apps/hossam-lecture-studio/">
 <meta property="og:image" content="https://hossam.kr/apps/hossam-lecture-studio/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -46,7 +46,7 @@
       <div class="intro">
         <h1>교안을 강의 영상으로<br>만드는 앱</h1>
         <div>
-          <p class="lead">AI가 교안을 읽고 대본, 음성, 판서 순서를 만듭니다. Hossam Lecture Studio는 그것을 그대로 재생하고 MP4 강의 영상으로 만듭니다.</p>
+          <p class="lead">AI가 교안을 읽고 대본과 판서 순서를 씁니다. 선생님이 확인하면 Hossam Lecture Studio가 음성을 더해 강의로 묶고 MP4 영상으로 만듭니다.</p>
           <p class="soon"><strong>설치 파일 준비 중</strong> 첫 배포 전이라 아직 받을 수 없습니다. 소스 코드는 <a href="https://github.com/leekh4232/hossam-lecture-studio">GitHub</a>에 공개되어 있습니다. <a href="manual.html">그림으로 보는 사용법</a>은 미리 볼 수 있습니다.</p>
         </div>
       </div>
@@ -93,7 +93,7 @@
   <section class="roles" id="roles">
     <div class="wrap">
       <h2>AI와 앱의 역할</h2>
-      <p class="lead">앱 안에는 AI가 들어 있지 않습니다. 대본과 음성은 평소 쓰시는 AI로 만들고, 앱은 그 결과를 정확히 화면과 영상으로 옮깁니다.</p>
+      <p class="lead">대본은 평소 쓰시는 AI로 만듭니다. PC판에서 대본을 확인해 승인하고, 직접 녹음하거나 컴퓨터가 읽게 해 강의로 묶습니다. 두 판 모두 그 강의를 화면과 영상으로 옮깁니다.</p>
       <ol class="steps">
         <li class="you">
           <p class="who">선생님</p>
@@ -102,24 +102,26 @@
         </li>
         <li class="ai">
           <p class="who">AI</p>
-          <h3>강의 파일 만들기</h3>
+          <h3>강의 초안 쓰기</h3>
           <ul>
             <li>장면마다의 대본</li>
-            <li>대본을 읽은 음성</li>
-            <li>어느 글에 언제 밑줄을 그을지 정한 판서 순서</li>
+            <li>대본의 근거와 확인이 필요한 문장 표시</li>
+            <li>어느 말에서 어느 글에 밑줄을 그을지 정한 판서 순서</li>
           </ul>
         </li>
         <li class="app">
           <p class="who">Hossam Lecture Studio</p>
-          <h3>재생과 영상 만들기</h3>
+          <h3>강의와 영상 만들기</h3>
           <ul>
+            <li>대본 확인과 승인을 돕는 화면</li>
+            <li>음성 만들기와 강의로 묶기(PC판)</li>
             <li>강의 파일의 오류 검사</li>
             <li>음성에 맞춘 쪽 넘김, 판서, 자막</li>
             <li>MP4 영상과 SRT 자막 저장</li>
           </ul>
         </li>
       </ol>
-      <p class="fine">강의 파일은 교안, 음성, 순서를 적은 <code>lesson.json</code>을 한 폴더에 담은 것입니다. 형식은 <a href="https://github.com/leekh4232/hossam-lecture-studio/blob/main/docs/LESSON.md">공개 문서</a>에 있어 어떤 AI로도 만들 수 있습니다.</p>
+      <p class="fine">강의 파일은 교안, 음성, 순서를 적은 <code>lesson.json</code>을 한 폴더에 담은 것입니다. 형식은 <a href="https://github.com/leekh4232/hossam-lecture-studio/blob/main/docs/LESSON.md">공개 문서</a>에 있어 음성까지 든 강의 파일을 AI가 바로 만들게 할 수도 있습니다.</p>
     </div>
   </section>
 
@@ -191,6 +193,9 @@
         <thead><tr><th scope="col">기능</th><th scope="col">PC판</th><th scope="col">Android판</th></tr></thead>
         <tbody>
           <tr><th scope="row">강의 파일 재생과 영상 만들기</th><td>됨</td><td>됨(Slidev md 제외)</td></tr>
+          <tr><th scope="row">대본 확인과 승인</th><td>됨</td><td>됨</td></tr>
+          <tr><th scope="row">대본 녹음, 컴퓨터로 음성 만들기, 강의로 묶기</th><td>됨</td><td>없음</td></tr>
+          <tr><th scope="row">강의의 자동 점검</th><td>됨</td><td>없음</td></tr>
           <tr><th scope="row">PDF, md, ipynb, html 보기와 판서</th><td>됨</td><td>됨</td></tr>
           <tr><th scope="row">Slidev 슬라이드</th><td>md, 빌드한 html</td><td>빌드한 html</td></tr>
           <tr><th scope="row">화면 녹화</th><td>됨</td><td>됨</td></tr>
@@ -207,13 +212,14 @@
       <div>
         <h2>확인 상태</h2>
         <p class="lead">첫 배포를 준비하는 0.1.0입니다. 확인하지 않은 것도 그대로 적었습니다.</p>
-        <p class="fine">2026년 12월 25일 기준입니다.</p>
+        <p class="fine">2026년 12월 26일 기준입니다.</p>
       </div>
       <dl class="rows">
         <div><dt>강의 영상(macOS)</dt><dd>PDF, Slidev, html, md, ipynb 강의로 영상을 만들어 화면을 확인했습니다.</dd></div>
-        <div><dt>Windows</dt><dd>자동 빌드만 통과했습니다. 앱을 실제로 돌려 확인하지 않았습니다.</dd></div>
+        <div><dt>Windows</dt><dd>자동 빌드만 통과했습니다. 실제 Windows 컴퓨터에서는 확인하지 않았습니다.</dd></div>
         <div><dt>Android</dt><dd>에뮬레이터에서만 PDF 판서와 저장, 문서 열기, 녹화 저장, 강의의 재생과 영상 만들기(PDF, 빌드한 Slidev, html, md, ipynb)를 확인했습니다. 실제 태블릿과 S펜, 녹화와 강의의 실제 소리는 확인하지 않았습니다.</dd></div>
-        <div><dt>PC판의 녹화와 방송</dt><dd>새 앱에서는 아직 확인하지 않았습니다.</dd></div>
+        <div><dt>컴퓨터로 음성 만들기</dt><dd>macOS에서 준비된 목소리로 만들어 강의까지 묶는 것을 확인했습니다. Windows에서는 확인하지 않았습니다.</dd></div>
+        <div><dt>PC판의 녹화와 방송</dt><dd>녹화는 macOS에서 시험용 화면과 소리로만 해 보았습니다. 실제 화면과 마이크의 녹화, 다른 기기로 보는 방송은 확인하지 않았습니다.</dd></div>
         <div><dt>영상의 한계</dt><dd>교안 안의 동영상과 움직이는 효과는 강의 영상에서 움직이지 않습니다.</dd></div>
       </dl>
     </div>

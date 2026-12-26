@@ -39,6 +39,7 @@ figure img { border: 1px solid var(--rule); background: var(--white); }
 .do > li { counter-increment: do; display: grid; grid-template-columns: 2.25rem minmax(0, 4fr) minmax(0, 8fr); gap: 16px 20px; align-items: start; padding-block: 28px; border-top: 1px solid var(--rule); }
 .do > li::before { content: counter(do); width: 2.25rem; height: 2.25rem; background: var(--ink); }
 .do .say { padding-top: 4px; padding-right: 20px; }
+.do pre { margin: 0; padding: 14px 18px; background: var(--ink); color: var(--white); white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .done { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 24px clamp(18px, 3vw, 36px) 28px; background: var(--marker); }
 .done p { max-width: 46rem; }
@@ -53,6 +54,6 @@ footer p + p { margin-top: 10px; }
   .bar nav { display: flex; }
   .toc { grid-template-columns: minmax(0, 1fr); }
   .do > li { grid-template-columns: 2.25rem minmax(0, 1fr); }
-  .do figure { grid-column: 1 / -1; }
+  .do figure, .do pre { grid-column: 1 / -1; }
   .do .say { padding-right: 0; }
 }
