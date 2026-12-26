@@ -226,7 +226,7 @@
       </div>
       <div>
         <h3>윈도우</h3><p>64비트 윈도우 10이나 11에서 쓰고, 관리자 권한 없이 설치합니다.</p>
-        <p><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정입니다.</p>
+        <p><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <code>Y</code>를 입력합니다.</p>
         <p><code>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser</code><br><code>Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</code></p>
         <p>이어서 Hossam 앱 목록을 추가하고 앱을 설치합니다. 목록을 받을 때 Git이 필요하며, 이미 있으면 첫 줄은 건너뜁니다. 설치한 앱은 시작 메뉴의 「Scoop Apps」에서 엽니다.</p>
         <p><code>scoop install git</code><br><code>scoop bucket add hossam https://github.com/leekh4232/scoop-bucket</code><br><code>scoop install hossam/hossam-idea-board</code></p>

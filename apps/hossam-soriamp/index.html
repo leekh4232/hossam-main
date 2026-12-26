@@ -240,7 +240,7 @@ xattr -dr com.apple.quarantine "/Applications/Hossam SoriAmp.app"</code><button 
           <h3>Windows 10·11</h3>
           <p class="dim">런타임을 따로 설치하지 않는 포터블 판</p>
           <h4>Scoop으로 설치</h4>
-          <p class="dim"><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정입니다.</p>
+          <p class="dim"><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <code>Y</code>를 입력합니다.</p>
           <div class="cmd"><span>PowerShell</span><code>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</code><button type="button" data-copy aria-label="PowerShell 명령 복사">복사</button></div>
           <p class="dim after">이어서 Hossam 앱 목록을 추가하고 앱을 설치합니다. 목록을 받을 때 Git이 필요하며, 이미 있으면 첫 줄은 건너뜁니다. 설치한 앱은 시작 메뉴의 「Scoop Apps」에서 엽니다.</p>
@@ -248,7 +248,7 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</code><button ty
 scoop bucket add hossam https://github.com/leekh4232/scoop-bucket
 scoop install hossam/hossam-soriamp</code><button type="button" data-copy aria-label="PowerShell 명령 복사">복사</button></div>
           <p class="dim after">직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다. AI(MCP) 등록은 새 앱에서 다시 합니다.</p>
-          <p class="dim after">업데이트할 때는 앱을 완전히 끝내고 <code>scoop update</code>와 <code>scoop update hossam-soriamp</code> 명령을 차례로 실행합니다. 앱 안의 업데이트를 써도 됩니다. 지울 때는 AI(MCP) 등록을 켜 두었다면 먼저 끄고, 앱을 끝낸 뒤 <code>scoop uninstall hossam-soriamp</code> 명령을 실행합니다.</p>
+          <p class="dim after">창을 닫아도 앱은 트레이에 남습니다. 화면 오른쪽 아래의 트레이 아이콘을 마우스 오른쪽 단추로 누르고 「종료」를 골라야 완전히 끝납니다. 업데이트할 때는 앱을 완전히 끝내고 <code>scoop update</code>와 <code>scoop update hossam-soriamp</code> 명령을 차례로 실행합니다. 앱 안의 업데이트를 써도 됩니다. 지울 때는 AI(MCP) 등록을 켜 두었다면 먼저 끄고, 앱을 끝낸 뒤 <code>scoop uninstall hossam-soriamp</code> 명령을 실행합니다.</p>
           <h4>직접 내려받기</h4>
           <a class="btn main" data-os="windows" href="https://github.com/leekh4232/hossam-soriamp/releases/latest">Windows판 받으러 가기</a>
           <ol>

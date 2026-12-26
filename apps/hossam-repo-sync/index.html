@@ -200,7 +200,7 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"</pre>
       <div>
         <h3>Windows</h3>
         <p class="need">64비트</p>
-        <p class="first"><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정입니다.</p>
+        <p class="first"><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <code>Y</code>를 입력합니다.</p>
         <pre class="cmd" tabindex="0">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre>
         <p class="first">이어서 Hossam 앱 목록을 추가하고 앱을 설치합니다. 목록을 받을 때 Git이 필요하며, 이미 있으면 첫 줄은 건너뜁니다. 설치한 앱은 시작 메뉴의 「Scoop Apps」에서 엽니다.</p>
@@ -208,7 +208,7 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre>
 scoop bucket add hossam https://github.com/leekh4232/scoop-bucket
 scoop install hossam/hossam-repo-sync</pre>
         <p class="first">직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다. 자동 시작이나 AI(MCP) 등록은 새 앱에서 다시 합니다.</p>
-        <p class="first">업데이트할 때는 앱을 완전히 끝내고 <code>scoop update</code>와 <code>scoop update hossam-repo-sync</code> 명령을 차례로 실행합니다. 앱 안의 업데이트를 써도 됩니다. 지울 때는 자동 시작이나 AI(MCP) 등록을 켜 두었다면 먼저 끄고, 앱을 끝낸 뒤 <code>scoop uninstall hossam-repo-sync</code> 명령을 실행합니다.</p>
+        <p class="first">창을 닫아도 앱은 트레이에 남습니다. 화면 오른쪽 아래의 트레이 아이콘을 마우스 오른쪽 단추로 누르고 「종료」를 골라야 완전히 끝납니다. 업데이트할 때는 앱을 완전히 끝내고 <code>scoop update</code>와 <code>scoop update hossam-repo-sync</code> 명령을 차례로 실행합니다. 앱 안의 업데이트를 써도 됩니다. 지울 때는 자동 시작이나 AI(MCP) 등록을 켜 두었다면 먼저 끄고, 앱을 끝낸 뒤 <code>scoop uninstall hossam-repo-sync</code> 명령을 실행합니다.</p>
         <p class="first"><b>직접 내려받기</b></p>
         <a class="btn" href="https://github.com/leekh4232/hossam-repo-sync/releases/latest/download/hossam-repo-sync-windows-x64.exe">Windows용 exe 받기</a>
         <p class="first">Snapdragon PC처럼 ARM용 Windows를 쓴다면 <a href="https://github.com/leekh4232/hossam-repo-sync/releases/latest/download/hossam-repo-sync-windows-arm64.exe">ARM용 Windows exe</a>를 받아 주세요.</p>
