@@ -62,7 +62,7 @@
       "summary": "Jupyter 노트북과 마크다운 파일을 크롬에서 바로 읽는 확장 프로그램으로, 웹 주소의 .ipynb·.md 문서도 뷰어로 열 수 있음",
       "platforms": ["Chrome"],
       "released": "2026-12-07",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://hossam.kr/apps/hossam-md-viewer/",
       "image": "https://hossam.kr/assets/apps/hossam-md-viewer.jpg"
     },
