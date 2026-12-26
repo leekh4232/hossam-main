@@ -18,6 +18,7 @@
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `apps/`: 앱마다 한 폴더인 소개 페이지와 사용법. 아래 「앱 소개 페이지」 참고
 - `slidev-themes/`: Slidev 테마의 소개 페이지, 테마별 매뉴얼, 컴포넌트 갤러리. 아래 「Slidev Themes」 참고
+- `skills/`: Claude Code 스킬과 커맨드의 소개 페이지(`https://hossam.kr/skills/`). 색과 글자는 `assets/style.css`, 맨 위 메뉴는 `apps/hossam-nav.css`를 함께 씀. 스킬 저장소는 비공개이므로 설치 안내와 저장소 링크는 넣지 않음. 스킬이 늘거나 줄면 글 속 개수도 고침
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
 
