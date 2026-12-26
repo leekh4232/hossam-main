@@ -385,7 +385,7 @@
     <div class="wrap">
       <p class="ch-no">4장</p>
       <h2 id="h-download">내려받기</h2>
-      <p class="ch-lead">무료이고 가입이나 설치 프로그램이 없습니다. 항상 최신 릴리스의 파일을 받습니다.</p>
+      <p class="ch-lead">무료이고 가입이나 설치 프로그램이 없습니다. 항상 최신 릴리스의 파일을 받습니다. 맥은 Homebrew, 윈도우는 Scoop으로 설치하는 방법을 권하며, 명령은 <a href="#install">5장</a>에 있습니다.</p>
       <div class="cards">
         <div class="card">
           <h3>macOS</h3>
@@ -416,10 +416,18 @@
     <div class="wrap">
       <p class="ch-no">5장</p>
       <h2 id="h-install">설치와 첫 실행</h2>
-      <p class="ch-lead">Hossam Text2Epub 는 유료 개발자 인증서로 서명하지 않았습니다. 그래서 처음 열 때 운영체제가 경고를 띄웁니다. 아래 방법으로 한 번만 넘기면 됩니다.</p>
+      <p class="ch-lead">Hossam Text2Epub 는 유료 개발자 인증서로 서명하지 않았습니다. 그래서 처음 열 때 운영체제가 경고를 띄웁니다. 아래 방법으로 한 번만 넘기면 됩니다. 이 페이지의 방법으로 받은 파일에만 쓰세요.</p>
       <div class="cards steps">
         <div class="card">
           <h3>macOS</h3>
+          <p style="margin:14px 0 0;color:var(--ink-2)"><a href="https://brew.sh/">Homebrew</a>로 설치하는 방법을 권합니다. Homebrew가 없으면 터미널에서 아래 명령으로 먼저 설치하고, 끝에 나오는 「Next steps」의 명령까지 실행합니다.</p>
+          <pre>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre>
+          <p style="margin:14px 0 0;color:var(--ink-2)">이어서 아래 두 명령을 차례로 실행합니다. 둘째 명령은 Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 풉니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p>
+          <pre>brew install --cask leekh4232/tap/hossam-text2epub
+xattr -dr com.apple.quarantine "/Applications/Hossam Text2Epub.app"</pre>
+          <p style="margin:14px 0 0;color:var(--ink-2)">직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+          <p style="margin:14px 0 0;color:var(--ink-2)">맥에서는 앱 안의 업데이트로 새 버전을 받습니다. 지울 때는 앱을 끝낸 뒤 <code>brew uninstall --cask hossam-text2epub</code> 명령을 실행합니다.</p>
+          <p style="margin:14px 0 0;color:var(--ink-2)"><b>직접 내려받기</b></p>
           <ol>
             <li>받은 <code>Hossam-Text2Epub-macos-arm64.zip</code> 을 더블클릭해 풉니다.</li>
             <li><code>Hossam Text2Epub.app</code> 을 「응용 프로그램」 폴더로 옮깁니다. 이 폴더에 두어야 자동 업데이트가 됩니다.</li>
@@ -428,11 +436,19 @@
           </ol>
           <p style="margin:14px 0 0;color:var(--ink-2)">터미널이 편하면 3·4번 대신 아래 명령을 한 번 실행해도 됩니다.</p>
           <pre>xattr -dr com.apple.quarantine "/Applications/Hossam Text2Epub.app"</pre>
-          <p style="margin:14px 0 0;color:var(--ink-2)">Homebrew 로도 설치할 수 있습니다. 1·2번 대신 아래 명령을 실행하고, 이어서 바로 위의 명령을 한 번 실행합니다.</p>
-          <pre>brew install --cask leekh4232/tap/hossam-text2epub</pre>
         </div>
         <div class="card">
           <h3>Windows</h3>
+          <p style="margin:14px 0 0;color:var(--ink-2)"><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정입니다.</p>
+          <pre>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre>
+          <p style="margin:14px 0 0;color:var(--ink-2)">이어서 Hossam 앱 목록을 추가하고 앱을 설치합니다. 목록을 받을 때 Git이 필요하며, 이미 있으면 첫 줄은 건너뜁니다. 설치한 앱은 시작 메뉴의 「Scoop Apps」에서 엽니다.</p>
+          <pre>scoop install git
+scoop bucket add hossam https://github.com/leekh4232/scoop-bucket
+scoop install hossam/hossam-text2epub</pre>
+          <p style="margin:14px 0 0;color:var(--ink-2)">직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다.</p>
+          <p style="margin:14px 0 0;color:var(--ink-2)">업데이트할 때는 앱을 완전히 끝내고 <code>scoop update</code>와 <code>scoop update hossam-text2epub</code> 명령을 차례로 실행합니다. 앱 안의 업데이트를 써도 됩니다. 지울 때는 앱을 끝낸 뒤 <code>scoop uninstall hossam-text2epub</code> 명령을 실행합니다.</p>
+          <p style="margin:14px 0 0;color:var(--ink-2)"><b>직접 내려받기</b></p>
           <ol>
             <li>받은 <code>Hossam-Text2Epub-windows-x64.exe</code> 를 원하는 폴더에 두고 이름을 <code>Hossam Text2Epub.exe</code> 로 바꿉니다. 바꾸지 않아도 첫 자동 업데이트 때 이 이름으로 바뀝니다.</li>
             <li>파일을 실행합니다. 「Windows의 PC 보호」 창이 뜨면 「추가 정보」를 누릅니다.</li>

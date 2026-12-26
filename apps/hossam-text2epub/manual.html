@@ -153,7 +153,7 @@
       <p class="lead">txt 원고 한 편이 표지와 목차를 갖춘 전자책이 될 때까지, 화면을 하나씩 보며 따라 합니다. 처음이라면 1장부터 차례로 읽어 주세요.</p>
       <a class="btn" href="examples/txt2epub-example.zip" download>예제 파일 내려받기<small>실습에 쓰는 원고와 표지 · zip</small></a>
       <ol class="toc">
-        <li><a href="#install">1장 준비와 설치</a><span>준비물, macOS 설치, Windows 설치, pandoc 설치</span></li>
+        <li><a href="#install">1장 준비와 설치</a><span>준비물, macOS 설치, Windows 설치, 업데이트와 삭제, pandoc 설치</span></li>
         <li><a href="#tour">2장 화면 둘러보기</a><span>번호로 보는 화면 이름과 하는 일</span></li>
         <li><a href="#follow">3장 따라 하기</a><span><a href="#ex1">첫 전자책</a> · <a href="#ex2">책 정보와 표지</a> · <a href="#ex3">목차 고치기</a> · <a href="#ex4">앞머리가 있는 원고</a> · <a href="#ex5">스타일 바꾸기</a> · <a href="#ex6">나뉜 원고 합치기</a></span></li>
         <li><a href="#features">4장 기능별 사용법</a><span>제목 형식, 메타데이터, 변환 옵션, 글꼴, 기록, 도구 메뉴, 업데이트, 불편한 점 보내기</span></li>
@@ -177,7 +177,17 @@
       </ul>
       <p>인텔 칩이 든 Mac에서는 실행되지 않습니다. 화면 왼쪽 위 사과 메뉴의 「이 Mac에 관하여」에서 칩 이름을 볼 수 있습니다.</p>
 
-      <h3 id="install-mac">macOS 설치</h3>
+      <h3 id="brew">macOS에 Homebrew로 설치</h3>
+      <p><a href="https://brew.sh/">Homebrew</a>는 터미널에서 명령으로 앱을 설치하는 맥용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+      <ol class="steps">
+        <li><p>「터미널」 앱을 엽니다. Homebrew가 없으면 아래 명령으로 먼저 설치합니다. 이미 쓰고 있으면 2번으로 넘어갑니다.</p><pre>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre><p>맥의 로그인 암호를 물으며, 입력해도 화면에는 보이지 않습니다. 끝에 「Next steps」가 나오면 그 아래의 명령도 실행합니다.</p></li>
+        <li><p>아래 명령으로 앱을 설치합니다.</p><pre>brew install --cask leekh4232/tap/hossam-text2epub</pre></li>
+        <li><p>아래 명령을 한 번 실행합니다.</p><pre>xattr -dr com.apple.quarantine "/Applications/Hossam Text2Epub.app"</pre><p>Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 푸는 명령입니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p></li>
+        <li><p>「응용 프로그램」 폴더에서 Hossam Text2Epub를 엽니다.</p></li>
+      </ol>
+      <p>직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+
+      <h3 id="install-mac">macOS에 직접 받아 설치</h3>
       <ol class="steps">
         <li><p><a href="https://github.com/leekh4232/hossam-text2epub/releases/latest/download/Hossam-Text2Epub-macos-arm64.zip">macOS용 파일</a>을 내려받습니다.</p></li>
         <li><p>받은 zip 파일을 더블클릭해 풉니다.</p><p>Safari로 받았다면 이미 풀려 있을 수 있습니다.</p></li>
@@ -190,9 +200,20 @@
           <p>암호를 묻거나 한 번 더 확인하는 창이 나오면 안내대로 진행합니다. 다음부터는 경고 없이 열립니다.</p>
           <figure><a class="frame" href="assets/manual/install-allow.webp"><img src="assets/manual/install-allow.webp" width="480" height="186" loading="lazy" alt="시스템 설정의 보안 부분. Mac을 보호하기 위해 ‘Hossam Text2Epub.app’을(를) 차단했습니다라는 글 옆 「그래도 열기」 단추에 테두리가 있다."></a><figcaption>「개인정보 보호 및 보안」 화면 아래쪽의 「보안」</figcaption></figure></li>
       </ol>
-      <p class="note plain">Homebrew(맥용 설치 도구)를 쓴다면 <code>brew install --cask leekh4232/tap/hossam-text2epub</code>으로도 설치할 수 있습니다. 그다음 4번부터 이어서 하면 됩니다.</p>
 
-      <h3 id="install-win">Windows 설치</h3>
+      <h3 id="scoop">Windows에 Scoop으로 설치</h3>
+      <p><a href="https://scoop.sh/">Scoop</a>은 PowerShell에서 명령으로 앱을 설치하는 윈도우용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+      <ol class="steps">
+        <li><p>시작 메뉴에서 PowerShell을 엽니다. 관리자 권한으로 열지 않습니다. Scoop이 없으면 아래 두 줄로 먼저 설치하고, 이미 쓰고 있으면 2번으로 넘어갑니다.</p><pre>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre><p>첫 줄은 내 계정에서 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <kbd>Y</kbd>를 입력합니다.</p></li>
+        <li><p>Hossam 앱 목록을 추가합니다.</p><pre>scoop install git
+scoop bucket add hossam https://github.com/leekh4232/scoop-bucket</pre><p>목록을 받을 때 Git이 필요합니다. Git이 이미 있으면 첫 줄은 건너뜁니다. 다른 Hossam 앱을 Scoop으로 설치한 적이 있으면 이 단계는 필요 없습니다.</p></li>
+        <li><p>아래 명령으로 앱을 설치합니다.</p><pre>scoop install hossam/hossam-text2epub</pre></li>
+        <li><p>시작 메뉴의 「Scoop Apps」에서 앱을 엽니다.</p><p>「Windows의 PC 보호」 창이 뜨면 「추가 정보」, 「실행」을 차례로 누릅니다.</p></li>
+      </ol>
+      <p>직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다.</p>
+
+      <h3 id="install-win">Windows에 직접 받아 설치</h3>
       <ol class="steps">
         <li><p><a href="https://github.com/leekh4232/hossam-text2epub/releases/latest/download/Hossam-Text2Epub-windows-x64.exe">Windows용 파일</a>을 내려받습니다.</p></li>
         <li><p>받은 파일을 쓰기 편한 폴더로 옮깁니다.</p><p>설치 과정이 따로 없는 실행 파일 하나입니다. 「문서」 안에 새 폴더를 만들어 두면 좋습니다.</p></li>
@@ -201,6 +222,15 @@
         <li><p>「실행」을 누릅니다.</p><p>다음부터는 경고 없이 열립니다.</p></li>
       </ol>
       <p class="note plain">이 매뉴얼의 그림은 모두 Mac에서 찍었습니다. 프로그램 창의 구성은 Windows에서도 같습니다. 파일을 고르는 창은 Windows 모양으로 나오고, 확인 창의 「예」와 「아니요」는 「예(Y)」와 「아니요(N)」로 보입니다.</p>
+
+      <h3 id="update-remove">업데이트와 삭제</h3>
+      <p>맥에서는 앱 안의 업데이트로 새 버전을 받습니다.</p>
+      <p>윈도우에서는 앱을 완전히 끝낸 뒤 아래 명령을 실행합니다. 켜져 있는 앱은 업데이트하지 않고 알립니다. 앱 안의 업데이트를 써도 됩니다.</p>
+      <pre>scoop update
+scoop update hossam-text2epub</pre>
+      <p>앱을 끝내고 자기 컴퓨터에 맞는 명령을 실행하면 앱이 지워집니다. 맥은 첫째, 윈도우는 둘째 명령입니다. 설정은 남습니다.</p>
+      <pre>brew uninstall --cask hossam-text2epub</pre>
+      <pre>scoop uninstall hossam-text2epub</pre>
 
       <h3 id="pandoc">pandoc 설치</h3>
       <p>pandoc은 글 파일을 전자책으로 바꿔 주는 무료 프로그램입니다. Hossam Text2Epub는 이 프로그램을 불러 변환합니다. 창 오른쪽 위에 <strong>초록색으로 「pandoc」과 숫자</strong>가 보이면 이미 준비된 것이니 이 부분은 건너뜁니다.</p>
