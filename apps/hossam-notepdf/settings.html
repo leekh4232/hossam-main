@@ -92,7 +92,7 @@
       <tr><td><code>codeTheme</code></td><td><code>notepdf-dark</code></td><td><code>notepdf-dark</code> · <code>notepdf-light</code> · <code>dracula</code> · <code>github</code> · <code>github-dark</code> · <code>atom-one-light</code> · <code>atom-one-dark</code> · <code>monokai</code> · <code>nord</code> · <code>vs2015</code> · <code>leekh</code>(<code>default</code> 테마에서 제목·표·출력까지 A4 인쇄 스타일로)</td></tr>
       <tr><td><code>pdfPageSize</code></td><td><code>A4</code></td><td><code>A3</code> · <code>A5</code> · <code>B4</code>(JIS 257×364 mm) · <code>B5</code>(JIS 182×257 mm) · <code>Letter</code> · <code>Legal</code> · <code>Widescreen</code>(16:9 슬라이드, 가로 방향과 함께) · 태블릿 <code>iPadPro13</code> · <code>iPadPro11</code> · <code>iPadAir13</code> · <code>iPad11</code>(iPad/iPad Air 11") · <code>iPadMini</code> · <code>GalaxyTabS11</code>(11") · <code>GalaxyTabS11Ultra</code>(S11 Ultra/S12 Ultra). 태블릿은 화면의 논리 크기(CSS px, 예: Galaxy Tab S11 = 800×1280)라 100%에서 화면에 꽉 참</td></tr>
       <tr><td><code>pdfPageOrientation</code></td><td><code>portrait</code></td><td><code>landscape</code></td></tr>
-      <tr><td><code>pdfPageMargin</code></td><td><code>48</code></td><td>페이지 여백(CSS px, 48 = 0.5 in). <code>light</code> · <code>dark</code>는 그 안쪽에 본문 여백을 더함(좌우 7 px는 모든 페이지, 위아래 30 px는 문서 처음·끝)</td></tr>
+      <tr><td><code>pdfPageMargin</code></td><td><code>48</code></td><td>페이지 여백(CSS px, 48 = 0.5 in). <code>light</code> · <code>dark</code>는 그 안쪽에 본문 여백을 더함(좌우 7 px는 모든 페이지, 위아래 30 px는 문서 처음·끝). <code>indigo</code>는 좌우 5 px, 문서 처음 16 px, 끝 30 px</td></tr>
     </tbody>
   </table></div>
   <h3>출력 파일</h3>
@@ -120,7 +120,7 @@
   <div class="tbl-wrap"><table class="tbl">
     <thead><tr><th>설정</th><th>기본값</th><th>설명</th></tr></thead>
     <tbody>
-      <tr><td><code>pageBreakBefore</code></td><td><code>none</code></td><td>제목 앞에서 나누지 않음. <code>h1</code>(<code>nb_convert.py</code> 규칙) · <code>h1-h2</code>. 문서 맨 위의 제목은 빈 페이지를 만들지 않음. 글줄·표 행·그림은 어떤 설정에서도 잘리지 않음</td></tr>
+      <tr><td><code>pageBreakBefore</code></td><td><code>none</code></td><td>제목 앞에서 나누지 않음. <code>h1</code>(<code>nb_convert.py</code> 규칙) · <code>h1-h2</code>. 문서 맨 위의 제목은 빈 페이지를 만들지 않음. 글줄·표 행·그림은 어떤 설정에서도 잘리지 않음. 한 쪽보다 긴 표 행만 나뉘고, 한 쪽보다 긴 그림은 한 쪽에 맞게 줄임</td></tr>
       <tr><td><code>breakBeforeTags</code></td><td><code>[]</code></td><td>이 태그가 달린 셀부터 새 페이지(예 <code>["pagebreak"]</code>)</td></tr>
       <tr><td><code>hideCodeCells</code></td><td><code>false</code></td><td>코드 셀 소스 숨김(출력은 유지)</td></tr>
       <tr><td><code>hideOutputs</code></td><td><code>false</code></td><td>모든 출력 숨김</td></tr>
@@ -131,7 +131,7 @@
   <div class="tbl-wrap"><table class="tbl">
     <thead><tr><th>설정</th><th>기본값</th><th>설명</th></tr></thead>
     <tbody>
-      <tr><td><code>tableNowrap</code></td><td><code>first</code></td><td>첫 열만 한 줄(<code>nb_convert.py</code>와 동일). <code>all</code>은 모든 셀 한 줄(넓은 표는 넘칠 수 있음). <code>none</code></td></tr>
+      <tr><td><code>tableNowrap</code></td><td><code>first</code></td><td>첫 열만 한 줄(<code>nb_convert.py</code>와 동일). <code>all</code>은 모든 셀 한 줄(쪽보다 넓은 표는 줄을 바꾸고, 그래도 넓으면 글자를 줄임). <code>none</code></td></tr>
       <tr><td><code>showLineNumbers</code></td><td><code>auto</code></td><td><code>default</code> 테마에서만 표시. <code>on</code> · <code>off</code></td></tr>
       <tr><td><code>baseFontSize</code></td><td><code>16</code></td><td>루트 글자 크기(CSS px). 문서의 모든 크기가 이 값에 비례</td></tr>
       <tr><td><code>bodyFontFamily</code> · <code>codeFontFamily</code></td><td>비움</td><td>CSS font-family 문자열. 비우면 테마 기본(본문 Noto Sans KR 계열, 코드 D2Coding)</td></tr>
@@ -141,7 +141,7 @@
   <div class="tbl-wrap"><table class="tbl">
     <thead><tr><th>설정</th><th>기본값</th><th>설명</th></tr></thead>
     <tbody>
-      <tr><td><code>imageFormat</code></td><td><code>png</code></td><td>무손실. <code>jpeg</code>는 보통 1/4 이하 크기</td></tr>
+      <tr><td><code>imageFormat</code></td><td><code>png</code></td><td>무손실. <code>jpeg</code>는 사진이 많은 문서에서만 크기가 크게 줄고, 글 위주 문서는 <code>png</code>가 대개 더 작음</td></tr>
       <tr><td><code>jpegQuality</code></td><td><code>85</code></td><td>10-100</td></tr>
       <tr><td><code>deviceScaleFactor</code></td><td><code>3</code></td><td>렌더링 배율 1-5</td></tr>
     </tbody>
@@ -187,7 +187,7 @@
     <thead><tr><th>설정</th><th>기본값</th><th>설명</th></tr></thead>
     <tbody>
       <tr><td><code>allowRemoteImages</code></td><td><code>true</code></td><td>문서가 참조하는 http(s) 이미지 내려받기. <code>.html</code> 문서의 http(s) CSS · 스크립트 · 글꼴에도 적용</td></tr>
-      <tr><td><code>renderTimeoutSeconds</code></td><td><code>60</code></td><td>웹뷰 렌더링 제한 시간. 긴 노트북이면 올리기</td></tr>
+      <tr><td><code>renderTimeoutSeconds</code></td><td><code>60</code></td><td>웹뷰 렌더링 제한 시간(탭이 가려진 동안은 제외). 긴 노트북이면 올리기</td></tr>
       <tr><td><code>teacherMode</code></td><td><code>false</code></td><td>우클릭 메뉴·명령 팔레트에 <code>(강사 마크)</code> · <code>(강사 마크, 비밀번호)</code> 변환 · 필기 영역 추가 명령 추가. 실행하면 팝업에서 통합 · 호쌤 · 쭈쌤 중 하나를 고르고, 고른 강사 마크(높이 20 px)를 모든 페이지 우측 상단 여백에 오른쪽 끝을 본문에 맞춰 그리며, 이때 <code>headerText</code>는 표시하지 않음(꼬릿말은 유지)</td></tr>
     </tbody>
   </table></div>
