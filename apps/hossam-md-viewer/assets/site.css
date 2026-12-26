@@ -116,6 +116,7 @@ footer a { color: var(--sub); }
 }
 @media (max-width: 520px) {
   .bar nav { gap: 4px 12px; font-size: 13px; }
+  .doc th { white-space: normal; }
 }
 
 /* manual page */
