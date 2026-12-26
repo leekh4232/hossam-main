@@ -490,7 +490,7 @@
 
 <script>
   // 최신 릴리스의 버전을 적는다. 실패하면 '최신 버전'이라는 글을 그대로 둔다.
-  fetch("https://api.github.com/repos/leekh4232/txt2epub/releases/latest")
+  fetch("https://api.github.com/repos/leekh4232/hossam-text2epub/releases/latest")
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (!d || !/^v\d+\.\d+\.\d+$/.test(d.tag_name)) return;
