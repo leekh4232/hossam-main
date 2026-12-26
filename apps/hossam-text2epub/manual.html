@@ -148,7 +148,7 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">버전 0.2.4 기준 · macOS · Windows</p>
+      <p class="eyebrow">버전 0.2.5 기준 · macOS · Windows</p>
       <h1>그림으로 따라 하는 사용법</h1>
       <p class="lead">txt 원고 한 편이 표지와 목차를 갖춘 전자책이 될 때까지, 화면을 하나씩 보며 따라 합니다. 처음이라면 1장부터 차례로 읽어 주세요.</p>
       <a class="btn" href="examples/txt2epub-example.zip" download>예제 파일 내려받기<small>실습에 쓰는 원고와 표지 · zip</small></a>
@@ -446,8 +446,7 @@ notepad 결과.txt</pre>
         </tbody>
       </table>
       <p>괄호 안 숫자는 같은 장의 몇 번째 회차인지를 나타냅니다. 회차가 하나뿐이어도 「1장 첫 만남」이 아니라 <strong>「1장 첫 만남(1)」</strong>처럼 숫자까지 적어야 장 제목으로 알아봅니다.</p>
-      <p>권을 나누지 않은 원고는 <code>1권</code> 줄 없이 「1장 …(1)」이나 「프롤로그(1)」로 시작해도 됩니다. 이때 장은 차례에서 「본편」 아래에 모입니다.</p>
-      <p class="note"><strong>첫 제목 줄 앞에 소개나 머리글이 있는 원고는 첫 제목 줄 바로 앞에 <code>1권</code>을 한 줄 넣어 주세요.</strong> 이 줄이 없으면 장이 「작품 소개」 아래로 들어갑니다.</p>
+      <p>권을 나누지 않은 원고는 <code>1권</code> 줄 없이 「1장 …(1)」이나 「프롤로그(1)」로 시작해도 됩니다. 이때 장은 차례에서 「본편」 아래에 모입니다. 첫 제목 줄 앞에 소개나 머리글이 있으면 그 글은 「작품 소개」에 들어가고, 장은 똑같이 「본편」 아래에 모입니다.</p>
       <p>책 소개를 넣으려면 첫 줄에 <code># 책 제목</code>을 적고, 소개 글 다음 줄에 <code>---</code>를 적습니다. 예제 <code>비 그친 책방.txt</code>를 열어 보면 바로 알 수 있습니다. <code>☆ ☆ ☆</code>나 <code>***</code>만 있는 줄은 장면을 나누는 표시로 가운데에 놓입니다.</p>
 
       <h3>끌어다 놓기</h3>
@@ -543,7 +542,7 @@ notepad 결과.txt</pre>
         <li>「이 버전 건너뛰기」: 그 버전은 다시 알리지 않음</li>
       </ul>
       <p>직접 확인하려면 「도구」의 「업데이트 확인」을 누릅니다. 최신 버전이면 아래 창이 나옵니다.</p>
-      <figure><a class="frame" href="assets/manual/update-latest.webp"><img src="assets/manual/update-latest.webp" width="314" height="151" loading="lazy" alt="지금 쓰는 0.2.4 이 가장 새 버전입니다라는 안내 창."></a><figcaption>최신 버전일 때</figcaption></figure>
+      <figure><a class="frame" href="assets/manual/update-latest.webp"><img src="assets/manual/update-latest.webp" width="314" height="151" loading="lazy" alt="지금 쓰는 0.2.5 이 가장 새 버전입니다라는 안내 창."></a><figcaption>최신 버전일 때</figcaption></figure>
 
       <h3>불편한 점 보내기</h3>
       <p>제목과 내용을 적고 「전송」을 누르면 이 프로그램의 GitHub 저장소에 이슈(의견 글)로 등록됩니다. GitHub 계정이 필요하며, 처음 보낼 때 브라우저에서 로그인합니다.</p>
@@ -593,7 +592,6 @@ notepad 결과.txt</pre>
           <tr><th scope="row">Mac에서 「그래도 열기」가 보이지 않음</th><td>앱을 한 번 더 더블클릭해 경고 창을 「완료」로 닫은 다음, 「개인정보 보호 및 보안」을 다시 확인</td></tr>
           <tr><th scope="row">「pandoc 없음」이 계속 표시됨</th><td>인터넷 연결을 확인하고 「자동 설치」를 다시 누르기. 그래도 안 되면 「설치 페이지 열기」에서 직접 설치한 다음 「다시 확인」</td></tr>
           <tr><th scope="row">고친 목차가 원래대로 돌아감</th><td>txt가 아니라 md 파일을 원고로 고르기(<a href="#ex3">실습 3</a>)</td></tr>
-          <tr><th scope="row">장이 「작품 소개」 아래로 들어감</th><td>소개나 머리글 다음, 첫 제목 줄 바로 앞에 <code>1권</code> 넣기</td></tr>
           <tr><th scope="row">다른 책의 표지가 들어감</th><td>원고 폴더의 <code>cover</code> 그림이 자동으로 들어간 것. 「커버 고르기」로 바꾸거나 「비우기」로 빼기</td></tr>
           <tr><th scope="row">출력 파일이 열려 있거나 읽기 전용이라는 오류</th><td>전자책 뷰어에서 그 책을 닫고 다시 변환</td></tr>
           <tr><th scope="row">원고 글자가 깨짐</th><td>원고를 메모장이나 텍스트 편집기에서 UTF-8로 다시 저장</td></tr>
