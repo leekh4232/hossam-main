@@ -137,7 +137,7 @@ section > .wrap > h2 + p { margin-top: 18px; font-size: 19px; }
 .cmd { margin-top: 14px; display: grid; grid-template-columns: 1fr auto; border: 1px solid var(--line); border-radius: 5px; background: #000; min-width: 0; }
 .cmd .keep { white-space: nowrap; }
 .cmd > span { grid-column: 1 / -1; padding: 10px 16px 0; font-size: 13px; color: #a9adba; }
-.cmd code { padding: 6px 16px 14px; overflow-wrap: anywhere; color: #e8eaf0; }
+.cmd code { white-space: pre-wrap; padding: 6px 16px 14px; overflow-wrap: anywhere; color: #e8eaf0; }
 .cmd button { align-self: end; margin: 0 10px 10px 0; min-height: 36px; padding: 0 12px; font: inherit; font-size: 13px; font-weight: 600; color: #e8eaf0; background: #1d1f27; border: 1px solid #474b59; border-radius: 4px; cursor: pointer; }
 .cmd button:hover { border-color: var(--accent); }
 

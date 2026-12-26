@@ -64,3 +64,4 @@
   .manual .keys tbody th, .manual .keys tbody td { padding: 0; width: auto; }
   .manual .keys tbody td { margin-top: 8px; }
 }
+.steps .cmd + p, .steps p + p { margin-top: 10px; font-weight: 400; }
