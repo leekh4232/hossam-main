@@ -33,7 +33,7 @@
     <h1>Hossam Idea Board 사용법</h1>
     <p class="lead">처음 쓰는 사람이 설치부터 문서 만들기까지 그대로 따라 하도록 적었습니다. 0.0.9 버전에 맞춘 것이며, 앞에서부터 차례로 하면 됩니다.</p>
     <nav class="toc" aria-label="차례">
-      <div><b>준비</b><ul><li><a href="#need">준비물</a></li><li><a href="#files">연습에 쓰는 파일</a></li><li><a href="#mac">맥에 설치</a></li><li><a href="#windows">윈도우에 설치</a></li><li><a href="#ai">AI 설치와 로그인</a></li><li><a href="#tour">화면 둘러보기</a></li></ul></div>
+      <div><b>준비</b><ul><li><a href="#need">준비물</a></li><li><a href="#files">연습에 쓰는 파일</a></li><li><a href="#brew">맥에 Homebrew로 설치</a></li><li><a href="#mac">맥에 직접 받아 설치</a></li><li><a href="#scoop">윈도우에 Scoop으로 설치</a></li><li><a href="#windows">윈도우에 직접 받아 설치</a></li><li><a href="#update-remove">업데이트와 삭제</a></li><li><a href="#ai">AI 설치와 로그인</a></li><li><a href="#tour">화면 둘러보기</a></li></ul></div>
       <div><b>따라 하기</b><ul><li><a href="#p1">실습 1. 첫 대화로 보드 채우기</a></li><li><a href="#p2">실습 2. 떠오르는 말을 바로 적어 묶기</a></li><li><a href="#p3">실습 3. 보드를 내 생각대로 다듬기</a></li><li><a href="#p4">실습 4. 마인드맵에서 가지 뻗기</a></li><li><a href="#p5">실습 5. 자료를 근거로 질문받기</a></li><li><a href="#p6">실습 6. 지난 AI 채팅에서 결정만 건지기</a></li><li><a href="#p7">실습 7. 문서로 만들고 내보내기</a></li></ul></div>
       <div><b>찾아보기</b><ul><li><a href="#f-topic">대화 이어 가기와 저장 폴더</a></li><li><a href="#f-talk">대화하기</a></li><li><a href="#f-write">바로 적기</a></li><li><a href="#f-board">포스트잇 보드</a></li><li><a href="#f-map">마인드맵</a></li><li><a href="#f-source">자료</a></li><li><a href="#f-chat">AI 대화 가져오기</a></li><li><a href="#f-make">만들기</a></li><li><a href="#f-export">내보내기</a></li><li><a href="#f-skin">스킨</a></li><li><a href="#f-set">설정과 AI 바꾸기</a></li><li><a href="#trouble">문제와 푸는 방법</a></li><li><a href="#keys">단축키</a></li></ul></div>
     </nav>
@@ -49,7 +49,16 @@
 <h3 id="files">연습에 쓰는 파일</h3>
 <p>실습 1부터 4까지는 파일이 없어도 됩니다. 실습 5부터 쓸 파일을 미리 내려받아 두세요. 내용은 모두 지어낸 것입니다.</p>
 <ul class="list"><li><a href="manual/files/축제-설문.md" download>축제-설문.md</a>: 실습 5에서 근거로 쓰는 설문 정리</li><li><a href="manual/files/ai-채팅.txt" download>ai-채팅.txt</a>: 실습 6에서 정리하는 지난 AI 채팅</li><li><a href="manual/files/축제-발표.zip" download>축제-발표.zip</a>: 폴더 등록과 슬라이드 이어 쓰기에 쓰는 폴더. 받은 뒤 압축 풀기</li></ul>
-<h3 id="mac">맥에 설치</h3>
+<h3 id="brew">맥에 Homebrew로 설치</h3>
+<p><a href="https://brew.sh/">Homebrew</a>는 터미널에서 명령으로 앱을 설치하는 맥용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+<ol class="steps">
+<li><b>Homebrew가 없으면 「터미널」 앱에서 먼저 설치하기</b><pre class="say">/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre><p>맥의 로그인 암호를 물으며, 입력해도 화면에는 보이지 않습니다. 끝에 「Next steps」가 나오면 그 아래의 명령도 실행합니다.</p></li>
+<li><b>앱 설치하기</b><pre class="say">brew install --cask leekh4232/tap/hossam-idea-board</pre></li>
+<li><b>처음 열 때의 차단 풀기</b><pre class="say">xattr -dr com.apple.quarantine "/Applications/Hossam Idea Board.app"</pre><p>Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 푸는 명령입니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p></li>
+<li><b>「응용 프로그램」 폴더에서 앱 열기</b></li>
+</ol>
+<p>직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+<h3 id="mac">맥에 직접 받아 설치</h3>
 <ol class="steps">
 <li><b>dmg 파일 내려받기</b><p><a href="https://github.com/leekh4232/hossam-idea-board/releases/latest/download/hossam-idea-board-macos-arm64.dmg">맥용 dmg</a>를 누르면 설치 파일을 받습니다.</p></li>
 <li><b>앱을 「응용 프로그램」 폴더로 이동</b><p>받은 dmg를 두 번 눌러 열고, 「Hossam Idea Board」를 「응용 프로그램」 폴더로 끌어다 놓습니다.</p></li>
@@ -57,8 +66,19 @@
 <li><b>「시스템 설정」에서 「그래도 열기」 누르기</b><p>「개인정보 보호 및 보안」을 열고 아래로 내리면 「보안」이 있습니다. 이 단추는 앱을 열려고 한 뒤 약 1시간 동안만 보입니다.</p><figure class="shot"><a href="manual/allow-mac.webp"><img src="manual/allow-mac.webp" width="572" height="221" loading="lazy" alt="시스템 설정의 보안 부분. Hossam Idea Board를 차단했다는 글 옆의 「그래도 열기」 단추에 빨간 테두리"></a></figure></li>
 <li><b>다시 뜬 창에서 열기를 고르고 로그인 암호 입력</b><p>한 번 허용하면 다음부터는 바로 열립니다.</p></li>
 </ol>
-<p class="note"><b>위에 있는 단추로 받은 파일일 때만 이렇게 여세요.</b> 다른 곳에서 받은 앱의 경고는 넘기지 않습니다.</p>
-<h3 id="windows">윈도우에 설치</h3>
+<p class="note"><b>위의 「맥용 dmg」로 받은 파일일 때만 이렇게 여세요.</b> 다른 곳에서 받은 앱의 경고는 넘기지 않습니다.</p>
+<h3 id="scoop">윈도우에 Scoop으로 설치</h3>
+<p><a href="https://scoop.sh/">Scoop</a>은 PowerShell에서 명령으로 앱을 설치하는 윈도우용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+<ol class="steps">
+<li><b>Scoop이 없으면 PowerShell에서 먼저 설치하기</b><pre class="say">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre><p>PowerShell은 관리자 권한이 아닌 보통 창으로 엽니다. 첫 줄은 내 계정에서 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <kbd>Y</kbd>를 입력합니다.</p></li>
+<li><b>Hossam 앱 목록 추가하기</b><pre class="say">scoop install git
+scoop bucket add hossam https://github.com/leekh4232/scoop-bucket</pre><p>목록을 받을 때 Git이 필요합니다. Git이 이미 있으면 첫 줄은 건너뜁니다. 다른 Hossam 앱을 Scoop으로 설치한 적이 있으면 이 단계는 필요 없습니다.</p></li>
+<li><b>앱 설치하기</b><pre class="say">scoop install hossam/hossam-idea-board</pre><p>화면을 그리는 <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2 런타임</a>이 없으면 따로 설치합니다. Windows 11에는 들어 있습니다.</p></li>
+<li><b>시작 메뉴의 「Scoop Apps」에서 앱 열기</b><p>「Windows의 PC 보호」 창이 뜨면 「추가 정보」, 「실행」을 차례로 누릅니다.</p></li>
+</ol>
+<p>설치 파일로 이미 설치했다면 Windows 설정의 앱 목록에서 먼저 제거합니다. 제거할 때 앱 데이터를 함께 지우는 항목은 고르지 마세요. 제거하지 않으면 Scoop 설치가 멈춥니다.</p>
+<h3 id="windows">윈도우에 직접 받아 설치</h3>
 <ol class="steps">
 <li><b>설치 파일 내려받기</b><p><a href="https://github.com/leekh4232/hossam-idea-board/releases/latest/download/hossam-idea-board-windows-x64-setup.exe">윈도우용 설치 파일</a>을 누르면 받습니다.</p></li>
 <li><b>받은 파일 두 번 누르기</b></li>
@@ -66,6 +86,14 @@
 <li><b>「실행」 누르기</b><p>학교나 회사의 컴퓨터에서는 정책 때문에 「실행」이 보이지 않을 수 있습니다. 그때는 컴퓨터 관리자에게 물어보세요.</p></li>
 <li><b>설치 화면의 안내에 따라 설치</b><p>관리자 권한은 필요 없습니다.</p></li>
 </ol>
+<h3 id="update-remove">업데이트와 삭제</h3>
+<p>맥에서는 앱 안의 업데이트로 새 버전을 받습니다.</p>
+<p>윈도우에서는 앱을 완전히 끝낸 뒤 아래 명령을 실행합니다. 켜져 있는 앱은 업데이트하지 않고 알립니다. 앱 안의 업데이트를 써도 됩니다.</p>
+<pre class="say">scoop update
+scoop update hossam-idea-board</pre>
+<p>앱을 끝내고 자기 컴퓨터에 맞는 명령을 실행하면 앱이 지워집니다. 맥은 첫째, 윈도우는 둘째 명령입니다. 설정은 남습니다.</p>
+<pre class="say">brew uninstall --cask hossam-idea-board</pre>
+<pre class="say">scoop uninstall hossam-idea-board</pre>
 <p class="note">이 사용법의 그림은 모두 맥에서 찍었습니다. 윈도우에서는 창 테두리와 파일을 고르는 창의 모양이 다릅니다. 윈도우 11에서는 설치, 보드와 마인드맵, 자료 넣기, 내보내기, 업데이트를 직접 확인했습니다. AI와 나누는 대화와 AI의 설치, 로그인은 윈도우에서 아직 확인하지 못했습니다.</p>
 <h3 id="ai">AI 설치와 로그인</h3>
 <p>Claude Code를 이미 쓰고 있으면 이 부분을 건너뛰어도 됩니다. 이 단추들은 창 맨 아래의 상태표시줄에 있으니, 실습 1의 3번까지 마친 뒤에 해도 됩니다.</p>
@@ -318,7 +346,7 @@ SNS에 미리 알리기
 <div class="head"><h2>막힐 때</h2></div>
 <h3 id="trouble">문제와 푸는 방법</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>문제</th><th>푸는 방법</th></tr></thead><tbody>
-<tr><th>맥에서 앱이 열리지 않음</th><td>경고 창을 「완료」로 닫고 <a href="#mac">맥에 설치</a>의 4번대로 「그래도 열기」를 누릅니다.</td></tr>
+<tr><th>맥에서 앱이 열리지 않음</th><td>경고 창을 「완료」로 닫고 <a href="#mac">맥에 직접 받아 설치</a>의 4번대로 「그래도 열기」를 누릅니다.</td></tr>
 <tr><th>「그래도 열기」가 보이지 않음</th><td>앱을 한 번 더 열어 경고 창을 띄운 뒤 1시간 안에 다시 봅니다.</td></tr>
 <tr><th>「설치 필요」나 「로그인 필요」가 나옴</th><td>그 글을 눌러 <a href="#ai">AI 설치와 로그인</a>을 마칩니다.</td></tr>
 <tr><th>로그인했는데 AI가 답하지 않음</th><td>무료 계정인지, 사용 한도를 다 썼는지 봅니다. 한도는 상태표시줄에 나옵니다.</td></tr>

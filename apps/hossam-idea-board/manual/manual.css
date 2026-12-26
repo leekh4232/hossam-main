@@ -6,7 +6,7 @@
 .guide h3{font-size:24px;margin-top:56px;scroll-margin-top:24px}
 .guide .head+h3{margin-top:0}
 .guide h4{margin:28px 0 8px;font-size:18px;line-height:1.4}
-.guide section p,.guide .goal,.guide .steps,.guide .list,.guide .note{max-width:760px}
+.guide section p,.guide .goal,.guide .steps,.guide .list,.guide .note,.guide .say{max-width:760px}
 .guide h3+p,.guide h4+p{margin-top:8px}
 .guide p+p,.guide p+.list,.guide .list+p,.guide .say+p{margin-top:12px}
 .guide :is(h3,h4,p)+.steps,.guide h3+.list{margin-top:18px}
