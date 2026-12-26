@@ -1,6 +1,6 @@
 # hossam.kr
 
-강사이자 개발자 이광호를 소개하는 한 페이지 사이트임. 빌드 과정이 없는 정적 파일이며, `index.html`을 고치면 그대로 반영됨
+강사이자 개발자 이광호를 소개하는 한 페이지 사이트와 앱 18개의 소개 페이지임. 빌드 과정이 없는 정적 파일이며, `index.html`을 고치면 그대로 반영됨
 
 ## 파일 구성
 
@@ -16,6 +16,7 @@
 - `assets/photos/`: 화면을 채우는 그림 5장(캐릭터를 실사 배경에 합성함)과 연혁의 배경 사진 2장(`career-`로 시작)
 - `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 큰 카드에 쓰는 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
+- `apps/`: 앱마다 한 폴더인 소개 페이지와 사용법. 아래 「앱 소개 페이지」 참고
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
 
@@ -59,6 +60,32 @@
 - 카드 그림(`image`): 1600x840
 - 화면 그림(`screen`): 800x420
 - 저장 위치: `assets/apps/`
+
+## 앱 소개 페이지
+
+`apps/<앱 저장소 이름>/`이 `https://hossam.kr/apps/<앱 저장소 이름>/`으로 공개됨. 2026-12-26에 앱 저장소의 `docs/`(Lecture Studio는 `gh-pages` 가지)에서 옮겨 왔으며, 이제 원본은 이 폴더임. 앱 저장소에는 README의 그림과 개발 문서만 남아 있음
+
+- `apps/index.html`: `https://hossam.kr/apps/`로 들어온 사람을 첫 페이지의 앱 화면으로 보냄
+- `apps/hossam-nav.css`: 모든 페이지 맨 위의 「hossam.kr · 블로그」 메뉴 모양과 앱별 색
+- `sitemap.xml`: 앱 페이지의 주소도 여기에 함께 적음. 앱 폴더에는 `robots.txt`와 `sitemap.xml`을 두지 않음
+
+### 고치는 법
+
+앱 폴더의 HTML, CSS, 그림을 고쳐 `main`에 push하면 1~2분 뒤 반영됨
+
+- 폴더 안의 링크는 상대 경로로 적음. `/`로 시작하면 앱 폴더가 아니라 hossam.kr의 첫 페이지로 감
+- 파일 이름은 바꾸지 않음. 앱의 도움말 메뉴, 스토어, 옛 주소의 넘김 페이지가 지금 이름을 가리킴
+- 페이지를 더할 때는 다른 페이지의 `<nav class="hossam-nav">` 한 줄과 `hossam-nav.css` 링크를 그대로 넣고, `canonical` 주소를 적고, `sitemap.xml`에 주소를 더함
+- 페이지 내용을 고치면 같은 폴더의 `llms.txt`(있는 앱만)도 함께 고침
+- Lecture Studio의 글을 고치면 `apps/hossam-lecture-studio/tools/fonts.py`로 글꼴을 다시 만듦. 새 글자가 글꼴에 없으면 그 글자만 다른 글꼴로 보임
+
+### 새 앱의 페이지 추가
+
+`apps/<앱 저장소 이름>/`을 만들고 `apps/hossam-nav.css`에 그 앱의 메뉴 색을 더함. 페이지가 열리는 것을 본 뒤 `apps.json`의 `url`에 새 주소를 적음
+
+### 옛 주소
+
+`hpv.hossam.kr` 같은 앱별 주소와 `leekh4232.github.io/<저장소 이름>/`은 각 앱 저장소의 `gh-pages` 가지에 있는 넘김 페이지가 새 주소로 보냄. 이미 배포된 앱이 옛 주소를 열므로 이 가지와 도메인을 지우지 않음
 
 ## 최신 영상 갱신
 

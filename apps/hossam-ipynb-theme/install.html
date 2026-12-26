@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설치 · Hossam Notebook Theme</title>
+<meta name="description" content="VS Code 확장 보기 검색, 마켓플레이스 웹, vsix 파일로 Hossam Notebook Theme을 설치하는 방법입니다.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://hossam.kr/apps/hossam-ipynb-theme/install.html">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="../hossam-nav.css">
+</head>
+<body>
+
+<a class="skip" href="#top">본문으로 건너뛰기</a>
+
+<nav class="hossam-nav" data-app="hossam-ipynb-theme" aria-label="호쌤 사이트"><div class="head-in"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="head">
+  <div class="head-in">
+    <a class="wordmark" href="./">Hossam Notebook Theme</a>
+    <a class="btn" href="https://marketplace.visualstudio.com/items?itemName=leekh.hossam-notebook-theme" target="_blank" rel="noopener">VS Code에 설치</a>
+    <nav class="site" aria-label="사이트 메뉴">
+      <a href="index.html">소개</a>
+      <a href="install.html" aria-current="page">설치</a>
+      <a href="usage.html">사용법</a>
+      <a href="trouble.html">문제 해결</a>
+    </nav>
+  </div>
+</header>
+
+<main class="desk" id="top">
+<article class="sheet"><div class="doc">
+  <h1>설치</h1>
+  <p class="lede">세 가지 방법 가운데 하나만 따라 하면 됩니다. 가장 쉬운 방법은 VS Code 안에서 검색해 설치하는 방법 A입니다.</p>
+  <p class="figs-note">그림은 맥용 VS Code 1.151에서 실제로 설치하며 찍었습니다. VS Code 판과 운영체제에 따라 모양이 조금 다를 수 있습니다. 그림을 누르면 크게 열립니다.</p>
+
+  <ol class="toc">
+    <li><a href="#first">준비. VS Code 첫 실행과 한국어 표시</a></li>
+    <li><a href="#search">방법 A. VS Code에서 검색해 설치 (권장)</a></li>
+    <li><a href="#web">방법 B. 마켓플레이스 웹에서 설치</a></li>
+    <li><a href="#vsix">방법 C. vsix 파일로 설치</a></li>
+  </ol>
+
+  <p class="fact">VS Code가 먼저 설치되어 있어야 하며 1.84 이상이어야 합니다. Windows와 맥에서 VS Code를 설치하는 순서는 <a href="https://hossam.kr/apps/hossam-notepdf/install.html" target="_blank" rel="noopener">NotePDF 설치 안내</a>의 1단계를 따라 하면 됩니다. 확장을 설치하는 순서는 두 운영체제가 같습니다.</p>
+
+  <h2 id="first">준비. VS Code 첫 실행과 한국어 표시</h2>
+  <p>VS Code를 이미 한국어로 쓰고 있으면 <a href="#search">방법 A</a>로 넘어갑니다.</p>
+  <ol class="steps">
+    <li><strong>로그인 건너뛰기</strong> 처음 켜면 로그인 창이 나옵니다. 이 확장에는 로그인이 필요 없으므로 <span class="ui">Continue without Signing In</span>을 누릅니다.
+      <figure class="shot"><a href="assets/img/manual/first-run.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/first-run-m.webp" width="430" height="560"><img src="assets/img/manual/first-run.webp" width="720" height="438" alt="1 Continue without Signing In을 누릅니다." loading="lazy"></picture></a><figcaption>1 Continue without Signing In을 누릅니다.</figcaption></figure></li>
+    <li><strong>색 테마 고르기</strong> 어두운 화면은 <span class="ui">Dark 2026</span>, 밝은 화면은 <span class="ui">Light 2026</span>을 고르고 <span class="ui">Get Started</span>를 누릅니다. 나중에 바꿀 수 있습니다.
+      <figure class="shot"><a href="assets/img/manual/first-theme.webp" target="_blank" rel="noopener"><picture><img src="assets/img/manual/first-theme.webp" width="720" height="438" alt="1 어두운 화면이나 2 밝은 화면을 고르고 3 Get Started를 누릅니다." loading="lazy"></picture></a><figcaption>1 어두운 화면이나 2 밝은 화면을 고르고 3 Get Started를 누릅니다.</figcaption></figure></li>
+    <li><strong>한국어 팩 설치</strong> 왼쪽의 네모 네 개 모양 확장 아이콘을 누르고 <code>Korean Language Pack</code>을 검색합니다. 만든 곳이 <span class="ui">Microsoft</span>인 첫 항목의 <span class="ui">Install</span>을 누릅니다.
+      <figure class="shot"><a href="assets/img/manual/ko-search.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/ko-search-m.webp" width="430" height="330"><img src="assets/img/manual/ko-search.webp" width="700" height="330" alt="1 확장 아이콘을 누르고 2 Korean Language Pack을 검색한 뒤 3 Install을 누릅니다." loading="lazy"></picture></a><figcaption>1 확장 아이콘을 누르고 2 Korean Language Pack을 검색한 뒤 3 Install을 누릅니다.</figcaption></figure></li>
+    <li><strong>다시 시작</strong> 오른쪽 아래 알림에서 <span class="ui">Change Language and Restart</span>를 누릅니다. VS Code가 꺼졌다가 한국어로 다시 열립니다.
+      <figure class="shot"><a href="assets/img/manual/ko-restart.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/ko-restart-m.webp" width="430" height="320"><img src="assets/img/manual/ko-restart.webp" width="610" height="320" alt="1 Change Language and Restart를 누릅니다." loading="lazy"></picture></a><figcaption>1 Change Language and Restart를 누릅니다.</figcaption></figure></li>
+  </ol>
+
+  <h2 id="search">방법 A. VS Code에서 검색해 설치 (권장)</h2>
+  <ol class="steps">
+    <li><strong>확장 보기 열기</strong> 왼쪽 활동 막대에서 네모 네 개 모양의 <span class="ui">확장</span> 아이콘을 누릅니다. 윈도우는 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>, 맥은 <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>X</kbd>로도 열립니다.</li>
+    <li><strong>검색</strong> 위쪽 검색창에 <code>Hossam Notebook</code>을 입력합니다. 이름이 <span class="ui">Hossam Notebook Theme</span>이고 게시자가 <span class="ui">leekh</span>인 항목을 찾습니다.</li>
+    <li><strong>설치</strong> 그 항목의 <span class="ui">설치</span> 단추를 누릅니다.
+      <figure class="shot"><a href="assets/img/manual/ext-search.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/ext-search-m.webp" width="430" height="330"><img src="assets/img/manual/ext-search.webp" width="700" height="330" alt="1 확장 아이콘을 누르고, 2 검색창에 Hossam Notebook을 입력한 뒤, 3 설치를 누릅니다." loading="lazy"></picture></a><figcaption>1 확장 아이콘을 누르고, 2 검색창에 Hossam Notebook을 입력한 뒤, 3 설치를 누릅니다.</figcaption></figure></li>
+    <li><strong>게시자 확인</strong> 이 게시자의 확장을 처음 설치하면 신뢰하는지 묻는 창이 나옵니다. VS Code가 처음 보는 게시자마다 보여 주는 안내입니다. 확장 이름과 게시자 <span class="ui">leekh</span>를 확인하고 <span class="ui">게시자 신뢰 및 설치</span>를 누릅니다.
+      <figure class="shot"><a href="assets/img/manual/ext-trust.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/ext-trust-m.webp" width="430" height="400"><img src="assets/img/manual/ext-trust.webp" width="600" height="400" alt="1 게시자 신뢰 및 설치를 누릅니다." loading="lazy"></picture></a><figcaption>1 게시자 신뢰 및 설치를 누릅니다.</figcaption></figure>
+      <figure class="shot"><a href="assets/img/manual/ext-installed.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/ext-installed-m.webp" width="430" height="270"><img src="assets/img/manual/ext-installed.webp" width="610" height="270" alt="설치가 끝나면 1 사용 안 함과 2 제거 단추가 보입니다." loading="lazy"></picture></a><figcaption>설치가 끝나면 1 사용 안 함과 2 제거 단추가 보입니다.</figcaption></figure>
+      <p class="ok">확장 정보 화면에 <span class="ui">사용 안 함</span> · <span class="ui">제거</span> 단추가 보입니다. VS Code를 다시 시작하지 않아도 됩니다.</p>
+    </li>
+  </ol>
+  <p>이제 <a href="usage.html#open">사용법의 실습 1</a>에서 예제 노트북을 열어 봅니다.</p>
+
+  <h2 id="web">방법 B. 마켓플레이스 웹에서 설치</h2>
+  <ol class="steps">
+    <li><strong>마켓플레이스 쪽 열기</strong> 웹 브라우저로 <a href="https://marketplace.visualstudio.com/items?itemName=leekh.hossam-notebook-theme" target="_blank" rel="noopener">VS Code Marketplace의 Hossam Notebook Theme 쪽</a>을 엽니다.</li>
+    <li><strong>Install 누르기</strong> 확장 이름 아래의 초록색 <span class="ui">Install</span> 단추를 누릅니다.
+      <figure class="shot"><a href="assets/img/manual/web1.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/web1-m.webp" width="430" height="470"><img src="assets/img/manual/web1.webp" width="720" height="352" alt="마켓플레이스 쪽에서 1 Install을 누릅니다." loading="lazy"></picture></a><figcaption>마켓플레이스 쪽에서 1 Install을 누릅니다.</figcaption></figure></li>
+    <li><strong>VS Code 열기 허용</strong> 브라우저가 VS Code를 열지 물으면 여는 쪽 단추를 누릅니다. 문구는 브라우저마다 다릅니다.</li>
+    <li><strong>VS Code에서 설치</strong> VS Code에 확장 정보 화면이 열리면 <span class="ui">설치</span>를 누릅니다. 게시자를 묻는 창이 나오면 방법 A의 4단계처럼 합니다.
+      <p class="ok">방법 A와 같이 <span class="ui">사용 안 함</span> · <span class="ui">제거</span> 단추가 보이면 설치된 것입니다.</p>
+    </li>
+  </ol>
+
+  <h2 id="vsix">방법 C. vsix 파일로 설치</h2>
+  <p>학교 · 회사 네트워크에서 VS Code 안의 마켓플레이스 연결이 막혀 있을 때 씁니다. vsix는 확장을 담은 설치 파일입니다. 파일을 받을 수 있는 다른 컴퓨터에서 받아 USB 등으로 옮겨도 됩니다.</p>
+  <ol class="steps">
+    <li><strong>vsix 파일 받기</strong> 저장소의 <a href="https://github.com/leekh4232/hossam-ipynb-theme/releases/latest" target="_blank" rel="noopener">Releases</a> 쪽을 열고 <span class="ui">Assets</span> 아래에서 <code>.vsix</code>로 끝나는 파일을 누릅니다.
+      <figure class="shot"><a href="assets/img/manual/release.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/release-m.webp" width="430" height="580"><img src="assets/img/manual/release.webp" width="720" height="435" alt="Assets 아래의 1 vsix 파일을 누르면 받아집니다." loading="lazy"></picture></a><figcaption>Assets 아래의 1 vsix 파일을 누르면 받아집니다.</figcaption></figure></li>
+    <li><strong>VSIX에서 설치</strong> VS Code 확장 보기 위쪽의 <span class="ui">…</span> 단추를 누르고 <span class="ui">VSIX에서 설치...</span>를 고른 뒤, 받은 파일을 고릅니다.
+      <figure class="shot"><a href="assets/img/manual/vsix-menu.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/vsix-menu-m.webp" width="430" height="270"><img src="assets/img/manual/vsix-menu.webp" width="560" height="270" alt="확장 보기에서 1 … 단추를 누르고 2 VSIX에서 설치...를 고릅니다." loading="lazy"></picture></a><figcaption>확장 보기에서 1 … 단추를 누르고 2 VSIX에서 설치...를 고릅니다.</figcaption></figure></li>
+    <li><strong>자동 업데이트 켜기</strong> 확장을 눌러 정보 화면을 열고 <span class="ui">자동 업데이트</span>를 누릅니다. vsix로 설치하면 이 항목이 꺼져 있어 새 판이 나와도 바뀌지 않습니다.
+      <figure class="shot"><a href="assets/img/manual/vsix-done.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/vsix-done-m.webp" width="504" height="578"><img src="assets/img/manual/vsix-done.webp" width="672" height="578" alt="1 설치를 마쳤다는 알림이 나옵니다. 2 자동 업데이트는 꺼진 채로 설치됩니다." loading="lazy"></picture></a><figcaption>1 설치를 마쳤다는 알림이 나옵니다. 2 자동 업데이트는 꺼진 채로 설치됩니다.</figcaption></figure></li>
+  </ol>
+  <p>터미널에서는 아래 명령으로도 설치할 수 있습니다. 파일 이름은 받은 파일에 맞게 바꿉니다.</p>
+  <pre><code>code --install-extension hossam-notebook-theme-0.2.1.vsix</code></pre>
+  <p class="warn">자동 업데이트는 마켓플레이스에 연결되어야 동작합니다. 계속 연결할 수 없는 컴퓨터에서는 새 판이 나올 때 vsix 파일을 다시 받아 설치합니다.</p>
+</div></article>
+</main>
+
+<footer class="colophon">
+  <p>© 2026 이광호 · MIT License</p>
+  <p><a href="https://github.com/leekh4232/hossam-ipynb-theme" target="_blank" rel="noopener">GitHub 저장소</a> · <a href="https://marketplace.visualstudio.com/items?itemName=leekh.hossam-notebook-theme" target="_blank" rel="noopener">VS Code Marketplace</a></p>
+</footer>
+
+</body>
+</html>

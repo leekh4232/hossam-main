@@ -1,0 +1,244 @@
+/* Hossam Notebook Theme 소개 사이트 공통 스타일. leekh4232/hossam-notepdf 안내 사이트(guide.css · site.css)와 같은 틀이며,
+   외부 글꼴 없이 시스템 글꼴을 쓰고 어두운 화면을 따른다. */
+:root {
+  color-scheme: light dark;
+  --u: 32px;
+  --desk: #eceef3;
+  --sheet: #ffffff;
+  --ink: #141a2e;
+  --ink-2: #454c66;
+  --ink-3: #5c637d;
+  --hair: #d6dae4;
+  --edge: #dcdfe8;
+  --field: #f5f6f9;
+  --accent: #3346b8;
+  --accent-deep: #283a9e;
+  --accent-wash: #dfe3f8;
+  --ok-wash: #e3f3e8;
+  --ok-edge: #2e7d4f;
+  --ok-ink: #1f5e3a;
+  --warn-wash: #fbf1dc;
+  --warn-edge: #b7791f;
+  --warn-ink: #7a4f10;
+  --sans: system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --desk: #0f1117;
+    --sheet: #171a22;
+    --ink: #eef0f6;
+    --ink-2: #c0c5d4;
+    --ink-3: #9aa1b4;
+    --hair: #2c313d;
+    --edge: #2c313d;
+    --field: #1f232d;
+    --accent: #9aa8ff;
+    --accent-deep: #b9c2ff;
+    --accent-wash: #262d52;
+    --ok-wash: #14291d;
+    --ok-edge: #3fa56a;
+    --ok-ink: #8fd6aa;
+    --warn-wash: #2d2414;
+    --warn-edge: #c8912e;
+    --warn-ink: #e6c17a;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--desk); scroll-behavior: smooth; scroll-padding-top: 120px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 30px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent-wash); color: var(--ink); }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+a:hover { color: var(--accent-deep); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.skip {
+  position: absolute; left: 0; right: 0; top: -64px; z-index: 20;
+  height: 64px; display: flex; align-items: center; justify-content: center;
+  background: var(--ink); color: var(--sheet); font-size: 15px; font-weight: 600; text-decoration: none;
+}
+.skip:focus, .skip:hover { top: 0; color: var(--sheet); }
+
+/* 머릿말: 스크롤해도 위에 붙어 있다 */
+.head {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--desk);
+  box-shadow: inset 0 -1px 0 var(--hair);
+}
+.head-in {
+  width: min(1344px, 100% - var(--u) * 3);
+  margin: 0 auto;
+  padding: 0 var(--u) 0 calc(var(--u) * 3);
+  display: flex; flex-wrap: wrap; align-items: center;
+}
+.wordmark {
+  font-size: 19px; font-weight: 700; letter-spacing: -0.01em; line-height: 64px;
+  color: var(--ink); text-decoration: none; white-space: nowrap; margin-right: auto;
+}
+.btn {
+  display: inline-flex; align-items: center; height: 36px; padding: 0 14px;
+  border-radius: 4px; font-size: 15px; font-weight: 600; line-height: 1;
+  color: var(--ink); text-decoration: none; white-space: nowrap;
+  box-shadow: inset 0 0 0 1px var(--ink-3);
+}
+.btn:hover { color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.site {
+  order: 3; flex: 0 0 100%;
+  display: flex; gap: 24px; height: 44px;
+  overflow-x: auto; scrollbar-width: none;
+  box-shadow: inset 0 1px 0 var(--hair);
+}
+.site::-webkit-scrollbar { display: none; }
+.site a {
+  display: inline-flex; align-items: center; white-space: nowrap;
+  font-size: 15px; font-weight: 500; color: var(--ink-2); text-decoration: none;
+}
+.site a:hover { color: var(--ink); text-decoration: underline; }
+.site a[aria-current="page"] { color: var(--ink); font-weight: 650; box-shadow: inset 0 -2px 0 var(--accent); }
+.site a[aria-current="page"]:hover { text-decoration: none; }
+
+/* 책상과 종이 */
+.desk { max-width: calc(1344px + var(--u) * 3); margin: 0 auto; padding: var(--u) calc(var(--u) * 1.5) 0; }
+.sheet {
+  background: var(--sheet); box-shadow: 0 0 0 1px var(--edge);
+  margin-bottom: var(--u);
+  padding: calc(var(--u) * 2) calc(var(--u) * 2) calc(var(--u) * 2) calc(var(--u) * 3);
+}
+.doc { max-width: 880px; }
+
+h1 { margin: 0; font-size: 48px; line-height: 60px; font-weight: 700; letter-spacing: -0.026em; }
+h2 {
+  margin: calc(var(--u) * 2) 0 0; padding-top: var(--u);
+  font-size: 28px; line-height: 38px; font-weight: 700; letter-spacing: -0.02em;
+  box-shadow: inset 0 1px 0 var(--hair);
+}
+h3 { margin: var(--u) 0 0; font-size: 20px; line-height: 30px; font-weight: 700; }
+p, ul, ol, dl { margin: 16px 0 0; }
+.lede { font-size: 20px; line-height: 32px; color: var(--ink-2); text-wrap: pretty; }
+ul { padding-left: 24px; }
+li + li { margin-top: 6px; }
+code, kbd { font-family: var(--mono); font-size: 0.88em; }
+code { padding: 1px 5px; background: var(--field); border-radius: 3px; }
+kbd {
+  padding: 1px 6px; background: var(--sheet); border-radius: 3px; white-space: nowrap;
+  box-shadow: inset 0 0 0 1px var(--hair), inset 0 -2px 0 var(--hair);
+}
+/* 화면에 보이는 메뉴 · 단추 이름 */
+.ui { font-weight: 650; color: var(--ink); background: var(--accent-wash); padding: 0 5px; border-radius: 3px; }
+pre {
+  margin: 16px 0 0; padding: 14px 16px; overflow-x: auto;
+  background: var(--field); box-shadow: inset 0 0 0 1px var(--hair); border-radius: 4px;
+  font-size: 15px; line-height: 24px;
+}
+pre code { padding: 0; background: none; font-size: 1em; }
+
+/* 번호를 매긴 단계 */
+.steps { margin: var(--u) 0 0; padding: 0; list-style: none; counter-reset: step; }
+.steps > li { counter-increment: step; position: relative; padding: 0 0 0 52px; margin: 0 0 24px; }
+.steps > li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0; width: 34px; height: 34px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--accent); color: var(--sheet); border-radius: 50%;
+  font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums;
+}
+.steps > li > strong:first-child { display: block; font-size: 19px; line-height: 34px; }
+
+/* 성공 확인 · 주의 · 먼저 알아 둘 것 */
+.ok, .warn, .fact { margin: 16px 0 0; padding: 12px 16px; border-radius: 4px; font-size: 17px; line-height: 28px; }
+.ok { background: var(--ok-wash); box-shadow: inset 0 0 0 1px var(--ok-edge); }
+.warn { background: var(--warn-wash); box-shadow: inset 0 0 0 1px var(--warn-edge); }
+.fact { background: var(--accent-wash); box-shadow: inset 0 0 0 1px var(--accent); }
+.ok::before, .warn::before, .fact::before { display: block; font-weight: 700; }
+.ok::before { content: "이렇게 보이면 성공"; color: var(--ok-ink); }
+.warn::before { content: "주의"; color: var(--warn-ink); }
+.fact::before { content: "먼저 알아 둘 것"; color: var(--accent-deep); }
+
+/* 내려받기 · 바로 가기 단추와 실습 머리 */
+.get {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 6px 18px; margin: 0 8px 8px 0;
+  border-radius: 4px; font-size: 16px; font-weight: 650; line-height: 24px; text-decoration: none;
+  background: var(--accent); color: var(--sheet);
+}
+.get:hover { background: var(--accent-deep); color: var(--sheet); }
+.get.alt { background: none; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.get.alt:hover { color: var(--accent-deep); box-shadow: inset 0 0 0 1px var(--accent-deep); }
+.goal { padding: 12px 16px; list-style: none; background: var(--field); border-radius: 4px; }
+.steps .shot + .shot { margin-top: 20px; }
+
+.toc ul { margin-top: 6px; }
+.toc { margin: var(--u) 0 0; padding: 16px 20px 16px 40px; background: var(--field); border-radius: 4px; }
+.faq dt { font-weight: 700; margin-top: 24px; }
+.faq dt:first-child { margin-top: 0; }
+.faq dd { margin: 6px 0 0; color: var(--ink-2); }
+
+.tbl-wrap { overflow-x: auto; }
+.tbl { width: 100%; min-width: 520px; margin: 16px 0 0; border-collapse: collapse; font-size: 16px; line-height: 26px; }
+.tbl th, .tbl td { padding: 10px 16px 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--hair); }
+.tbl thead th { color: var(--ink-3); font-size: 15px; font-weight: 600; border-bottom-color: var(--ink-3); white-space: nowrap; }
+.tbl td:first-child { font-weight: 600; }
+
+/* 단계 그림: 폭 720px 기준, 좁은 화면에서는 폭에 맞게 줄어든다. 누르면 원래 크기로 열린다 */
+.figs-note { margin-top: 12px; font-size: 15px; line-height: 24px; color: var(--ink-3); }
+.shot { margin: 14px 0 0; max-width: 720px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 0 0 1px var(--hair); }
+.shot a { position: relative; display: block; }
+.shot figcaption { margin-top: 6px; font-size: 15px; line-height: 24px; color: var(--ink-2); }
+@media (prefers-color-scheme: dark) {
+  .shot img { filter: brightness(0.9); }
+}
+
+.colophon {
+  max-width: calc(1344px + var(--u) * 3); margin: 0 auto;
+  padding: 0 calc(var(--u) * 2.5) var(--u) calc(var(--u) * 4.5);
+  display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap;
+  font-size: 15px; line-height: var(--u); color: var(--ink-3);
+}
+.colophon p { margin: 0; }
+.colophon a { color: var(--ink-2); }
+
+@media (max-width: 1199px) {
+  .head-in { padding-left: calc(var(--u) * 2); }
+  .sheet { padding-left: calc(var(--u) * 2); }
+  .colophon { padding-left: calc(var(--u) * 3.5); }
+}
+@media (max-width: 899px) {
+  .desk { padding: calc(var(--u) / 2) calc(var(--u) / 2) 0; }
+  .head-in { width: calc(100% - var(--u)); padding: 0 0 0 var(--u); }
+  .sheet { padding: calc(var(--u) * 1.5) var(--u); margin-bottom: calc(var(--u) / 2); }
+  h1 { font-size: 36px; line-height: 46px; }
+  h2 { font-size: 24px; line-height: 34px; }
+  .colophon { padding: 0 calc(var(--u) * 1.5) var(--u); }
+}
+@media (max-width: 599px) {
+  body { font-size: 17px; line-height: 28px; }
+  .lede { font-size: 18px; line-height: 29px; }
+  .steps > li { padding-left: 44px; }
+  .tbl.fit { min-width: 0; font-size: 15px; }
+  .tbl.fit th, .tbl.fit td { padding-right: 10px; }
+  .tbl.fit td:first-child { overflow-wrap: normal; }
+  /* 그림은 단계 번호 자리와 종이 여백까지 써서 크게 보인다 */
+  .shot { margin-right: -16px; margin-left: -16px; }
+  .steps .shot { margin-left: -60px; }
+  .steps > li::before { width: 30px; height: 30px; font-size: 15px; top: 2px; }
+  .site { gap: 18px; }
+  .site a { font-size: 14px; }
+}
+@media (max-width: 419px) {
+  .wordmark { font-size: 16px; }
+  .btn { font-size: 14px; padding: 0 10px; }
+  .sheet { padding: var(--u) 20px; }
+  h1 { font-size: 30px; line-height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

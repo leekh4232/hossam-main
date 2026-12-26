@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hossam Notebook Theme</title>
+<meta name="description" content="VS Code에서 Jupyter 노트북의 마크다운 셀을 Hossam MD Viewer와 같은 Indigo 테마로 보여 주는 확장입니다.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://hossam.kr/apps/hossam-ipynb-theme/">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="../hossam-nav.css">
+</head>
+<body>
+
+<a class="skip" href="#top">본문으로 건너뛰기</a>
+
+<nav class="hossam-nav" data-app="hossam-ipynb-theme" aria-label="호쌤 사이트"><div class="head-in"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="head">
+  <div class="head-in">
+    <a class="wordmark" href="./">Hossam Notebook Theme</a>
+    <a class="btn" href="https://marketplace.visualstudio.com/items?itemName=leekh.hossam-notebook-theme" target="_blank" rel="noopener">VS Code에 설치</a>
+    <nav class="site" aria-label="사이트 메뉴">
+      <a href="index.html" aria-current="page">소개</a>
+      <a href="install.html">설치</a>
+      <a href="usage.html">사용법</a>
+      <a href="trouble.html">문제 해결</a>
+    </nav>
+  </div>
+</header>
+
+<main class="desk" id="top">
+<article class="sheet"><div class="doc">
+  <h1>Hossam Notebook Theme</h1>
+  <p class="lede">VS Code에서 Jupyter 노트북(<code>.ipynb</code>)을 열면 마크다운 셀이 <a href="https://github.com/leekh4232/hossam-md-viewer" target="_blank" rel="noopener">Hossam MD Viewer</a>와 같은 Indigo 테마로 보입니다. 수업 자료를 MD Viewer나 NotePDF로 볼 때와 비슷한 모양으로 VS Code 안에서 바로 읽을 수 있습니다.</p>
+  <p class="cta"><a class="get" href="install.html">설치하기</a> <a class="get alt" href="usage.html">그림으로 따라 하는 사용법</a></p>
+
+  <figure class="shot"><a href="assets/img/manual/light-01.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/light-01-m.webp" width="430" height="578"><img src="assets/img/manual/light-01.webp" width="672" height="578" alt="밝은 VS Code에서 본 노트북입니다. 제목 밑줄, 제목 왼쪽 막대, 인라인 코드 칩, 표가 바뀐 모양입니다." loading="lazy"></picture></a><figcaption>밝은 VS Code에서 본 노트북입니다. 제목 밑줄, 제목 왼쪽 막대, 인라인 코드 칩, 표가 바뀐 모양입니다.</figcaption></figure>
+  <figure class="shot"><a href="assets/img/manual/dark-01.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/dark-01-m.webp" width="430" height="578"><img src="assets/img/manual/dark-01.webp" width="672" height="578" alt="어두운 VS Code에서 본 같은 노트북입니다." loading="lazy"></picture></a><figcaption>어두운 VS Code에서 본 같은 노트북입니다.</figcaption></figure>
+
+  <h2 id="what">하는 일</h2>
+  <ul>
+    <li><strong>마크다운 셀 테마</strong> 설치만 하면 바로 적용됩니다. 제목, 인용문, 표, 인라인 코드가 Indigo 테마 모양으로 바뀝니다.</li>
+    <li><strong>밝은 화면 · 어두운 화면</strong> VS Code 테마가 밝으면 밝은 색, 어두우면 어두운 색을 씁니다.</li>
+    <li><strong>노트북에만 적용</strong> 마크다운 셀 모양만 바꾸고 VS Code 자체의 색 테마는 바꾸지 않습니다.</li>
+    <li><strong>도움말</strong> 노트북 위쪽 도구 모음의 <span class="ui">…</span> 메뉴나 명령 팔레트에서 <span class="ui">노트북 테마 도움말</span>을 누르면 <a href="usage.html">사용법</a>이 열립니다.</li>
+    <li><strong>불편한 점 보내기</strong> 명령 팔레트에서 <span class="ui">불편한 점 보내기</span>를 실행해 제목과 내용을 적어 보내면 GitHub의 공개 이슈로 등록됩니다.</li>
+  </ul>
+
+  <h2 id="start">시작하기</h2>
+  <ol class="steps">
+    <li><strong>설치</strong> VS Code 확장 보기에서 <span class="ui">Hossam Notebook Theme</span>을 검색해 설치합니다. 자세한 순서는 <a href="install.html">설치</a> 쪽에 있습니다.</li>
+    <li><strong>노트북 열기</strong> <code>.ipynb</code> 파일을 열면 마크다운 셀이 새 모양으로 보입니다. <a href="usage.html">사용법</a> 쪽에서 예제 파일로 따라 하는 실습, 기능별 순서, 끄는 법을 그림으로 안내합니다.</li>
+    <li><strong>막히면</strong> 모양이 바뀌지 않거나 글꼴이 다르게 보이면 <a href="trouble.html">문제 해결</a> 쪽을 봅니다.</li>
+  </ol>
+
+  <p class="fact">VS Code 1.84 이상의 기본 노트북 편집기에서 동작합니다. JupyterLab, Jupyter Notebook 웹 화면, Google Colab에는 적용되지 않습니다. 따로 켤 설정은 없습니다.</p>
+
+  <h2 id="license">라이선스</h2>
+  <p>MIT License로 공개합니다. 마크다운 셀 테마와 색은 같은 MIT 라이선스인 Hossam MD Viewer와 NotePDF에서 가져왔으며, 출처는 <a href="https://github.com/leekh4232/hossam-ipynb-theme/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener">THIRD_PARTY_NOTICES.md</a>에 있습니다.</p>
+</div></article>
+</main>
+
+<footer class="colophon">
+  <p>© 2026 이광호 · MIT License</p>
+  <p><a href="https://github.com/leekh4232/hossam-ipynb-theme" target="_blank" rel="noopener">GitHub 저장소</a> · <a href="https://marketplace.visualstudio.com/items?itemName=leekh.hossam-notebook-theme" target="_blank" rel="noopener">VS Code Marketplace</a></p>
+</footer>
+
+</body>
+</html>

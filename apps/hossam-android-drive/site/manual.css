@@ -1,0 +1,54 @@
+/* 사용법 페이지에만 쓰는 모양. 색과 글자는 site.css의 값을 그대로 쓴다. */
+.manual-head { padding-top: clamp(28px, 4vw, 48px); }
+.manual-head > p { max-width: 38em; margin-top: 16px; color: var(--ink-2); font-size: 1.1875rem; line-height: 1.6; }
+.manual-head .actions { margin-top: 24px; }
+.toc { margin-top: 40px; padding: clamp(20px, 3vw, 32px); border-radius: 16px; background: var(--paper-2); }
+.toc h2 { font-size: 1.1875rem; }
+.toc ol { display: grid; gap: 4px 40px; margin-top: 12px; padding-left: 1.4em; }
+.toc ol ol { margin-top: 0; list-style: none; padding-left: 0; }
+@media (min-width: 760px) { .toc > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.part { margin-top: clamp(72px, 9vw, 120px); }
+.part > p, .part > ul, .lab > p, .lab > ul { max-width: 40em; margin-top: 16px; }
+.part > ul, .lab > ul { padding-left: 1.2em; }
+.part > h3, .lab { scroll-margin-top: 32px; }
+.part > h3 { margin-top: 56px; font-size: 1.375rem; }
+.lab { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+.lab > h3 { font-size: 1.5rem; }
+.goal { display: grid; gap: 4px 16px; margin-top: 16px; }
+.goal div { display: grid; grid-template-columns: 5em minmax(0, 1fr); }
+.goal dt { font-weight: 700; }
+
+/* 단계마다 글과 그림이 짝을 이룬다. 좁으면 그림이 글 아래로 간다. */
+.steps { display: grid; gap: 40px; margin-top: 32px; list-style: none; counter-reset: step; }
+.steps > li { display: grid; gap: 20px 56px; padding-left: 44px; position: relative; counter-increment: step; }
+.steps > li::before { content: counter(step); position: absolute; left: 0; top: 0; color: var(--link); font-size: 1.5rem; font-weight: 700; line-height: 1.8rem; }
+.steps > li > div { min-width: 0; }
+.steps p + p, .steps p + ul, .steps p + pre, .steps pre + p, .steps ul + p { margin-top: 10px; }
+.steps ul { padding-left: 1.2em; }
+.fig img { width: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.fig.app img { width: min(360px, 100%); }
+.fig.wide img { width: min(660px, 100%); }
+@media (min-width: 900px) {
+  .steps > li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .steps > li > .solo { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .steps > li { padding-left: 0; }
+  .steps > li > div:first-of-type { padding-left: 36px; }
+}
+
+.tour { display: grid; gap: 32px 56px; align-items: start; margin-top: 24px; }
+.tour ol { display: grid; gap: 12px; padding-left: 1.6em; }
+.tour li::marker { color: var(--link); font-weight: 700; }
+@media (min-width: 900px) { .tour { grid-template-columns: 380px minmax(0, 1fr); } }
+
+.note { max-width: 40em; margin-top: 20px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.part pre { max-width: 100%; margin-top: 12px; font-size: 0.9375rem; }
+.table { margin-top: 20px; overflow-x: auto; }
+.table table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table th:first-child { min-width: 9em; }
+kbd { padding: 2px 7px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); font: 600 0.9em var(--sans); white-space: nowrap; }
+
+.part > .fig { margin-top: 20px; }

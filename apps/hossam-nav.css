@@ -1,0 +1,54 @@
+/* 모든 앱 소개 페이지의 맨 위에 같은 이름과 순서로 보이는 「hossam.kr · 블로그」 메뉴.
+   폭은 안쪽 div에 붙인 각 사이트의 클래스가, 색은 아래에서 각 사이트의 변수가 정한다. */
+.hossam-nav {
+  display: block;
+  background: var(--nav-bg, transparent);
+  color: var(--nav-ink, inherit);
+  border-bottom: 1px solid var(--nav-line, color-mix(in srgb, currentColor 22%, transparent));
+}
+.hossam-nav > div {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  gap: 24px;
+  height: auto;
+  min-height: 0;
+  padding-block: 0;
+}
+.hossam-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hossam-nav a:hover { color: inherit; text-decoration: underline; }
+
+/* firewall, app-manager, idea-board는 머리의 배경 안에 들어가므로 그 색을 그대로 물려받는다. */
+[data-app="hossam-pdf-viewer"] { --nav-bg: var(--bg); --nav-ink: var(--ink-2); --nav-line: var(--line); }
+[data-app="hossam-md-viewer"] { --nav-ink: var(--sub); --nav-line: var(--line); }
+[data-app="hossam-notepdf"],
+[data-app="hossam-ipynb-theme"] { --nav-ink: var(--ink-2); --nav-line: var(--hair); }
+[data-app="hossam-android-drive"] { --nav-ink: var(--ink-2); --nav-line: var(--line); }
+[data-app="hossam-repo-sync"] { --nav-ink: var(--color-ink-2); --nav-line: var(--color-rule); }
+[data-app="hossam-orcaboard"] { --nav-ink: var(--soft); --nav-line: var(--line); }
+[data-app="hossam-orcaboard"] > div { padding-inline: 24px; }
+[data-app="hossam-site-manager"] { --nav-ink: var(--color-muted); --nav-line: var(--color-rule); }
+[data-app="hossam-soriamp"] { --nav-ink: var(--dim); --nav-line: var(--line); }
+[data-app="hossam-text2epub"] { --nav-ink: var(--ink-2); --nav-line: var(--hair); }
+[data-app="hossam-vsmdir"] { --nav-ink: var(--muted); --nav-line: var(--line); }
+[data-app="hossam-open-with-slidev-for-vscode"],
+[data-app="hossam-open-with-slidev-for-ai"] { --nav-bg: var(--color-field); --nav-ink: var(--color-on-field); }
+[data-app="hossam-open-with-slidev-for-ops"] { --nav-bg: var(--field); --nav-ink: var(--on-field); }
+[data-app="hossam-lecture-studio"] { --nav-bg: var(--marker); --nav-ink: var(--ink); --nav-line: var(--field-rule); }
+
+@media (max-width: 700px) {
+  [data-app="hossam-orcaboard"] > div { padding-inline: 20px; }
+}
+@media print {
+  .hossam-nav { display: none; }
+}
