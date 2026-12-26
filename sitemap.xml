@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hossam.kr/</loc></url>
+  <url><loc>https://hossam.kr/skills/</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-pdf-viewer/</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-pdf-viewer/help.html</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-pdf-viewer/install.html</loc></url>
@@ -52,4 +53,14 @@
   <url><loc>https://hossam.kr/apps/hossam-app-manager/manual.html</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-lecture-studio/</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-lecture-studio/manual.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/hossam.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/components.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/lab.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/jussam.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/cupertino.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/editorial.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/onair.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/noel.html</loc></url>
+  <url><loc>https://hossam.kr/slidev-themes/mitten.html</loc></url>
 </urlset>

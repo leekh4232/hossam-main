@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slidev Themes</title>
+<meta name="description" content="Slidev 테마 여덟 가지: 코딩 강의용 hossam, LAB 실습용 lab, 특강·발표용 jussam, 큰 무대 발표용 cupertino, 보고서 발표용 editorial, 영상 녹화용 onair, 시즌 테마 noel · mitten. 모든 테마가 목차 사이드바와 밝은·어두운 테마 전환을 지원하고, 컴포넌트 73종을 똑같이 쓴다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://hossam.kr/slidev-themes/">
+<meta property="og:title" content="Slidev Themes">
+<meta property="og:description" content="Slidev 테마 여덟 가지: 코딩 강의용 hossam, LAB 실습용 lab, 특강·발표용 jussam, 큰 무대 발표용 cupertino, 보고서 발표용 editorial, 영상 녹화용 onair, 시즌 테마 noel · mitten. 모든 테마가 목차 사이드바와 밝은·어두운 테마 전환을 지원한다.">
+<meta property="og:url" content="https://hossam.kr/slidev-themes/">
+<meta property="og:image" content="https://hossam.kr/slidev-themes/img/lecture-cover.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="code.css">
+<link rel="stylesheet" href="../apps/hossam-nav.css">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f8fa;
+    --surface-2: #eef1f4;
+    --line: #d0d7de;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --hossam: #0969da;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    background: radial-gradient(900px 480px at 30% -140px, rgba(124, 92, 255, 0.14), transparent 70%) no-repeat,
+      radial-gradient(700px 420px at 85% -120px, rgba(255, 61, 154, 0.09), transparent 70%) no-repeat,
+      var(--bg);
+    color: var(--fg);
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    line-height: 1.65;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+  code { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 0.9em; background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 0.1em 0.4em; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+
+  header { text-align: center; padding: 72px 0 36px; }
+  h1 { font-size: clamp(34px, 7vw, 56px); font-weight: 900; letter-spacing: -0.02em; margin: 0 0 10px; }
+  h1 span { background: linear-gradient(120deg, #5fc9f8, #7c5cff 50%, #ff3d9a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tagline { font-size: clamp(17px, 2.6vw, 20px); color: var(--muted); max-width: 620px; margin: 0 auto 26px; }
+  .tagline b { color: var(--fg); }
+  .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; padding: 11px 18px; border-radius: 11px; font-weight: 700; text-decoration: none; border: 1px solid var(--line); background: var(--surface); }
+  .btn:hover { border-color: var(--muted); }
+  .btn.primary { background: linear-gradient(135deg, #5fc9f8, #7c5cff 55%, #ff3d9a); color: #fff; border: 0; }
+
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 20px; }
+  .badges img { height: 20px; display: block; }
+  .badges a { line-height: 0; }
+  h2 { font-size: 22px; margin: 52px 0 16px; }
+  .theme { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; margin-bottom: 22px; }
+  .theme-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+  .theme h3 { font-size: 26px; margin: 0; font-family: ui-monospace, 'SF Mono', Menlo, monospace; }
+  .badge { font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 2px 10px; }
+  .theme p.desc { color: var(--muted); margin: 6px 0 16px; }
+  .theme { border-top: 3px solid var(--c); }
+  .theme .links a { color: var(--c); }
+  .shots { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; align-items: start; }
+  .shots a:first-child { grid-row: span 2; }
+  .shots a { display: block; }
+  .shots a:hover img { border-color: var(--c); }
+  .pick { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .pick th, .pick td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .pick th { background: var(--surface-2); }
+  .pick th, .pick td:not(:last-child) { white-space: nowrap; }
+  .pick td:first-child a { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-weight: 700; text-decoration: none; }
+  .pick tr:last-child td { border-bottom: 0; }
+  .pick-wrap { overflow-x: auto; }
+  .shots img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+  .links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 16px; font-weight: 700; }
+  .links a { text-decoration: none; }
+
+  .use { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  .box { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+  .box h3 { margin: 0 0 8px; font-size: 18px; }
+  .box h3 a { color: var(--hossam); text-decoration: none; }
+  .box p { margin: 6px 0; color: var(--muted); }
+  pre { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; overflow-x: auto; font-size: 14px; line-height: 1.55; margin: 12px 0 0; }
+  pre code { background: none; border: 0; padding: 0; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 26px 0 44px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+  footer a { color: var(--hossam); text-decoration: none; }
+
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
+    .use { grid-template-columns: minmax(0, 1fr); }
+    .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .shots a:first-child { grid-column: 1 / -1; grid-row: auto; }
+  }
+</style>
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Slidev Themes",
+  "description": "Slidev 테마 여덟 가지. hossam: 코딩 강의용, 직각 상자, 표지 · 간지 · 카드형 · 웹진형 · 인포그래픽 · 무대(stage) · 동영상(video) 레이아웃, 콜아웃 · 프롬프트 · 출력 · 타일 · 핵심 한 줄 · 칩, 캐릭터(Mascot) · 개념 설명(Punch · Strike · Versus · Quote · DoDont · Pick) 컴포넌트. lab: LAB 실습용, 옅은 색 면의 직각 상자, 코딩 테스트 문제 상자(Problem), palette: teal 색 묶음. jussam: 특강·발표용, 검정 바탕 메시 그라디언트, 둥근 카드, 카드 · 스탯 · 히어로 · 차트(게이지 · 슬로프 · 미터 · 막대 · 퍼널 · 분기 · 타임라인 · 로드맵) 컴포넌트. cupertino: 큰 무대 발표용(비공식, 애플과 관계없음), 순검정 바탕 가운데 정렬 표지 · 간지, 큰 문장 · 큰 숫자, 크기가 다른 둥근 카드를 붙이는 벤토 배치, 사이드바 기본 끔. editorial: 보고서 발표용 편집 디자인, 연세블루 · 금색 선, 인포그래픽 컴포넌트 15종. onair: 유튜브 영상 녹화용, 처음 열면 어두운 바탕, 상단 시리즈 바 · 둥근 카드 · 진행자 캐릭터, 클릭 단계마다 움직이는 흰 보드(단계별 제목 · 커서 · 흐름도 · 채팅 · 일정 막대 · 픽셀 로봇), 쪽에 들어서면 재생되는 동영상, 레이아웃 cover · section · default · video, hossam에서 옮긴 상자 · 개념 설명(Punch · Strike · Versus …) · 캐릭터(Mascot) 컴포넌트. noel: 크리스마스 밤 테마(전나무색 · 금색 선 · 눈 내림), jussam 컴포넌트. mitten: 귀여운 겨울 테마(눈송이 · 목도리 줄무늬), place · photos 레이아웃. 여덟 테마 공통: 왼쪽 목차 사이드바(sidebar: true | false), 밝은·어두운 테마 전환(d 키, colorMode), 원고 md 보기(manuscript), 본문 배율(fontScale), 쪽 번호.",
+  "url": "https://hossam.kr/slidev-themes/",
+  "codeRepository": "https://github.com/leekh4232/slidev-themes",
+  "programmingLanguage": [
+    "Vue",
+    "CSS",
+    "TypeScript"
+  ],
+  "runtimePlatform": "Slidev",
+  "license": "https://opensource.org/licenses/MIT",
+  "inLanguage": "ko",
+  "author": {
+    "@type": "Person",
+    "name": "이광호",
+    "email": "leekh4232@gmail.com"
+  }
+}
+</script>
+</head>
+<body>
+<nav class="hossam-nav" data-app="slidev-themes" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header>
+  <div class="wrap">
+    <h1><span>Slidev</span> Themes</h1>
+    <p class="tagline"><a href="https://sli.dev">Slidev</a> 테마 여덟 가지.<br>모든 테마에 목차 사이드바가 있고, d 키로 밝은 · 어두운 테마를 바꿉니다.<br>컴포넌트 73종은 모든 테마에서 똑같이 쓰고, 테마는 색 · 글꼴 · 모서리만 바꿉니다(<a href="components.html">컴포넌트 갤러리</a>).</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/leekh4232/slidev-themes">GitHub에서 보기</a>
+      <a class="btn" href="https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/">Open with Slidev</a>
+    </div>
+    <div class="badges">
+      <a href="https://sli.dev"><img src="https://img.shields.io/badge/Slidev-theme-2b90b6" alt="Slidev theme" height="20"></a>
+      <img src="https://img.shields.io/badge/theme-hossam-0969da" alt="theme hossam" height="20">
+      <img src="https://img.shields.io/badge/theme-lab-2f6bf2" alt="theme lab" height="20">
+      <img src="https://img.shields.io/badge/theme-jussam-7928ca" alt="theme jussam" height="20">
+      <img src="https://img.shields.io/badge/theme-cupertino-0066cc" alt="theme cupertino" height="20">
+      <img src="https://img.shields.io/badge/theme-editorial-1f4e9e" alt="theme editorial" height="20">
+      <img src="https://img.shields.io/badge/theme-onair-17a865" alt="theme onair" height="20">
+      <img src="https://img.shields.io/badge/theme-noel-1f6b45" alt="theme noel" height="20">
+      <img src="https://img.shields.io/badge/theme-mitten-c2416b" alt="theme mitten" height="20">
+      <a href="https://github.com/leekh4232/slidev-themes/commits/main"><img src="https://img.shields.io/github/last-commit/leekh4232/slidev-themes?color=7c5cff" alt="Last commit" height="20"></a>
+      <a href="https://marketplace.visualstudio.com/items?itemName=leekh.open-with-slidev"><img src="https://img.shields.io/badge/Open%20with%20Slidev-VS%20Code-007ACC" alt="Open with Slidev" height="20"></a>
+      <a href="https://github.com/leekh4232/slidev-themes/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="License MIT" height="20"></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>테마 고르기</h2>
+  <div class="pick-wrap">
+    <table class="pick">
+      <thead><tr><th>테마</th><th>종류</th><th>어울리는 덱</th></tr></thead>
+      <tbody>
+        <tr><td><a href="hossam.html" style="color:#0969da">hossam</a></td><td>강의</td><td>코딩 수업 교안. 코드 · 프롬프트 · 출력이 많은 쪽</td></tr>
+        <tr><td><a href="lab.html" style="color:#2f6bf2">lab</a></td><td>실습</td><td>LAB 실습 덱. 문제 · 풀이 단계가 있는 실습, 흰 바탕 과목(teal)</td></tr>
+        <tr><td><a href="jussam.html" style="color:#7928ca">jussam</a></td><td>발표</td><td>특강 · 세미나. 큰 숫자와 차트로 말하는 발표</td></tr>
+        <tr><td><a href="cupertino.html" style="color:#0066cc">cupertino</a></td><td>발표</td><td>제품 · 서비스 발표. 한 화면에 큰 문장이나 숫자 하나</td></tr>
+        <tr><td><a href="editorial.html" style="color:#1f4e9e">editorial</a></td><td>발표</td><td>분석 보고서 평가 · 피드백. 근거를 표 · 인포그래픽으로 정리</td></tr>
+        <tr><td><a href="onair.html" style="color:#0f7a49">onair</a></td><td>영상</td><td>유튜브 영상 녹화. 키를 누를 때마다 쌓이는 장면 · 동영상 클립 · 진행자 캐릭터</td></tr>
+        <tr><td><a href="noel.html" style="color:#1f6b45">noel</a></td><td>시즌</td><td>크리스마스 · 연말 모임 · 겨울 행사</td></tr>
+        <tr><td><a href="mitten.html" style="color:#c2416b">mitten</a></td><td>시즌</td><td>겨울 나들이 · 여행 계획. 장소와 사진이 많은 덱</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>테마</h2>
+  <p class="tagline" style="margin:0 0 18px;max-width:none;font-size:16px">그림을 누르면 그 테마의 쪽 모양을 모두 모은 미리보기로 갑니다.</p>
+
+  <section class="theme" id="hossam" style="--c: #0969da">
+    <div class="theme-head"><h3>hossam</h3><span class="badge">강의</span></div>
+    <p class="desc">코딩 강의용 테마입니다. 처음 열면 어두운 바탕이고 d 키로 밝게 바꿉니다. 상자는 모두 직각(가는 선과 윗선)이고, 표지 · 간지 · 카드형 · 웹진형 · 인포그래픽 · 무대 레이아웃과 콜아웃 · 프롬프트 · 출력 · 타일 · 핵심 한 줄 · 칩 상자, 캐릭터와 개념 설명 컴포넌트가 있습니다.</p>
+    <div class="shots">
+        <a href="hossam.html#preview"><img src="img/hossam-cover.jpg" alt="hossam 미리보기 cover" loading="lazy"></a>
+        <a href="hossam.html#preview"><img src="img/hossam-code.jpg" alt="hossam 미리보기 code" loading="lazy"></a>
+        <a href="hossam.html#preview"><img src="img/hossam-cards.jpg" alt="hossam 미리보기 cards" loading="lazy"></a>
+        <a href="hossam.html#preview"><img src="img/hossam-prompt.jpg" alt="hossam 미리보기 prompt" loading="lazy"></a>
+        <a href="hossam.html#preview"><img src="img/hossam-tiles-light.jpg" alt="hossam 미리보기 tiles-light" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="hossam.html#preview">미리보기 전체 →</a>
+      <a href="hossam.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/hossam">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="lab" style="--c: #2f6bf2">
+    <div class="theme-head"><h3>lab</h3><span class="badge">실습</span></div>
+    <p class="desc">LAB 실습용 테마입니다. hossam의 사이드바와 직각 상자를 쓰면서 옅은 색 면으로 칠하고, 코딩 테스트 문제 상자(Problem)가 있습니다. 기본은 파랑 · 보라이고 <code>palette: teal</code>을 적으면 흰 바탕에 어울리는 청록 · 남색으로 바뀝니다.</p>
+    <div class="shots">
+        <a href="lab.html#preview"><img src="img/lab-cover.jpg" alt="lab 미리보기 cover" loading="lazy"></a>
+        <a href="lab.html#preview"><img src="img/lab-problem.jpg" alt="lab 미리보기 problem" loading="lazy"></a>
+        <a href="lab.html#preview"><img src="img/lab-prompt.jpg" alt="lab 미리보기 prompt" loading="lazy"></a>
+        <a href="lab.html#preview"><img src="img/lab-tiles.jpg" alt="lab 미리보기 tiles" loading="lazy"></a>
+        <a href="lab.html#preview"><img src="img/lab-teal-cover.jpg" alt="lab 미리보기 teal-cover" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="lab.html#preview">미리보기 전체 →</a>
+      <a href="lab.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/lab">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="jussam" style="--c: #7928ca">
+    <div class="theme-head"><h3>jussam</h3><span class="badge">발표</span></div>
+    <p class="desc">특강 · 발표용 테마입니다. 검정 바탕에 메시 그라디언트 표지, 파트별 시그니처 색, 둥근 카드를 쓰고 스탯 · 히어로 · 전후 비교 · 차트(게이지 · 슬로프 · 미터 · 막대 · 퍼널 · 분기 · 타임라인 · 로드맵) 컴포넌트로 숫자가 많은 발표를 만듭니다.</p>
+    <div class="shots">
+        <a href="jussam.html#preview"><img src="img/jussam-cover.jpg" alt="jussam 미리보기 cover" loading="lazy"></a>
+        <a href="jussam.html#preview"><img src="img/jussam-stat.jpg" alt="jussam 미리보기 stat" loading="lazy"></a>
+        <a href="jussam.html#preview"><img src="img/jussam-roadmap.jpg" alt="jussam 미리보기 roadmap" loading="lazy"></a>
+        <a href="jussam.html#preview"><img src="img/jussam-gauge-slope.jpg" alt="jussam 미리보기 gauge-slope" loading="lazy"></a>
+        <a href="jussam.html#preview"><img src="img/jussam-cover-light.jpg" alt="jussam 미리보기 cover-light" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="jussam.html#preview">미리보기 전체 →</a>
+      <a href="jussam.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/jussam">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="cupertino" style="--c: #0066cc">
+    <div class="theme-head"><h3>cupertino</h3><span class="badge">발표</span></div>
+    <p class="desc">큰 무대 발표용 테마입니다. 순검정 바탕 가운데에 아주 큰 제목과 짧은 보조 문장을 두고, 큰 숫자와 크기가 다른 둥근 카드(벤토)로 한 화면에 메시지 하나씩 보여 줍니다. d 키로 흰 바탕이 됩니다. 애플 발표 무대의 분위기를 참고한 비공식 테마이며 애플과 관계가 없습니다.</p>
+    <div class="shots">
+        <a href="cupertino.html#preview"><img src="img/cupertino-cover.jpg" alt="cupertino 미리보기 cover" loading="lazy"></a>
+        <a href="cupertino.html#preview"><img src="img/cupertino-bento.jpg" alt="cupertino 미리보기 bento" loading="lazy"></a>
+        <a href="cupertino.html#preview"><img src="img/cupertino-number.jpg" alt="cupertino 미리보기 number" loading="lazy"></a>
+        <a href="cupertino.html#preview"><img src="img/cupertino-beforeafter.jpg" alt="cupertino 미리보기 beforeafter" loading="lazy"></a>
+        <a href="cupertino.html#preview"><img src="img/cupertino-light-cover.jpg" alt="cupertino 미리보기 light-cover" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="cupertino.html#preview">미리보기 전체 →</a>
+      <a href="cupertino.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/cupertino">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="editorial" style="--c: #1f4e9e">
+    <div class="theme-head"><h3>editorial</h3><span class="badge">발표</span></div>
+    <p class="desc">보고서 · 평가 자료처럼 숫자와 근거를 차분하게 보여 주는 발표용 테마입니다. 연세블루 색면과 금색 가는 선, 굵은 제목과 가는 큰 번호를 대비시킨 편집 디자인이고, 배열만 넘기면 그려지는 인포그래픽 컴포넌트 15종이 있습니다.</p>
+    <div class="shots">
+        <a href="editorial.html#preview"><img src="img/editorial-cover.jpg" alt="editorial 미리보기 cover" loading="lazy"></a>
+        <a href="editorial.html#preview"><img src="img/editorial-bars.jpg" alt="editorial 미리보기 bars" loading="lazy"></a>
+        <a href="editorial.html#preview"><img src="img/editorial-hypogrid.jpg" alt="editorial 미리보기 hypogrid" loading="lazy"></a>
+        <a href="editorial.html#preview"><img src="img/editorial-lanes.jpg" alt="editorial 미리보기 lanes" loading="lazy"></a>
+        <a href="editorial.html#preview"><img src="img/editorial-dark-cover.jpg" alt="editorial 미리보기 dark-cover" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="editorial.html#preview">미리보기 전체 →</a>
+      <a href="editorial.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/editorial">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="onair" style="--c: #0f7a49">
+    <div class="theme-head"><h3>onair</h3><span class="badge">영상</span></div>
+    <p class="desc">유튜브 영상을 녹화할 때 화면에 띄우는 테마입니다. 둥근 카드와 초록 강조색을 쓰고, 위에는 시리즈 · 파트 · 쪽 제목 바를 붙입니다. 키를 누를 때마다 흰 보드에 흐름도 · 채팅 · 일정이 한 단계씩 쌓이고, 동영상은 그 쪽에 들어서면 재생됩니다. 진행자 캐릭터와 픽셀 로봇을 세울 수 있습니다.</p>
+    <div class="shots">
+        <a href="onair.html#preview"><img src="img/onair-cover.jpg" alt="onair 미리보기 cover" loading="lazy"></a>
+        <a href="onair.html#preview"><img src="img/onair-flow-4.jpg" alt="onair 미리보기 flow" loading="lazy"></a>
+        <a href="onair.html#preview"><img src="img/onair-video.jpg" alt="onair 미리보기 video" loading="lazy"></a>
+        <a href="onair.html#preview"><img src="img/onair-chat.jpg" alt="onair 미리보기 chat" loading="lazy"></a>
+        <a href="onair.html#preview"><img src="img/onair-org.jpg" alt="onair 미리보기 org" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="onair.html#preview">미리보기 전체 →</a>
+      <a href="onair.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/onair">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="noel" style="--c: #1f6b45">
+    <div class="theme-head"><h3>noel</h3><span class="badge">시즌</span></div>
+    <p class="desc">크리스마스 · 연말 발표용 테마입니다. 짙은 전나무색 밤 바탕에 금색 가는 선과 빨강 포인트, 명조 제목을 쓰고 눈이 천천히 내립니다. 레이아웃과 컴포넌트는 jussam과 같아 테마 경로만 바꾸면 jussam 덱을 그대로 열 수 있습니다.</p>
+    <div class="shots">
+        <a href="noel.html#preview"><img src="img/noel-cover.jpg" alt="noel 미리보기 cover" loading="lazy"></a>
+        <a href="noel.html#preview"><img src="img/noel-stat.jpg" alt="noel 미리보기 stat" loading="lazy"></a>
+        <a href="noel.html#preview"><img src="img/noel-timeline.jpg" alt="noel 미리보기 timeline" loading="lazy"></a>
+        <a href="noel.html#preview"><img src="img/noel-cards.jpg" alt="noel 미리보기 cards" loading="lazy"></a>
+        <a href="noel.html#preview"><img src="img/noel-light-cover.jpg" alt="noel 미리보기 light-cover" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="noel.html#preview">미리보기 전체 →</a>
+      <a href="noel.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/noel">소스 →</a>
+    </div>
+  </section>
+  <section class="theme" id="mitten" style="--c: #c2416b">
+    <div class="theme-head"><h3>mitten</h3><span class="badge">시즌</span></div>
+    <p class="desc">겨울 나들이 · 여행 계획용 귀여운 테마입니다. 눈송이와 목도리 줄무늬로 꾸미고, 장소 소개(place)와 사진 모음(photos)을 엽서처럼 꾸밉니다.</p>
+    <div class="shots">
+        <a href="mitten.html#preview"><img src="img/mitten-cover.jpg" alt="mitten 미리보기 cover" loading="lazy"></a>
+        <a href="mitten.html#preview"><img src="img/mitten-place.jpg" alt="mitten 미리보기 place" loading="lazy"></a>
+        <a href="mitten.html#preview"><img src="img/mitten-photos.jpg" alt="mitten 미리보기 photos" loading="lazy"></a>
+        <a href="mitten.html#preview"><img src="img/mitten-timeline.jpg" alt="mitten 미리보기 timeline" loading="lazy"></a>
+        <a href="mitten.html#preview"><img src="img/mitten-dark.jpg" alt="mitten 미리보기 dark" loading="lazy"></a>
+    </div>
+    <div class="links">
+      <a href="mitten.html#preview">미리보기 전체 →</a>
+      <a href="mitten.html">사용법 →</a>
+      <a href="https://github.com/leekh4232/slidev-themes/tree/main/mitten">소스 →</a>
+    </div>
+  </section>
+
+  <h2>쓰는 법</h2>
+  <div class="use">
+    <div class="box">
+      <h3>1. 저장소 받기</h3>
+      <p>테마 폴더가 든 이 저장소를 받습니다. 새 버전은 <code>git pull</code>로 받습니다.</p>
+      <pre><code class="language-bash">git clone https://github.com/leekh4232/slidev-themes.git</code></pre>
+    </div>
+    <div class="box">
+      <h3>2. 경로로 지정</h3>
+      <p>md 파일 프런트매터에 테마 폴더 경로를 적고, 우클릭 → <b>Open with Slidev</b>(또는 <code>npx slidev slides.md</code>)로 엽니다.</p>
+      <pre><code class="language-yaml">---
+theme: ./slidev-themes/hossam   # lab · jussam · cupertino · editorial · onair · noel · mitten
+sidebar: true      # 생략하면 켬(cupertino는 끔)
+---</code></pre>
+    </div>
+  </div>
+
+  <h2>예제 덱</h2>
+  <div class="use">
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/lecture-example.md">lecture-example.md</a></h3>
+      <p>hossam · 파이썬 기초 3강</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/lab-example.md">lab-example.md</a></h3>
+      <p>lab · 파이썬 LAB 실습</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/jussam-example.md">jussam-example.md</a></h3>
+      <p>jussam · 분기 개발 생산성 리뷰</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/cupertino-example.md">cupertino-example.md</a></h3>
+      <p>cupertino · 산책 지도 앱 새 버전 발표</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/editorial-example.md">editorial-example.md</a></h3>
+      <p>editorial · 분석 보고서 평가 가이드</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/onair-example.md">onair-example.md</a></h3>
+      <p>onair · 양말 실종 사건 영상 한 편</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/noel-example.md">noel-example.md</a></h3>
+      <p>noel · 연말 가족 여행 계획</p>
+    </div>
+    <div class="box">
+      <h3><a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/mitten-example.md">mitten-example.md</a></h3>
+      <p>mitten · 겨울 실내 나들이 코스</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>이광호 · 아이티윌 수업용 · MIT License</span>
+    <span>VS Code에서 바로 쓰려면 <a href="https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/">Open with Slidev</a></span>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" data-manual></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-yaml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+<script>Prism.highlightAll();</script>
+</body>
+</html>

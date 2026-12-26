@@ -1,6 +1,6 @@
 # hossam.kr
 
-강사이자 개발자 이광호를 소개하는 한 페이지 사이트와 앱 18개의 소개 페이지임. 빌드 과정이 없는 정적 파일이며, `index.html`을 고치면 그대로 반영됨
+강사이자 개발자 이광호를 소개하는 한 페이지 사이트와 앱 18개의 소개 페이지, Slidev 테마 매뉴얼임. 빌드 과정이 없는 정적 파일이며, `index.html`을 고치면 그대로 반영됨
 
 ## 파일 구성
 
@@ -17,6 +17,8 @@
 - `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 큰 카드에 쓰는 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `apps/`: 앱마다 한 폴더인 소개 페이지와 사용법. 아래 「앱 소개 페이지」 참고
+- `slidev-themes/`: Slidev 테마의 소개 페이지, 테마별 매뉴얼, 컴포넌트 갤러리. 아래 「Slidev Themes」 참고
+- `skills/`: Claude Code 스킬과 커맨드의 소개 페이지(`https://hossam.kr/skills/`). 색과 글자는 `assets/style.css`, 맨 위 메뉴는 `apps/hossam-nav.css`를 함께 씀. 스킬 저장소는 비공개이므로 설치 안내와 저장소 링크는 넣지 않음. 스킬이 늘거나 줄면 글 속 개수도 고침
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
 
@@ -86,6 +88,16 @@
 ### 옛 주소
 
 `hpv.hossam.kr` 같은 앱별 주소와 `leekh4232.github.io/<저장소 이름>/`은 각 앱 저장소의 `gh-pages` 가지에 있는 넘김 페이지가 새 주소로 보냄. 이미 배포된 앱이 옛 주소를 열므로 이 가지와 도메인을 지우지 않음
+
+## Slidev Themes
+
+`slidev-themes/`가 `https://hossam.kr/slidev-themes/`로 공개됨. 2026-12-26에 [slidev-themes](https://github.com/leekh4232/slidev-themes) 저장소의 `docs/`에서 옮겨 왔으며, 이제 원본은 이 폴더임. 테마 코드와 예제 덱(`docs/examples/`), 그림을 찍는 도구(`tools/`)는 그 저장소에 있음
+
+- `index.html`, `<테마>.html`, `components.html`: 소개 페이지, 테마별 매뉴얼, 컴포넌트 갤러리
+- `components.html`과 `img/gallery/`: 테마 저장소의 `tools/gallery.py`가 만들므로 직접 고치지 않음
+- `img/`: 화면 캡처. 테마 저장소의 README와 다른 사이트도 이 주소의 그림을 쓰므로 이름을 바꾸지 않음
+- 앱 소개 페이지와 같은 규칙 적용: 상대 경로 링크, `hossam-nav` 메뉴, `canonical`, `sitemap.xml`, `llms.txt`
+- 테마를 고친 뒤 함께 고칠 것과 순서: 테마 저장소의 `CLAUDE.md`
 
 ## 최신 영상 갱신
 

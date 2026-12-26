@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cupertino 테마 · Slidev Themes</title>
+<meta name="description" content="애플 발표 무대 느낌의 발표용 Slidev 테마 cupertino: 기본은 순검정 바탕, 가운데 정렬 표지 · 간지, 한 화면에 큰 문장 하나, 큰 숫자, 벤토 카드. 밝은 테마도 지원한다. 애플과 관계없는 비공식 테마">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://hossam.kr/slidev-themes/cupertino.html">
+<meta property="og:title" content="cupertino 테마 · Slidev Themes">
+<meta property="og:description" content="애플 발표 무대 느낌의 발표용 Slidev 테마 cupertino: 기본은 순검정 바탕, 가운데 정렬 표지 · 간지, 한 화면에 큰 문장 하나, 큰 숫자, 벤토 카드. 밝은 테마도 지원한다. 애플과 관계없는 비공식 테마">
+<meta property="og:url" content="https://hossam.kr/slidev-themes/cupertino.html">
+<meta property="og:image" content="https://hossam.kr/slidev-themes/img/cupertino-cover.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="manual.css">
+<link rel="stylesheet" href="code.css">
+<link rel="stylesheet" href="../apps/hossam-nav.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "cupertino 테마 매뉴얼",
+  "description": "미리보기, 설정, 표지 · 큰 문장 · 큰 숫자 · 비교 · 벤토 카드 쪽 만들기, 레이아웃, 색과 글꼴, 모든 컴포넌트, 전체 예제.",
+  "url": "https://hossam.kr/slidev-themes/cupertino.html",
+  "inLanguage": "ko",
+  "about": {
+    "@type": "SoftwareSourceCode",
+    "name": "Slidev Themes · cupertino",
+    "codeRepository": "https://github.com/leekh4232/slidev-themes"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Slidev Themes",
+    "url": "https://hossam.kr/slidev-themes/"
+  }
+}
+</script>
+</head>
+<body>
+<nav class="hossam-nav" data-app="slidev-themes" aria-label="호쌤 사이트"><div><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<aside class="sidebar"><a class="brand" href="./">Slidev Themes</a><nav class="pages" aria-label="문서"><a href="hossam.html">hossam</a><a href="lab.html">lab</a><a href="jussam.html">jussam</a><a href="cupertino.html" class="current">cupertino</a><a href="editorial.html">editorial</a><a href="onair.html">onair</a><a href="noel.html">noel</a><a href="mitten.html">mitten</a><a href="components.html">컴포넌트 갤러리</a><a href="https://github.com/leekh4232/slidev-themes">GitHub</a></nav><nav class="toc" aria-label="이 페이지의 목차"><a href="#preview">미리보기</a><a href="#start">시작하기</a><a href="#sidebar">사이드바와 조작</a><a href="#patterns">발표 쪽 만들기</a><a href="#layouts">레이아웃</a><a href="#color">색과 글꼴</a><a href="#all">모든 컴포넌트</a><a href="#example">전체 예제</a></nav></aside>
+<main>
+<div class="hero"><h1>cupertino 테마 <span class="badge">발표</span></h1><p>큰 무대에서 하는 발표에 쓰는 테마다. 한 화면에 메시지 하나만 두고, 아주 큰 굵은 제목과 짧은 보조 문장으로 말한다. 처음 열면 순검정 바탕이고 d 키나 <code>colorMode: light</code>로 흰 바탕이 된다. 카드는 테두리와 그림자 없이 둥근 면으로만 그리고, 강조색은 파랑 하나를 쓴다. 은은한 그라디언트 글자는 표지 · 간지 · 큰 숫자에만 들어간다. 애플 발표 무대의 분위기를 참고해 새로 만든 <b>비공식 테마이며 애플(Apple Inc.)과 관계가 없다.</b> 애플의 글꼴 파일 · 로고 · 제품 사진은 들어 있지 않다.</p></div>
+<figure><img src="img/cupertino-cover.jpg" alt="표지(cover 레이아웃). 검정 바탕 가운데에 큰 제목과 보조 문장" loading="lazy"><figcaption>표지(cover 레이아웃). 제목의 <code>**굵게**</code> 부분만 그라디언트 글자가 된다.</figcaption></figure>
+<h2 id="preview">미리보기</h2>
+<p>예제 덱(<a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/cupertino-example.md">cupertino-example.md</a>)의 쪽을 그대로 찍었다. 앱과 수치는 모두 가상이다. 기본은 검정 바탕이고, 끝의 네 장은 밝은 테마다. 그림을 누르면 크게 본다.</p>
+<div class="gallery">
+<figure><a href="img/cupertino-cover.jpg"><img src="img/cupertino-cover.jpg" alt="cover: 표지. 굵게 쓴 부분만 그라디언트 글자" loading="lazy"></a><figcaption><b>cover</b> 표지. 굵게 쓴 부분만 그라디언트 글자</figcaption></figure>
+<figure><a href="img/cupertino-message.jpg"><img src="img/cupertino-message.jpg" alt="class: message: 큰 문장 하나" loading="lazy"></a><figcaption><b>class: message</b> 큰 문장 하나</figcaption></figure>
+<figure><a href="img/cupertino-number.jpg"><img src="img/cupertino-number.jpg" alt="Metric big: 큰 숫자 하나" loading="lazy"></a><figcaption><b>Metric big</b> 큰 숫자 하나</figcaption></figure>
+<figure><a href="img/cupertino-section.jpg"><img src="img/cupertino-section.jpg" alt="section: 간지" loading="lazy"></a><figcaption><b>section</b> 간지</figcaption></figure>
+<figure><a href="img/cupertino-bento.jpg"><img src="img/cupertino-bento.jpg" alt="class: bento: 크기가 다른 카드를 붙인 벤토" loading="lazy"></a><figcaption><b>class: bento</b> 크기가 다른 카드를 붙인 벤토</figcaption></figure>
+<figure><a href="img/cupertino-beforeafter.jpg"><img src="img/cupertino-beforeafter.jpg" alt="BeforeAfter: 전과 후 비교" loading="lazy"></a><figcaption><b>BeforeAfter</b> 전과 후 비교</figcaption></figure>
+<figure><a href="img/cupertino-stat.jpg"><img src="img/cupertino-stat.jpg" alt="Stat: 숫자 카드 세 장" loading="lazy"></a><figcaption><b>Stat</b> 숫자 카드 세 장</figcaption></figure>
+<figure><a href="img/cupertino-hbar.jpg"><img src="img/cupertino-hbar.jpg" alt="HBar: 가로 막대" loading="lazy"></a><figcaption><b>HBar</b> 가로 막대</figcaption></figure>
+<figure><a href="img/cupertino-quote.jpg"><img src="img/cupertino-quote.jpg" alt="Quote: 큰 인용" loading="lazy"></a><figcaption><b>Quote</b> 큰 인용</figcaption></figure>
+<figure><a href="img/cupertino-magazine.jpg"><img src="img/cupertino-magazine.jpg" alt="magazine: 왼쪽 글, 오른쪽 카드" loading="lazy"></a><figcaption><b>magazine</b> 왼쪽 글, 오른쪽 카드</figcaption></figure>
+<figure><a href="img/cupertino-cards.jpg"><img src="img/cupertino-cards.jpg" alt="cards: 같은 크기의 카드" loading="lazy"></a><figcaption><b>cards</b> 같은 크기의 카드</figcaption></figure>
+<figure><a href="img/cupertino-punch.jpg"><img src="img/cupertino-punch.jpg" alt="Punch: 한 방 문장" loading="lazy"></a><figcaption><b>Punch</b> 한 방 문장</figcaption></figure>
+<figure><a href="img/cupertino-closing.jpg"><img src="img/cupertino-closing.jpg" alt="cover: 마무리 표지" loading="lazy"></a><figcaption><b>cover</b> 마무리 표지</figcaption></figure>
+<figure><a href="img/cupertino-light-cover.jpg"><img src="img/cupertino-light-cover.jpg" alt="밝은 테마: 표지" loading="lazy"></a><figcaption><b>밝은 테마</b> 표지</figcaption></figure>
+<figure><a href="img/cupertino-light-bento.jpg"><img src="img/cupertino-light-bento.jpg" alt="밝은 테마: 벤토 카드" loading="lazy"></a><figcaption><b>밝은 테마</b> 벤토 카드</figcaption></figure>
+<figure><a href="img/cupertino-light-beforeafter.jpg"><img src="img/cupertino-light-beforeafter.jpg" alt="밝은 테마: 전과 후 비교" loading="lazy"></a><figcaption><b>밝은 테마</b> 전과 후 비교</figcaption></figure>
+<figure><a href="img/cupertino-light-stat.jpg"><img src="img/cupertino-light-stat.jpg" alt="밝은 테마: 숫자 카드" loading="lazy"></a><figcaption><b>밝은 테마</b> 숫자 카드</figcaption></figure>
+</div>
+<h2 id="start">시작하기</h2>
+<p>저장소를 받은 뒤(<code>git clone https://github.com/leekh4232/slidev-themes.git</code>) 프런트매터에 테마 폴더 경로(md 파일 기준)를 적는다. 첫 슬라이드의 프런트매터에는 덱 전체 설정과 표지 설정을 함께 적는다.</p>
+<pre><code class="language-md">---
+theme: ./slidev-themes/cupertino
+title: 산들 · 새 버전 발표     # " · " 앞은 표지 머리말(eyebrow 를 적으면 그 글)
+author: 산들 팀               # 생략 가능. 첫 표지의 보조 문장 아래
+layout: cover
+eyebrow: 산들 2.0             # 제목 바로 위 작은 글
+footer: 2026년 겨울 발표회      # 맨 아래 작은 글
+# colorMode: light           # 밝은 테마로 열기. 생략하면 dark
+# sidebar: true              # 목차 사이드바. 생략하면 끔
+---
+
+# 걷는 길이&lt;br&gt;**달라집니다**
+
+동네 산책 지도 앱, 두 번째 이야기</code></pre>
+<table><thead><tr><th>옵션</th><th>값</th><th>기본</th></tr></thead><tbody><tr><td><code>colorMode</code></td><td><code>light</code>면 흰 바탕, <code>dark</code>면 검정 바탕으로 연다. 발표 중에는 d 키로 바꾸고, 다시 열면 이 값으로 돌아온다</td><td><code>dark</code></td></tr><tr><td><code>sidebar</code></td><td><code>true</code>면 발표 화면 왼쪽에 목차 사이드바, <code>false</code>면 슬라이드만</td><td><code>false</code></td></tr><tr><td><code>exportDark</code></td><td><code>true</code>면 PDF · PNG 내보내기를 검정 바탕으로, <code>false</code>면 밝은 테마로</td><td><code>true</code>(<code>colorMode</code>를 적었으면 그 테마)</td></tr><tr><td><code>fontScale</code></td><td>본문 배율(0.6~2)</td><td><code>1</code>(사이드바를 켰으면 마지막에 고른 배율)</td></tr><tr><td><code>manuscript</code></td><td>사이드바의 📄 원고 버튼</td><td><code>true</code></td></tr></tbody></table>
+<p>쪽 전환은 짧은 <code>fade</code>다. 바꾸려면 헤드매터에 <code>transition: slide-left</code>처럼 적고, 끄려면 <code>none</code>을 적는다. PDF · PNG로 내보내면 그라디언트 글자는 단색으로 찍힌다.</p>
+<h2 id="sidebar">사이드바와 조작</h2>
+<p>발표 화면을 비우려고 이 테마만 사이드바의 기본값이 꺼짐이다. <code>sidebar: true</code>를 적으면 왼쪽 위에 ☰ 버튼이 생기고 처음에는 접힌 채 열린다. 아래 단축키 가운데 <code>d</code>는 늘 쓸 수 있고, 나머지는 사이드바를 켠 덱에서만 동작한다.</p>
+<table><thead><tr><th>키</th><th>동작</th></tr></thead><tbody><tr><td><code>d</code></td><td>밝은/어두운 테마</td></tr><tr><td><code>s</code></td><td>사이드바 접기/펼치기</td></tr><tr><td><code>a</code></td><td>애니메이션 켬/끔(끄면 클릭 단계 없이 모두 보인다)</td></tr><tr><td><code>+</code> <code>-</code> <code>0</code></td><td>본문 확대 · 축소 · 기본 배율</td></tr></tbody></table>
+<h2 id="patterns">발표 쪽 만들기</h2>
+<p>한 쪽에는 한 가지만 둔다. 제목은 한글 12자 안팎으로 두 줄까지, 보조 문장은 한 줄이 알맞다. 글이 길어지면 줄이지 말고 쪽을 나눈다.</p>
+<table><thead><tr><th>만들 쪽</th><th>쓰는 것</th></tr></thead><tbody><tr><td>표지 · 마무리</td><td><code>layout: cover</code></td></tr><tr><td>간지</td><td><code>layout: section</code></td></tr><tr><td>큰 문장</td><td>본문 쪽에 <code>class: message</code>, 또는 <code>&lt;Punch&gt;</code></td></tr><tr><td>큰 숫자</td><td><code>&lt;Metric … big /&gt;</code> 하나, 또는 <code>&lt;Grid&gt;</code>에 <code>&lt;Stat n&gt;</code> 여러 장</td></tr><tr><td>비교</td><td><code>&lt;BeforeAfter&gt;</code>. 길이 차이는 <code>&lt;Versus&gt;</code></td></tr><tr><td>벤토 카드</td><td><code>layout: cards</code>에 <code>class: bento</code></td></tr></tbody></table>
+<h3 id="p-section">간지</h3>
+<p>제목 전체가 그라디언트 글자가 되고 다음 문단은 보조 문장이 된다. 머리말은 <code>eyebrow</code>에 적는다. <code>part: 1</code>을 적으면 머리말이 <code>part 01</code>이 되고 상단 바에도 파트 번호가 뜬다.</p>
+<pre><code class="language-md">---
+layout: section
+eyebrow: 첫 번째
+---
+
+# 그늘 길 안내
+
+햇빛을 피해 걷는 길을 먼저 보여 줍니다</code></pre>
+<h3 id="p-message">큰 문장</h3>
+<p>본문 쪽 프런트매터에 <code>class: message</code>를 적으면 제목(88px)과 다음 문단이 화면 가운데에 크게 놓인다.</p>
+<pre><code class="language-md">---
+class: message
+---
+
+# 지도는 빠른 길만 알려 줍니다
+
+걷고 싶은 길은 알려 주지 않습니다</code></pre>
+<h3 id="p-number">큰 숫자</h3>
+<p><code>Metric</code>에 <code>big</code>을 주면 상자 없이 숫자(240px)만 가운데에 놓인다. 숫자는 네 글자까지 알맞다. <code>kind</code>(<code>blu</code> · <code>amb</code> · <code>red</code>)를 주면 그라디언트 대신 그 색이 된다. 여러 개를 견줄 때는 <code>Stat</code>을 나란히 둔다.</p>
+<pre><code class="language-md">---
+
+&lt;Metric top="지난 1년, 함께 걸은 거리" v="42만" sub="킬로미터" big /&gt;
+
+---
+source: 가상의 이용 기록 (2026년 1~11월)
+---
+
+# 더 자주, 더 오래
+
+&lt;Grid cols="3"&gt;
+&lt;Stat n="2.4" unit="배" label="한 주 산책 횟수" /&gt;
+&lt;Stat n="38" unit="분" label="한 번에 걷는 시간" /&gt;
+&lt;Stat n="91" unit="%" label="다음 달에도 쓰는 사람" /&gt;
+&lt;/Grid&gt;</code></pre>
+<h3 id="p-compare">비교</h3>
+<p>왼쪽(<code>from</code>)은 흐리게, 오른쪽(<code>to</code>)은 밝은 카드로 그린다. <code>v</code>가 큰 글, 슬롯이 설명이다.</p>
+<pre><code class="language-md">---
+
+# 같은 15분, 다른 길
+
+&lt;BeforeAfter&gt;
+&lt;Side from k="이전" v="가장 빠른 길"&gt;
+
+큰길 옆 인도&lt;br&gt;그늘 구간 18%
+
+&lt;/Side&gt;
+&lt;Side to k="산들 2.0" v="가장 걷기 좋은 길"&gt;
+
+공원과 골목&lt;br&gt;그늘 구간 71%
+
+&lt;/Side&gt;
+&lt;/BeforeAfter&gt;</code></pre>
+<h3 id="p-bento">벤토 카드</h3>
+<p>크기가 다른 카드를 빈틈없이 붙인다. <code>cols</code>에 열 수를 적고 칸(<code>&lt;div&gt;</code>)에 클래스를 준다. 카드 행이 남은 높이를 똑같이 나눠 갖고, 칸 안의 글은 아래쪽에 붙는다. 칸들이 차지하는 넓이의 합이 열 수의 배수가 되어야 빈자리가 없다(아래 예는 4열 2행).</p>
+<table><thead><tr><th>칸의 클래스</th><th>뜻</th></tr></thead><tbody><tr><td><code>wide</code></td><td>두 칸 폭</td></tr><tr><td><code>tall</code></td><td>두 칸 높이</td></tr><tr><td><code>py</code> · <code>ai</code> · <code>ok</code></td><td>제목(<code>####</code>)과 큰 숫자를 파랑 · 주황 · 초록으로</td></tr><tr><td><code>&lt;div class="big"&gt;2배&lt;/div&gt;</code></td><td>칸 안의 큰 숫자(그라디언트 글자)</td></tr><tr><td>칸의 첫 요소로 넣은 그림</td><td>남은 높이를 채우고, 글은 그 아래</td></tr></tbody></table>
+<p><code>wide</code> · <code>tall</code> · <code>bento</code> · <code>message</code>는 이 테마에만 있는 클래스다. 다른 테마로 바꿔 열면 같은 크기의 카드와 보통 본문 쪽으로 보인다. 마크다운을 쓰려면 칸을 여닫는 태그 앞뒤를 빈 줄로 띄운다.</p>
+<pre><code class="language-md">---
+layout: cards
+class: bento
+cols: 4
+---
+
+# 한눈에 보는 산들 2.0
+
+&lt;div class="wide tall"&gt;
+&lt;div class="big"&gt;2배&lt;/div&gt;
+
+#### 더 넓어진 그늘 지도
+
+가로수와 건물 그림자를 시간대별로 계산
+
+&lt;/div&gt;
+
+&lt;div class="wide"&gt;
+
+#### 조용한 길
+
+차가 적은 골목을 먼저 추천
+
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;div class="big"&gt;3초&lt;/div&gt;
+
+경로 찾기
+
+&lt;/div&gt;
+
+&lt;div class="py"&gt;
+
+#### 오프라인
+
+지하에서도 지도 그대로
+
+&lt;/div&gt;</code></pre>
+<h2 id="layouts">레이아웃</h2>
+<p>모든 테마와 같은 레이아웃 11종을 쓴다.</p>
+<table><thead><tr><th>레이아웃</th><th>이 테마의 모양</th><th>프런트매터</th></tr></thead><tbody><tr><td><code>cover</code></td><td>가운데 정렬 표지(제목 100px). 바닥에서 옅은 빛이 올라온다</td><td><code>eyebrow</code> · <code>footer</code> · <code>mesh</code>(<code>soft</code> 빛을 옅게 / <code>none</code> 없음) · <code>source</code></td></tr><tr><td><code>section</code></td><td>가운데 정렬 간지(제목 92px)</td><td><code>eyebrow</code> · <code>part</code></td></tr><tr><td><code>default</code></td><td>본문. 적지 않으면 이것. 내용은 세로 가운데</td><td><code>eyebrow</code> · <code>source</code> · <code>class: message</code></td></tr><tr><td><code>cards</code></td><td>둥근 카드 격자. 글은 카드 아래쪽에 붙는다</td><td><code>cols</code>(기본 3) · <code>class: bento</code></td></tr><tr><td><code>magazine</code></td><td>왼쪽 큰 제목과 글, 오른쪽 <code>::right::</code> 칸. 첫 요소가 그림이면 가장자리까지 채운다</td><td>-</td></tr><tr><td><code>infographic</code></td><td>제목은 위 가운데, 나머지는 가운데 무대</td><td>-</td></tr><tr><td><code>blocks</code></td><td><code>###</code> 소제목마다 번호 없는 둥근 카드(<a href="editorial.html#l-blocks">예</a>)</td><td><code>cols</code>(기본 2)</td></tr><tr><td><code>stage</code></td><td>격자 없는 무대(<a href="hossam.html#l-stage">예</a>)</td><td><code>title</code> · <code>mascot</code> · <code>who</code></td></tr><tr><td><code>place</code></td><td>장소 하나의 개요. 사진은 기울이지 않는다(<a href="mitten.html#place">예</a>)</td><td><code>no</code> · <code>kind</code> · <code>region</code> · <code>late</code> · <code>image</code> · <code>caption</code> · <code>facts</code> · <code>navi</code> · <code>addr</code> · <code>tel</code></td></tr><tr><td><code>photos</code></td><td>사진 3~6장(<a href="mitten.html#photos">예</a>)</td><td><code>photos</code></td></tr><tr><td><code>video</code></td><td>동영상 한 쪽 가득(<a href="onair.html#l-video">프런트매터 설명</a>)</td><td><code>clip</code> 등</td></tr></tbody></table>
+<h3 id="l-head">상단 바 · 진행자 · 보드</h3>
+<p>모든 테마의 모든 레이아웃이 같은 쪽 프런트매터를 읽고, 그 테마의 색 · 글꼴 · 모서리로 그린다. <code>series</code> · <code>part</code> · <code>label</code> · <code>badge</code>를 하나도 적지 않으면 바를 그리지 않는다. 진행자와 로봇은 <code>video</code>를 뺀 레이아웃에서, 보드는 <code>default</code>에서 쓴다.</p>
+<table><thead><tr><th>프런트매터</th><th>뜻</th><th>예</th></tr></thead><tbody><tr><td><code>series</code></td><td>바 왼쪽 파란 딱지. 시리즈 · 발표 이름</td><td><code>양말 실종 사건</code></td></tr><tr><td><code>part</code></td><td>파트 번호. 바에 <code>Part 01</code> 꼴로 보인다. 간지에서 바 없이 번호 머리말만 쓰려면 <code>bar: false</code>를 함께 적는다</td><td><code>2</code></td></tr><tr><td><code>label</code></td><td>바에 적는 쪽 제목</td><td><code>용의자 셋</code></td></tr><tr><td><code>badge</code></td><td>바 오른쪽 노란 딱지. 기준 · 출처 같은 한마디</td><td><code>가상 사례</code></td></tr><tr><td><code>head</code></td><td>큰 제목. 본문의 <code># 제목</code> 대신 쓴다. 글 하나 또는 단계별 배열이고, <code>**초록**</code> · <code>*빨강*</code>으로 강조한다. 배열이면 <code>clicks</code>에 단계 수를 적는다</td><td><code>['또 *한 짝*이 없다', '**집 안**에 있다']</code></td></tr><tr><td><code>bar</code></td><td><code>false</code>면 <code>series</code> 등을 적어도 상단 바를 그리지 않는다. 덱 머리말 <code>defaults</code>에 두면 덱 전체에 적용된다</td><td><code>false</code></td></tr><tr><td><code>host</code></td><td>진행자 칸을 붙인다. <code>right</code> · <code>left</code>. 본문은 그 자리만큼 비켜난다. <code>hostSrc</code>(그림 · 영상 경로) · <code>hostName</code>(이름표) · <code>talk</code>(들썩임) · <code>hostCamera</code>(<a href="onair.html#camera">웹캠</a>)를 함께 쓴다</td><td><code>right</code></td></tr><tr><td><code>bot</code></td><td>픽셀 로봇을 왼쪽 아래에 세운다(<code>host: left</code>면 오른쪽 아래). <code>mood</code>(표정, 단계별 배열) · <code>botTag</code>(이름표)를 함께 쓴다</td><td><code>true</code></td></tr><tr><td><code>board</code></td><td><code>default</code> 쪽의 본문을 가운데 보드(1000 × 500)에 그린다. 안의 좌표는 보드 기준 px. <code>false</code>면 같은 자리에 판 없이 그린다</td><td><code>true</code></td></tr><tr><td><code>camera</code></td><td>보드 안 화면 확대. <code>배율 가로위치 세로위치</code>를 단계별로 적는다. 적으면 <code>board</code>가 없어도 보드 쪽이 된다</td><td><code>['1', '1.3 30% 50%']</code></td></tr></tbody></table>
+<p>요소에 <code>class="in"</code>을 주면 쪽이 열릴 때 아래에서 떠오르고, <code>d1</code> ~ <code>d5</code>를 함께 주면 나타나는 순서가 늦춰진다.</p>
+<pre><code class="language-md">---
+series: 양말 실종 사건
+label: 용의자 셋
+badge: 가상 사례
+clicks: 1
+head: [&#x27;또 *한 짝*이 없다&#x27;, &#x27;**집 안**에 있다&#x27;]
+---
+
+&lt;Card class="in" title="침대 밑" /&gt;
+&lt;Card class="in d1" title="세탁기 문 틈" /&gt;</code></pre>
+<h3 id="l-classes">배치 · 글자 클래스</h3>
+<p>모든 테마에서 같은 이름으로 쓴다.</p>
+<table><thead><tr><th>클래스</th><th>뜻</th></tr></thead><tbody><tr><td><code>.row</code> · <code>.col</code></td><td>안의 칸을 같은 폭으로 나란히 · 세로로 쌓기</td></tr><tr><td><code>.g2</code> · <code>.g3</code> · <code>.g4</code></td><td>두 · 세 · 네 칸 격자. <code>default</code> 쪽에 바로 두면 남은 높이를 채운다</td></tr><tr><td><code>.fill</code></td><td>남은 높이 채우기</td></tr><tr><td><code>.center</code> · <code>.pad</code></td><td>보드 한가운데에 세로로 모으기 · 보드 안쪽 여백(26px 30px)</td></tr><tr><td><code>.grn</code>(<code>.g</code>) · <code>.amb</code> · <code>.blu</code> · <code>.red</code>(<code>.r</code>) · <code>.mute</code></td><td>글자 색. 이 테마에서는 <code>.grn</code>도 파랑이다</td></tr><tr><td><code>.mono</code> · <code>.sm</code> · <code>.big</code></td><td>고정폭 글꼴 · 작은 글(17px) · 큰 숫자(56px)</td></tr><tr><td><code>v-click</code></td><td>그 단계에 조금 떠오르며 나타남</td></tr></tbody></table>
+<h2 id="color">색과 글꼴</h2>
+<p>강조색은 파랑 하나다. <code>part</code> 번호를 적어도 색이 바뀌지 않고, 다른 테마에서 초록 · 파트 색으로 그리던 자리도 파랑이 된다. 주황 · 초록 · 빨강은 프롭이나 클래스로 직접 고른 곳에만 나온다.</p>
+<table><thead><tr><th>쓰임</th><th>어두운 테마(기본)</th><th>밝은 테마</th></tr></thead><tbody><tr><td>바탕 · 카드</td><td><code>#000000</code> · <code>#1c1c1f</code></td><td><code>#ffffff</code> · <code>#f5f5f7</code></td></tr><tr><td>제목 · 본문 · 보조 글</td><td><code>#f5f5f7</code> · <code>#c8c8cd</code> · <code>#a1a1a6</code></td><td><code>#1d1d1f</code> · <code>#4a4a4f</code> · <code>#636368</code></td></tr><tr><td>강조색(<code>py</code>)</td><td><code>#3a9dff</code></td><td><code>#0066cc</code></td></tr></tbody></table>
+<p>글꼴은 컴퓨터에 있는 시스템 글꼴을 먼저 쓰고, 거기에 없는 글자는 Pretendard로 그린다. 그래서 영문과 숫자의 폭은 운영체제에 따라 조금 다르다. 본문은 26px, 제목은 56px부터라 발표장 뒷자리에서도 읽을 수 있게 잡았다. 색과 모서리는 <code>cupertino/styles/shared.css</code>의 변수로 바꾼다.</p>
+<h2 id="all">모든 컴포넌트</h2>
+<p>모든 테마가 같은 컴포넌트 73종을 쓴다. 다른 테마 매뉴얼에 실린 컴포넌트도 이 덱에 프롭 그대로 쓰면 cupertino의 색 · 글꼴 · 모서리 · 그림자로 그려진다. 덱 머리말에 따로 적을 것은 없다. 각 컴포넌트의 프롭과 예는 아래 표의 매뉴얼에 있고, 테마마다 그린 모양은 <a href="components.html">컴포넌트 갤러리</a>에서 탭을 바꿔 가며 견줘 볼 수 있다.</p>
+<table><thead><tr><th>처음 만든 테마</th><th>쓰임</th><th>컴포넌트</th><th>프롭 설명</th></tr></thead><tbody><tr><td>hossam</td><td>기본 상자 · 개념 · 그림</td><td><code>Grid</code> · <code>Callout</code> · <code>Prompt</code> · <code>Output</code> · <code>Steps</code> · <code>Flow</code> · <code>Timeline</code> · <code>Stat</code> · <code>Tile</code> · <code>Core</code> · <code>Chip</code> · <code>YoutubeCard</code> · <code>Punch</code> · <code>Strike</code> · <code>Versus</code> · <code>Quote</code> · <code>DoDont</code> · <code>Pick</code> · <code>Mascot</code> · <code>Glyph</code> · <code>AgentLoop</code></td><td><a href="hossam.html#components">hossam 매뉴얼</a></td></tr><tr><td>onair</td><td>카드 · 보드 · 영상</td><td><code>Card</code> · <code>Metric</code> · <code>Bars</code> · <code>Clip</code> · <code>Host</code> · <code>Pill</code> · <code>NodeFlow</code> · <code>Cursor</code> · <code>Chat</code> · <code>Gantt</code> · <code>Win</code> · <code>Stamp</code> · <code>Bot</code> · <code>SeriesBar</code> · <code>StepHead</code></td><td><a href="onair.html#components">onair 매뉴얼</a></td></tr><tr><td>jussam</td><td>발표 · 차트</td><td><code>Panel</code> · <code>Kicker</code> · <code>Note</code> · <code>Hero</code> · <code>Agenda</code> · <code>NumList</code> · <code>Item</code> · <code>BeforeAfter</code> · <code>Side</code> · <code>Gauge</code> · <code>Slope</code> · <code>Funnel</code> · <code>Branch</code> · <code>HBar</code> · <code>Meter</code> · <code>ColBars</code> · <code>Mul</code> · <code>Formula</code> · <code>Figure</code> · <code>Roadmap</code> · <code>NodeMap</code> · <code>Eras</code> · <code>Spacer</code></td><td><a href="jussam.html#components">jussam 매뉴얼</a></td></tr><tr><td>editorial</td><td>보고서 인포그래픽</td><td><code>Review</code> · <code>Trend</code> · <code>Dumbbell</code> · <code>Lanes</code> · <code>VarGrid</code> · <code>Hypo</code> · <code>HypoGrid</code> · <code>Stats</code> · <code>Checklist</code> · <code>StepTrack</code> · <code>Donut</code> · <code>Waffle</code> · <code>CanCannot</code></td><td><a href="editorial.html#components">editorial 매뉴얼</a></td></tr><tr><td>lab</td><td>실습 문제</td><td><code>Problem</code></td><td><a href="lab.html#components">lab 매뉴얼</a></td></tr></tbody></table>
+<h3 id="all-pick">이름 하나, 모양 여럿</h3>
+<p>아래 다섯 이름은 받은 프롭을 보고 그릴 모양을 고른다. 프롭이 겹치지 않으므로 테마마다 쓰던 대로 쓰면 예전과 같은 모양이 나온다. 모양을 가를 프롭이 하나도 없을 때만 테마에 따라 기본 모양이 다르다.</p>
+<table><thead><tr><th>이름</th><th>프롭 → 모양</th><th>가를 프롭이 없을 때</th></tr></thead><tbody><tr><td><code>Card</code></td><td><code>label</code> · <code>title</code> · <code>num</code> · <code>kind</code> · <code>glow</code> → onair 카드 / <code>k</code> · <code>t</code> · <code>acc</code> · <code>sm</code> · <code>lg</code> · <code>dim</code> → Panel</td><td>jussam · cupertino · noel · mitten은 Panel, 그 밖은 onair 카드</td></tr><tr><td><code>Bars</code></td><td><code>rows</code> → onair 가로 막대 / <code>labels</code> · <code>groups</code> → ColBars / <code>items</code> → editorial 비율 막대</td><td>onair 가로 막대</td></tr><tr><td><code>Flow</code></td><td><code>&lt;li&gt;</code> 슬롯 → Steps 흐름도 / <code>nodes</code> · <code>edges</code> → NodeFlow / <code>steps</code> → editorial 단계 카드</td><td>Steps 흐름도</td></tr><tr><td><code>Stat</code></td><td><code>value</code> · <code>unit</code> · <code>label</code> → 큰 숫자 타일 / <code>n</code> · <code>fill</code> → 눈금 막대 카드 / <code>v</code> · <code>top</code> · <code>sub</code> → Metric</td><td>onair는 Metric, 그 밖은 큰 숫자 타일</td></tr><tr><td><code>Chip</code></td><td><code>color</code>, <code>kind</code>=fill · outline · dashed → hossam 칩 / <code>kind</code>=grn · amb · blu · red · gray, <code>dot</code> → Pill</td><td>onair는 Pill, 그 밖은 hossam 칩</td></tr></tbody></table>
+<p>예전 이름 <code>OnairChip</code> · <code>OnairFlow</code> · <code>OnairStat</code>도 모든 테마에서 <code>Pill</code> · <code>NodeFlow</code> · <code>Metric</code>을 가리킨다. 다른 테마에서 온 컴포넌트는 처음 만든 테마의 글자 크기에 맞춰 만들어져 있어, 쪽 안에서 크기가 조금 다르게 보일 수 있다.</p>
+<h2 id="example">전체 예제</h2>
+<p>위 미리보기를 만든 덱이다. 원본은 <a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/cupertino-example.md">cupertino-example.md</a>.</p>
+<pre><code class="language-md">---
+theme: ../../cupertino
+title: 산들 · 새 버전 발표
+author: 산들 팀
+layout: cover
+eyebrow: 산들 2.0
+footer: 2026년 겨울 발표회
+---
+
+&lt;!--
+cupertino 테마 예제 덱 (가상의 앱과 수치). 한 쪽에 메시지 하나만 둔다.
+머리말 옵션: sidebar(이 테마는 기본 끔) · colorMode(이 테마는 기본 dark) · exportDark · fontScale · manuscript
+표지 layout: cover · 간지 layout: section · 큰 문장 class: message · 큰 숫자 &lt;Metric big&gt; · 비교 &lt;BeforeAfter&gt; · 벤토 layout: cards + class: bento(칸에 wide · tall)
+--&gt;
+
+# 걷는 길이&lt;br&gt;**달라집니다**
+
+동네 산책 지도 앱, 두 번째 이야기
+
+---
+class: message
+---
+
+# 지도는 빠른 길만 알려 줍니다
+
+걷고 싶은 길은 알려 주지 않습니다
+
+---
+
+&lt;Metric top="지난 1년, 함께 걸은 거리" v="42만" sub="킬로미터" big /&gt;
+
+---
+layout: section
+eyebrow: 첫 번째
+---
+
+# 그늘 길 안내
+
+햇빛을 피해 걷는 길을 먼저 보여 줍니다
+
+---
+layout: cards
+class: bento
+cols: 4
+---
+
+# 한눈에 보는 산들 2.0
+
+&lt;div class="wide tall"&gt;
+&lt;div class="big"&gt;2배&lt;/div&gt;
+
+#### 더 넓어진 그늘 지도
+
+가로수와 건물 그림자를 시간대별로 계산
+
+&lt;/div&gt;
+
+&lt;div class="wide"&gt;
+
+#### 조용한 길
+
+차가 적은 골목을 먼저 추천
+
+&lt;/div&gt;
+
+&lt;div&gt;
+&lt;div class="big"&gt;3초&lt;/div&gt;
+
+경로 찾기
+
+&lt;/div&gt;
+
+&lt;div class="py"&gt;
+
+#### 오프라인
+
+지하에서도 지도 그대로
+
+&lt;/div&gt;
+
+---
+
+# 같은 15분, 다른 길
+
+&lt;BeforeAfter&gt;
+&lt;Side from k="이전" v="가장 빠른 길"&gt;
+
+큰길 옆 인도&lt;br&gt;그늘 구간 18%
+
+&lt;/Side&gt;
+&lt;Side to k="산들 2.0" v="가장 걷기 좋은 길"&gt;
+
+공원과 골목&lt;br&gt;그늘 구간 71%
+
+&lt;/Side&gt;
+&lt;/BeforeAfter&gt;
+
+---
+source: 가상의 이용 기록 (2026년 1~11월)
+---
+
+# 더 자주, 더 오래
+
+&lt;Grid cols="3"&gt;
+&lt;Stat n="2.4" unit="배" label="한 주 산책 횟수" /&gt;
+&lt;Stat n="38" unit="분" label="한 번에 걷는 시간" /&gt;
+&lt;Stat n="91" unit="%" label="다음 달에도 쓰는 사람" /&gt;
+&lt;/Grid&gt;
+
+---
+source: 가상의 이용 기록 (2026년 11월)
+---
+
+# 사람들이 고른 길
+
+&lt;HBar title="이번 달에 한 번 이상 고른 이용자 비율(%)" :rows="[['그늘 길', 64, true], ['조용한 길', 48], ['물가 길', 31], ['빠른 길', 17]]" :max="80" /&gt;
+
+---
+
+&lt;Quote from="석 달째 쓰는 이용자"&gt;
+
+퇴근길이 하루에서&lt;br&gt;&lt;b&gt;가장 좋은 시간&lt;/b&gt;이 됐어요
+
+&lt;/Quote&gt;
+
+---
+layout: section
+eyebrow: 두 번째
+---
+
+# 함께 걷기
+
+한 사람이 고른 길을 모두의 화면에
+
+---
+layout: magazine
+---
+
+# 링크 하나로 같이 출발
+
+앱이 없어도 됩니다
+
+- 받은 사람은 브라우저로 바로 참여
+- 늦게 온 사람에게는 만나는 지점 안내
+
+::right::
+
+&lt;Card k="초대" t="토요일 아침 산책" acc&gt;
+
+오전 8시 · 4명 참여&lt;br&gt;느티나무 길 3.2km
+
+&lt;/Card&gt;
+
+&lt;Card k="지금" t="600m 앞에서 만나요"&gt;
+
+도착까지 9분
+
+&lt;/Card&gt;
+
+---
+layout: cards
+cols: 3
+---
+
+# 세 가지 약속
+
+&lt;div&gt;
+
+#### 위치는 기기에만
+
+걸은 길을 서버에 남기지 않음
+
+&lt;/div&gt;
+
+&lt;div&gt;
+
+#### 광고 없음
+
+지도 위에는 길만 표시
+
+&lt;/div&gt;
+
+&lt;div&gt;
+
+#### 모두 무료
+
+그늘 길과 함께 걷기 포함
+
+&lt;/div&gt;
+
+---
+
+&lt;Punch color="py" lead="산들 2.0"&gt;
+
+오늘부터 &lt;b&gt;무료&lt;/b&gt;
+
+&lt;/Punch&gt;
+
+---
+layout: cover
+eyebrow: 산들
+---
+
+# 이제,&lt;br&gt;**걸어 볼까요**</code></pre>
+</main>
+<footer>Slidev Themes · MIT · <a href="https://github.com/leekh4232/slidev-themes">GitHub</a> · VS Code에서 바로 쓰려면 <a href="https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/">Open with Slidev</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" data-manual></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-yaml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+<script>Prism.highlightAll();</script>
+<script src="lightbox.js"></script>
+</body>
+</html>
