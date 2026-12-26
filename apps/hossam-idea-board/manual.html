@@ -94,7 +94,7 @@ scoop update hossam-idea-board</pre>
 <p>앱을 끝내고 자기 컴퓨터에 맞는 명령을 실행하면 앱이 지워집니다. 맥은 첫째, 윈도우는 둘째 명령입니다. 설정은 남습니다.</p>
 <pre class="say">brew uninstall --cask hossam-idea-board</pre>
 <pre class="say">scoop uninstall hossam-idea-board</pre>
-<p class="note">이 사용법의 그림은 모두 맥에서 찍었습니다. 윈도우에서는 창 테두리와 파일을 고르는 창의 모양이 다릅니다. 윈도우 11에서는 설치, 보드와 마인드맵, 자료 넣기, 내보내기, 업데이트를 직접 확인했습니다. AI와 나누는 대화와 AI의 설치, 로그인은 윈도우에서 아직 확인하지 못했습니다.</p>
+<p class="note">이 사용법의 그림은 모두 맥에서 찍었습니다. 윈도우에서는 창 테두리와 파일을 고르는 창의 모양이 다릅니다. 윈도우 11에서는 설치, 보드와 마인드맵, 자료 넣기, 내보내기, 업데이트를 직접 확인했습니다. AI와 나누는 대화는 시험용 AI로 확인했고, 실제 AI의 설치와 로그인은 윈도우에서 아직 확인하지 못했습니다.</p>
 <h3 id="ai">AI 설치와 로그인</h3>
 <p>Claude Code를 이미 쓰고 있으면 이 부분을 건너뛰어도 됩니다. 이 단추들은 창 맨 아래의 상태표시줄에 있으니, 실습 1의 3번까지 마친 뒤에 해도 됩니다.</p>
 <ol class="steps">
@@ -239,9 +239,15 @@ SNS에 미리 알리기
 <h3 id="f-topic">대화 이어 가기와 저장 폴더</h3>
 <p>글은 저절로 저장됩니다. 앱을 다시 켜면 지난 대화가 나오고, 누르면 멈춘 질문부터 이어집니다.</p>
 <figure class="shot"><a href="manual/again.webp"><img src="manual/again.webp" width="660" height="530" loading="lazy" alt="앱을 다시 켰을 때의 창. 「지난 대화」의 「학교 축제 부스 준비」에 빨간 테두리"></a></figure>
-<ul class="list"><li>새 대화: 이름을 적고 「새 폴더를 만들어 시작」. 이미 있는 폴더에 담을 때는 「있는 폴더에서 시작」</li><li>저장 위치 변경: 「만들 위치 바꾸기」</li><li>다른 컴퓨터에서 온 폴더: 「다른 폴더 열기」</li><li>쓰는 중의 대화 이동: 왼쪽 위 「주제 목록」에서 찾기, 순서 변경, 「새 대화 시작」</li></ul>
+<ul class="list"><li>새 대화: 이름을 적고 「새 폴더를 만들어 시작」. 이미 있는 폴더에 담을 때는 「있는 폴더에서 시작」</li><li>저장 위치 변경: 「만들 위치 바꾸기」</li><li>다른 컴퓨터에서 온 폴더: 「다른 폴더 열기」. 그 안의 <code>idea-board</code> 폴더를 골라도 열림</li><li>쓰는 중의 대화 이동: 왼쪽 위 「주제 목록」에서 찾기, 순서 변경, 「새 대화 시작」</li></ul>
 <figure class="shot"><a href="manual/topics.webp"><img src="manual/topics.webp" width="700" height="300" loading="lazy" alt="1번 「주제 목록」을 눌러 열린 창. 새 대화 시작, 폴더 열기, 찾기 칸과 지난 주제"></a></figure>
 <p>앱은 고른 폴더 안의 <code>idea-board</code> 폴더에만 씁니다. 그 안의 <code>보드.md</code>와 <code>대화.md</code>는 앱 없이도 읽을 수 있지만, 거기에서 고친 것은 앱에 반영되지 않습니다. <b>같은 폴더를 두 컴퓨터에서 한꺼번에 고치지 마세요.</b></p>
+<h4>앱을 닫을 때</h4>
+<p>쓰던 글은 저장하고 닫습니다. 저장되지 않아 사라질 글이 있을 때만 닫을지 묻습니다. 「계속 쓰기」를 누르면 앱이 그대로 남습니다. 맥의 Dock에서 종료하거나 컴퓨터를 끌 때도 같습니다. 0.0.10부터 이렇게 동작합니다.</p>
+<figure class="shot"><a href="manual/closing.webp"><img src="manual/closing.webp" width="668" height="195" loading="lazy" alt="앱을 닫으면 사라지는 글을 알려 주는 창. 「계속 쓰기」와 「그래도 닫기」 단추"></a></figure>
+<h4>다른 컴퓨터에서도 고쳤을 때</h4>
+<p>양쪽에서 바뀐 글은 덮어쓰지 않고 어느 쪽을 쓸지 묻습니다. 고르지 않은 쪽은 같은 폴더에 사본으로 남습니다. 자료, 정리, 기억도 같습니다. 「만들기」의 편집본은 묻지 않고, 폴더에 있던 것을 이름을 바꿔 남깁니다.</p>
+<figure class="shot"><a href="manual/clash.webp"><img src="manual/clash.webp" width="668" height="235" loading="lazy" alt="대화가 다른 곳에서도 바뀌었다고 알리는 창. 폴더에 있는 것과 이 화면의 것 가운데 하나를 고르는 단추"></a></figure>
 
 <h3 id="f-talk">대화하기</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>단추</th><th>하는 일</th></tr></thead><tbody>
@@ -320,6 +326,7 @@ SNS에 미리 알리기
 <tr><th>PNG</th><td>지금 보는 모양의 그림입니다.</td></tr>
 <tr><th>PDF</th><td>지금 보는 모양의 문서입니다.</td></tr>
 </tbody></table></div>
+<p>이미 있는 파일을 골라 저장하다가 실패해도 그 파일의 내용은 남습니다.</p>
 <p>PNG와 PDF에는 화면에 보이는 글만 들어갑니다. 하위 글까지 담으려면 마인드맵에서 모두 편 뒤 내보냅니다. 「대화를 별도 MD로 함께 저장」을 켜면 문답도 파일로 남습니다.</p>
 <figure class="shot wide"><a href="manual/out-html.webp"><img src="manual/out-html.webp" width="1029" height="391" loading="lazy" alt="내보낸 HTML 파일을 브라우저에서 연 모습. 마인드맵과, 누른 글의 상세 보기"></a></figure>
 
@@ -348,13 +355,15 @@ SNS에 미리 알리기
 <div class="scroll"><table class="stack"><thead><tr><th>문제</th><th>푸는 방법</th></tr></thead><tbody>
 <tr><th>맥에서 앱이 열리지 않음</th><td>경고 창을 「완료」로 닫고 <a href="#mac">맥에 직접 받아 설치</a>의 4번대로 「그래도 열기」를 누릅니다.</td></tr>
 <tr><th>「그래도 열기」가 보이지 않음</th><td>앱을 한 번 더 열어 경고 창을 띄운 뒤 1시간 안에 다시 봅니다.</td></tr>
+<tr><th>파일을 읽을 수 없어 따로 보존했다고 나옴</th><td>깨진 파일은 지우지 않고 이름에 <code>unreadable</code>을 붙여 같은 폴더에 남깁니다. 나머지 글은 그대로 열립니다. 필요 없으면 그 파일을 지웁니다.</td></tr>
+<tr><th>켤 때 구독과 API 키 가운데 고르라고 나옴</th><td>설정 파일이 깨져 앞에 고른 것을 알 수 없을 때입니다. 구독으로 쓰던 사람은 「구독으로 부르기」를 누릅니다. <b>「API 키로 부르기」는 API 요금이 청구됩니다.</b></td></tr>
 <tr><th>「설치 필요」나 「로그인 필요」가 나옴</th><td>그 글을 눌러 <a href="#ai">AI 설치와 로그인</a>을 마칩니다.</td></tr>
 <tr><th>로그인했는데 AI가 답하지 않음</th><td>무료 계정인지, 사용 한도를 다 썼는지 봅니다. 한도는 상태표시줄에 나옵니다.</td></tr>
 <tr><th>「계정 사용량 조회 불가」가 나옴</th><td>고장이 아닙니다. Claude Code는 앱을 켠 뒤 AI를 한 번 불러야 사용량이 나옵니다.</td></tr>
 <tr><th>질문이나 그룹 이름이 그림과 다름</th><td>AI의 답은 할 때마다 달라집니다. 그대로 이어 가면 됩니다.</td></tr>
 <tr><th>AI가 엉뚱하게 묶음</th><td>글을 직접 옮기고 그룹 이름을 지은 뒤 「다시 묶기」를 누릅니다. 직접 한 것은 그대로 둡니다.</td></tr>
 <tr><th>글을 잘못 지움</th><td>「되돌리기」를 누릅니다.</td></tr>
-<tr><th>윈도우에서 업데이트가 「닫을 권한이 부족합니다」로 멈춤</th><td>설치 창을 닫고 앱을 다시 켠 뒤 한 번 더 업데이트합니다. 0.0.9로 올릴 때부터는 고쳐졌습니다.</td></tr>
+<tr><th>윈도우에서 업데이트가 「닫을 권한이 부족합니다」로 멈춤</th><td>설치 창을 닫고 앱을 다시 켠 뒤 한 번 더 업데이트합니다. 0.0.10으로 올릴 때부터는 고쳐졌습니다.</td></tr>
 <tr><th>마인드맵의 가지가 화면 밖으로 나감</th><td>오른쪽 아래의 배율 숫자를 누릅니다.</td></tr>
 <tr><th>PNG나 PDF에 빠진 글이 있음</th><td>마인드맵에서 접힌 가지를 모두 편 뒤 다시 내보냅니다.</td></tr>
 <tr><th>자료를 넣었는데 질문에 쓰이지 않음</th><td>「보낼 내용 확인」에서 「질문에 활용하기」까지 눌러야 합니다.</td></tr>
