@@ -246,7 +246,7 @@
     </tbody>
   </table></div>
   <figure class="shot"><a href="assets/img/manual/others.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 599px)" srcset="assets/img/manual/others-m.webp" width="430" height="210"><img src="assets/img/manual/others.webp" width="672" height="210" alt="굵은 글자, 링크, 목록, 구분선, 코드 블록입니다. 코드 블록의 색은 VS Code 색 테마를 따릅니다." loading="lazy"></picture></a><figcaption>굵은 글자, 링크, 목록, 구분선, 코드 블록입니다. 코드 블록의 색은 VS Code 색 테마를 따릅니다.</figcaption></figure>
-  <p>코드 셀과 그 결과는 바뀌지 않습니다. 확장은 마크다운 셀 모양만 바꿉니다.</p>
+  <p>코드 셀과 일반 결과는 바뀌지 않습니다. 코드가 Markdown, LaTeX, JSON으로 내보낸 결과는 마크다운 셀과 같은 모양이 됩니다.</p>
 
   <h3 id="box">색 상자</h3>
   <p>노란 상자는 <code>&gt;</code>로 만들고, 다른 색은 <code>&lt;blockquote class="이름"&gt;내용&lt;/blockquote&gt;</code>으로 만듭니다. 상자와 상자 사이는 한 줄을 비웁니다.</p>
@@ -331,7 +331,7 @@
     <dd><code>class="success"</code>처럼 이름을 큰따옴표로 감쌌는지, 철자가 <a href="#box">표</a>와 같은지 확인합니다.</dd>
     <dt>셀이 회색 코드 칸으로 생겼습니다</dt>
     <dd><span class="ui">+ 코드</span>를 누른 것입니다. 그 셀의 휴지통을 눌러 지우고 <span class="ui">+ Markdown</span>을 누릅니다.</dd>
-    <dt>B, M, D 같은 글자 단축키가 듣지 않습니다</dt>
+    <dt>B, D 같은 글자 단축키가 듣지 않습니다</dt>
     <dd>VS Code만 설치한 상태에서는 동작하지 않습니다. 위쪽 단추를 쓰거나 아래 단축키를 씁니다.</dd>
     <dt>확장을 켰는데 모양이 그대로입니다</dt>
     <dd>노트북 탭을 닫았다가 다시 엽니다. 그래도 그대로이면 <a href="trouble.html">문제 해결</a> 쪽의 첫 항목을 봅니다.</dd>
@@ -345,6 +345,8 @@
       <tr><td>편집 마치고 다음 셀로</td><td><kbd>Shift</kbd>+<kbd>Enter</kbd></td><td><kbd>⇧</kbd>+<kbd>Enter</kbd></td></tr>
       <tr><td>편집 마치기</td><td><kbd>Esc</kbd></td><td><kbd>Esc</kbd></td></tr>
       <tr><td>고른 셀 삭제</td><td><kbd>Delete</kbd></td><td><kbd>⌘</kbd>+<kbd>Backspace</kbd></td></tr>
+      <tr><td>고른 코드 셀을 마크다운 셀로</td><td><kbd>M</kbd></td><td><kbd>M</kbd></td></tr>
+      <tr><td>고른 마크다운 셀을 코드 셀로</td><td><kbd>Y</kbd></td><td><kbd>Y</kbd></td></tr>
       <tr><td>저장</td><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td><kbd>⌘</kbd>+<kbd>S</kbd></td></tr>
       <tr><td>확장 보기</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd></td><td><kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>X</kbd></td></tr>
       <tr><td>색 테마 고르기</td><td><kbd>Ctrl</kbd>+<kbd>K</kbd> 다음 <kbd>Ctrl</kbd>+<kbd>T</kbd></td><td><kbd>⌘</kbd>+<kbd>K</kbd> 다음 <kbd>⌘</kbd>+<kbd>T</kbd></td></tr>
