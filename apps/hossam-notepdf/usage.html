@@ -39,7 +39,7 @@
 <article class="sheet"><div class="doc">
   <h1>사용법</h1>
   <p class="lede">예제 파일을 내려받아 그림과 똑같이 따라 하면서 Hossam NotePDF를 익히는 매뉴얼입니다. 실습 1부터 차례로 하면 노트북을 PDF로 바꾸는 일부터 필기 영역 추가, 정답 빼기까지 할 수 있습니다.</p>
-  <p class="figs-note">그림은 Hossam NotePDF 0.26을 맥의 VS Code 1.151 한국어 화면에서 찍은 것입니다. 윈도우에서도 메뉴 이름은 같고, 단축키와 <span class="ui">Finder에 표시</span> 같은 몇몇 항목만 다르게 보입니다. 그림을 누르면 크게 볼 수 있고, 휴대폰에서는 넓은 그림을 옆으로 밀어 봅니다.</p>
+  <p class="figs-note">그림은 Hossam NotePDF 0.26.2를 맥의 VS Code 1.151 한국어 화면에서 찍은 것입니다. 윈도우에서도 메뉴 이름은 같고, 단축키와 <span class="ui">Finder에 표시</span> 같은 몇몇 항목만 다르게 보입니다. 그림을 누르면 크게 볼 수 있고, 휴대폰에서는 넓은 그림을 옆으로 밀어 봅니다.</p>
 
   <ol class="toc">
     <li><a href="#ready">준비물과 설치</a></li>
@@ -78,11 +78,11 @@
       VS Code 왼쪽 막대에서 맨 위의 <span class="ui">탐색기</span> 아이콘을 누르고 <span class="ui">폴더 열기</span> 단추를 누릅니다. 방금 압축을 푼 <code>notepdf-practice</code> 폴더를 고릅니다.
       <figure class="shot"><a href="assets/shots/folder-open.webp"><img src="assets/shots/folder-open.webp" width="1120" height="520" alt="탐색기에 폴더 열기 단추가 있는 화면" loading="lazy"></a><figcaption>열린 폴더가 없으면 탐색기에 「폴더 열기」 단추가 보입니다.</figcaption></figure></li>
     <li><strong>제한 모드 풀기</strong>
-      처음 여는 폴더는 위쪽에 <span class="ui">제한 모드</span> 안내가 나올 수 있습니다. 제한 모드는 모르는 폴더의 코드가 저절로 실행되지 않게 막는 안전장치입니다. 이 상태에서는 <strong>Hossam NotePDF 메뉴가 나오지 않습니다.</strong> 안내 줄의 <span class="ui">관리</span>를 누릅니다.
+      처음 여는 폴더는 위쪽에 <span class="ui">제한 모드</span> 안내가 나올 수 있습니다. 제한 모드는 모르는 폴더의 코드가 저절로 실행되지 않게 막는 안전장치입니다. 이 상태에서도 <strong>메뉴는 보이지만, 고르면 신뢰가 필요하다는 안내만 나오고 변환되지 않습니다.</strong> 안내 줄의 <span class="ui">관리</span>를 누릅니다.
       <figure class="shot"><a href="assets/shots/restricted-mode.webp"><img src="assets/shots/restricted-mode.webp" width="1440" height="703" alt="VS Code 위쪽 제한 모드 안내 줄의 관리 링크" loading="lazy"></a><figcaption>제한 모드 안내 줄에서 「관리」를 누릅니다.</figcaption></figure></li>
     <li><strong>폴더 신뢰</strong>
       내가 만들었거나 믿을 수 있는 폴더라면 <span class="ui">신뢰</span>를 누르고, 오른쪽 위의 <kbd>×</kbd>로 창을 닫습니다.
-      <figure class="shot wide"><a href="assets/shots/restricted-trust.webp"><img src="assets/shots/restricted-trust.webp" width="1440" height="1272" alt="작업 영역 신뢰 창의 신뢰 단추" loading="lazy"></a><figcaption>「신뢰」를 누르면 확장이 켜집니다.</figcaption></figure>
+      <figure class="shot wide"><a href="assets/shots/restricted-trust.webp"><img src="assets/shots/restricted-trust.webp" width="1440" height="1272" alt="작업 영역 신뢰 창의 신뢰 단추" loading="lazy"></a><figcaption>「신뢰」를 누르면 바로 변환할 수 있습니다.</figcaption></figure>
       <p class="ok">위쪽의 제한 모드 안내가 사라지고, 탐색기에 예제 파일이 보입니다.</p></li>
   </ol>
 
@@ -118,7 +118,7 @@
   <ul class="figs">
     <li><strong>편집기 탭 우클릭</strong><figure class="shot"><a href="assets/shots/menu-tab.webp"><img src="assets/shots/menu-tab.webp" width="1420" height="840" alt="편집기 탭을 우클릭해 PDF로 변환 하위 메뉴를 연 화면" loading="lazy"></a><figcaption>열린 파일의 탭을 우클릭합니다.</figcaption></figure></li>
     <li><strong>편집기 본문 우클릭</strong><figure class="shot wide"><a href="assets/shots/menu-body.webp"><img src="assets/shots/menu-body.webp" width="1440" height="1004" alt="편집기 본문을 우클릭해 PDF로 변환 하위 메뉴를 연 화면" loading="lazy"></a><figcaption>글 위에서 우클릭합니다.</figcaption></figure></li>
-    <li><strong>노트북 셀의 … 단추</strong><figure class="shot"><a href="assets/shots/menu-cell.webp"><img src="assets/shots/menu-cell.webp" width="1440" height="808" alt="노트북 셀 도구 모음의 점 세 개 단추에서 PDF로 변환을 연 화면" loading="lazy"></a><figcaption>셀을 한 번 눌러 고른 뒤 셀 오른쪽 위의 「…」 단추를 누릅니다. 셀 하나가 아니라 노트북 전체를 변환합니다.</figcaption></figure></li>
+    <li><strong>노트북 셀의 … 단추</strong><figure class="shot"><a href="assets/shots/menu-cell.webp"><img src="assets/shots/menu-cell.webp" width="1440" height="808" alt="노트북 셀 도구 모음의 점 세 개 단추에서 PDF로 변환을 연 화면" loading="lazy"></a><figcaption>셀 오른쪽 위의 「…」 단추를 누릅니다. 셀 하나가 아니라 노트북 전체를 변환합니다.</figcaption></figure></li>
     <li><strong>명령 팔레트</strong>: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>(맥 <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>)를 누르고 <code>PDF로 변환</code>을 입력<figure class="shot"><a href="assets/shots/menu-palette.webp"><img src="assets/shots/menu-palette.webp" width="1280" height="580" alt="명령 팔레트에서 PDF로 변환을 검색한 화면" loading="lazy"></a><figcaption>명령 팔레트는 명령을 이름으로 찾는 입력창입니다. 지금 열린 파일에 적용합니다.</figcaption></figure></li>
   </ul>
   <p>VS Code 표시 언어가 한국어면 메뉴가 한글로, 그 밖의 언어면 영어로 나옵니다. <span class="ui">PDF로 변환</span>은 <span class="ui">Convert to PDF</span>, <span class="ui">필기 영역 추가</span>는 <span class="ui">Add Note Area</span>입니다.</p>
@@ -136,9 +136,9 @@
       탐색기에서 <code>lecture01.ipynb</code>를 우클릭합니다. <span class="ui">PDF로 변환</span>에 마우스를 올리고, 옆에 열린 메뉴에서 <span class="ui">노트북/마크다운/HTML을 PDF로 변환</span>을 누릅니다.
       <figure class="shot wide"><a href="assets/shots/convert-menu.webp"><img src="assets/shots/convert-menu.webp" width="1440" height="1004" alt="lecture01.ipynb를 우클릭해 PDF로 변환 메뉴를 고르는 화면" loading="lazy"></a><figcaption>① 파일 우클릭 → ② PDF로 변환 → ③ 노트북/마크다운/HTML을 PDF로 변환</figcaption></figure></li>
     <li><strong>기다리기</strong>
-      오른쪽 아래에 진행 알림이 뜹니다. 편집기에 <code>Converting notebook…</code> 탭이 잠깐 열렸다가 저절로 닫히는데, 쪽을 그리는 과정이니 닫지 않습니다. 이 탭을 닫으면 변환이 취소됩니다.</li>
+      오른쪽 아래에 진행 알림이 뜹니다. 편집기에 <code>PDF로 변환 중…</code> 탭이 잠깐 열렸다가 저절로 닫히는데, 쪽을 그리는 과정이니 닫지 않습니다. 이 탭을 닫으면 변환이 취소됩니다.</li>
     <li><strong>결과 확인</strong>
-      <code>✅ Converted to PDF: lecture01.pdf</code> 알림이 뜨면 끝난 것입니다.
+      <code>✅ PDF로 변환했습니다: lecture01.pdf</code> 알림이 뜨면 끝난 것입니다.
       <figure class="shot wide"><a href="assets/shots/convert-done.webp"><img src="assets/shots/convert-done.webp" width="1440" height="1004" alt="탐색기에 lecture01.pdf가 생기고 오른쪽 아래에 완료 알림이 뜬 화면" loading="lazy"></a><figcaption>① 새로 생긴 PDF, ② 완료 알림</figcaption></figure></li>
     <li><strong>PDF 열기</strong>
       윈도우는 파일 탐색기, 맥은 Finder에서 <code>notepdf-practice</code> 폴더를 열고 <code>lecture01.pdf</code>를 더블클릭합니다.
@@ -146,7 +146,7 @@
       <p class="ok">원본과 같은 폴더에 <code>lecture01.pdf</code>가 있고, 열면 위와 같은 두 쪽이 보입니다.</p></li>
   </ol>
 
-  <p>같은 파일을 한 번 더 변환하면 앞의 PDF를 덮어쓰지 않고 <code>lecture01 (1).pdf</code>를 만듭니다. 변환 알림은 VS Code가 한국어여도 영어로 나옵니다.</p>
+  <p>같은 파일을 한 번 더 변환하면 앞의 PDF를 덮어쓰지 않고 <code>lecture01 (1).pdf</code>를 만듭니다.</p>
 
   <h3 id="many">실습 2. 여러 파일 한꺼번에 변환</h3>
   <ul class="prep">
@@ -165,7 +165,7 @@
       <figure class="shot"><a href="assets/shots/many-progress.webp"><img src="assets/shots/many-progress.webp" width="960" height="320" alt="변환 진행 알림에 2/3과 취소 단추가 보이는 화면" loading="lazy"></a><figcaption>세 파일 가운데 두 번째를 변환하는 중</figcaption></figure></li>
     <li><strong>결과 확인</strong>
       <figure class="shot wide"><a href="assets/shots/many-done.webp"><img src="assets/shots/many-done.webp" width="1440" height="1004" alt="PDF 세 개가 생기고 요약 알림이 뜬 화면" loading="lazy"></a><figcaption>PDF 세 개와 요약 알림</figcaption></figure>
-      <p class="ok">PDF 세 개가 생기고 <code>Converted 3 of 3 files to PDF</code> 알림이 한 번만 뜹니다.</p></li>
+      <p class="ok">PDF 세 개가 생기고 <code>3개 중 3개 파일을 PDF로 변환했습니다</code> 알림이 한 번만 뜹니다.</p></li>
   </ol>
 
   <p>이어진 파일을 고를 때는 첫 파일을 누르고 <kbd>Shift</kbd>를 누른 채 마지막 파일을 누르면 됩니다. 필기 영역 추가도 같은 방법으로 여러 파일에 쓸 수 있습니다.</p>
@@ -180,10 +180,10 @@
       <code>lecture02.ipynb</code>를 우클릭하고 <span class="ui">PDF로 변환</span> → <span class="ui">노트북/마크다운/HTML을 PDF로 변환 (비밀번호)</span>를 누릅니다.
       <figure class="shot wide"><a href="assets/shots/password-menu.webp"><img src="assets/shots/password-menu.webp" width="1440" height="1004" alt="PDF로 변환 (비밀번호) 메뉴를 고르는 화면" loading="lazy"></a><figcaption>이름이 「(비밀번호)」로 끝나는 명령을 고릅니다.</figcaption></figure></li>
     <li><strong>비밀번호 입력</strong>
-      위쪽에 <code>PDF Password</code> 입력창이 열립니다. 연습용으로 <code>sample1234</code>를 적고 <kbd>Enter</kbd>를 누릅니다.
+      위쪽에 <span class="ui">PDF 비밀번호</span> 입력창이 열립니다. 연습용으로 <code>sample1234</code>를 적고 <kbd>Enter</kbd>를 누릅니다.
       <figure class="shot"><a href="assets/shots/password-input.webp"><img src="assets/shots/password-input.webp" width="1440" height="435" alt="위쪽에 열린 비밀번호 입력창" loading="lazy"></a><figcaption>입력한 글자는 점으로 보입니다. 오타를 내면 그 오타가 비밀번호가 되니 천천히 적습니다.</figcaption></figure></li>
     <li><strong>결과 확인</strong>
-      <figure class="shot wide"><a href="assets/shots/password-done.webp"><img src="assets/shots/password-done.webp" width="1440" height="1004" alt="비밀번호가 걸린 lecture02.pdf가 생긴 화면" loading="lazy"></a><figcaption>알림에 password protected라고 나옵니다.</figcaption></figure></li>
+      <figure class="shot wide"><a href="assets/shots/password-done.webp"><img src="assets/shots/password-done.webp" width="1440" height="1004" alt="비밀번호가 걸린 lecture02.pdf가 생긴 화면" loading="lazy"></a><figcaption>알림에 「비밀번호 보호」라고 나옵니다.</figcaption></figure></li>
     <li><strong>PDF 열어 보기</strong>
       <code>lecture02.pdf</code>를 엽니다. 비밀번호를 묻는 창에 <code>sample1234</code>를 넣습니다.
       <figure class="shot"><a href="assets/shots/password-open.webp"><img src="assets/shots/password-open.webp" width="640" height="330" alt="크롬에서 비밀번호를 묻는 창" loading="lazy"></a><figcaption>크롬에서 연 모습입니다. 창 모양은 PDF 프로그램마다 다릅니다.</figcaption></figure>
@@ -407,9 +407,9 @@
   <h3 id="log">취소와 로그</h3>
   <ul>
     <li><strong>취소</strong>: 변환 중에 오른쪽 아래 알림의 <span class="ui">취소</span> 누르기</li>
-    <li><strong>로그</strong>: 빠진 그림이나 오류가 있을 때 알림의 <span class="ui">Show Log</span> 누르기. 필기 영역 추가의 알림에서는 <span class="ui">로그 보기</span></li>
+    <li><strong>로그</strong>: 빠진 그림이나 오류가 있을 때 알림의 <span class="ui">로그 보기</span> 누르기</li>
   </ul>
-  <figure class="shot"><a href="assets/shots/warning.webp"><img src="assets/shots/warning.webp" width="960" height="340" alt="그림 하나를 넣지 못했다는 경고 알림과 Show Log 단추" loading="lazy"></a><figcaption>그림을 찾지 못하면 PDF는 만들어지고 경고가 뜹니다.</figcaption></figure>
+  <figure class="shot"><a href="assets/shots/warning.webp"><img src="assets/shots/warning.webp" width="960" height="340" alt="그림 하나를 넣지 못했다는 경고 알림과 로그 보기 단추" loading="lazy"></a><figcaption>그림을 찾지 못하면 PDF는 만들어지고 경고가 뜹니다.</figcaption></figure>
   <figure class="shot wide"><a href="assets/shots/log.webp"><img src="assets/shots/log.webp" width="1440" height="1004" alt="출력 창에 찾지 못한 그림의 경로가 나온 화면" loading="lazy"></a><figcaption>로그의 ⚠️ 줄에 찾지 못한 그림의 이름과 위치가 나옵니다.</figcaption></figure>
 
   <h3 id="help">도움말 열기</h3>
@@ -419,11 +419,11 @@
       파일을 우클릭하고 <span class="ui">PDF로 변환</span>이나 <span class="ui">필기 영역 추가</span>에 마우스를 올린 뒤, 맨 아래의 <span class="ui">도움말</span>을 누릅니다.
       <figure class="shot wide"><a href="assets/shots/help-menu.webp"><img src="assets/shots/help-menu.webp" width="1440" height="1004" alt="PDF로 변환 하위 메뉴의 맨 아래에 도움말이 있는 화면" loading="lazy"></a><figcaption>① PDF로 변환 → ② 도움말</figcaption></figure></li>
     <li><strong>웹 사이트 열기</strong>
-      VS Code가 외부 웹 사이트를 열지 물으면 주소가 <code>https://hnp.hossam.kr/usage.html</code>이나 <code>https://hossam.kr/apps/hossam-notepdf/usage.html</code>인지 보고 <span class="ui">열기</span>를 누릅니다. 기본 브라우저에 이 페이지가 열립니다.
+      VS Code가 외부 웹 사이트를 열지 물으면 주소가 <code>https://hossam.kr/apps/hossam-notepdf/usage.html</code>인지 보고 <span class="ui">열기</span>를 누릅니다. 기본 브라우저에 이 페이지가 열립니다.
       <figure class="shot"><a href="assets/shots/help-dialog.webp"><img src="assets/shots/help-dialog.webp" width="960" height="320" alt="외부 웹 사이트를 열지 묻는 창에 매뉴얼 주소와 열기 단추가 있는 화면" loading="lazy"></a><figcaption>「열기」를 누르면 브라우저로 넘어갑니다.</figcaption></figure></li>
   </ol>
   <p>열어 둔 파일이 없을 때는 명령 팔레트(<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>, 맥 <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>)에 <code>NotePDF: 도움말</code>을 입력해 <span class="ui">Hossam NotePDF: 도움말</span>을 고릅니다.</p>
-  <figure class="shot"><a href="assets/shots/help-palette.webp"><img src="assets/shots/help-palette.webp" width="1120" height="300" alt="명령 팔레트에서 Hossam NotePDF: 도움말을 찾은 화면" loading="lazy"></a><figcaption>명령 팔레트에서 찾기</figcaption></figure>
+  <figure class="shot"><a href="assets/shots/help-palette.webp"><img src="assets/shots/help-palette.webp" width="1120" height="172" alt="명령 팔레트에서 Hossam NotePDF: 도움말을 찾은 화면" loading="lazy"></a><figcaption>명령 팔레트에서 찾기</figcaption></figure>
 
   <h3 id="send">불편한 점 보내기</h3>
   <ol class="steps">
@@ -439,15 +439,11 @@
 
   <h2 id="stuck">5. 막힐 때</h2>
   <dl class="faq">
-    <dt>우클릭해도 <span class="ui">PDF로 변환</span>이 없습니다.</dt>
-    <dd>VS Code 맨 아래 왼쪽에 <span class="ui">제한 모드</span>라고 나오는지 봅니다. 제한 모드에서는 메뉴가 나오지 않으니 <a href="#files">예제 파일 받기</a>의 제한 모드 풀기를 따라 합니다.
-      <figure class="shot"><a href="assets/shots/restricted-menu.webp"><img src="assets/shots/restricted-menu.webp" width="1280" height="1200" alt="제한 모드에서 우클릭한 메뉴에 PDF로 변환이 없는 화면" loading="lazy"></a><figcaption>제한 모드에서는 우클릭 메뉴에 Hossam NotePDF 명령이 없습니다.</figcaption></figure></dd>
-    <dt>마크다운의 코드 글자가 어두워서 안 보입니다.</dt>
-    <dd>VS Code를 밝은 색 테마로 쓰면 <code>.md</code>의 코드 블록에서 일부 글자가 바탕에 묻힙니다. 설정 <code>notepdf.codeTheme</code>를 <span class="ui">notepdf-light</span>로 바꾸면 잘 보입니다. 노트북의 코드 셀은 괜찮습니다.
-      <figure class="shot"><a href="assets/shots/code-dark.webp"><img src="assets/shots/code-dark.webp" width="780" height="320" alt="어두운 코드 상자에서 일부 글자가 보이지 않는 미리보기" loading="lazy"></a><figcaption>바꾸기 전: 이름과 괄호가 바탕에 묻힘</figcaption></figure>
-      <figure class="shot"><a href="assets/shots/code-light.webp"><img src="assets/shots/code-light.webp" width="780" height="320" alt="밝은 코드 상자에서 모든 글자가 보이는 미리보기" loading="lazy"></a><figcaption>notepdf-light로 바꾼 뒤</figcaption></figure></dd>
+    <dt><span class="ui">PDF로 변환</span>을 골라도 신뢰하는 폴더에서만 동작한다고 나옵니다.</dt>
+    <dd>폴더가 <span class="ui">제한 모드</span>로 열려 있습니다. 내가 만들었거나 믿을 수 있는 폴더라면 안내의 <span class="ui">작업 영역 신뢰 관리</span>를 누르고, 열린 창에서 <span class="ui">신뢰</span>를 누른 뒤 다시 변환합니다. 메뉴가 아예 없으면 <a href="trouble.html#menu">문제 해결</a>을 봅니다.
+      <figure class="shot"><a href="assets/shots/restricted-menu.webp"><img src="assets/shots/restricted-menu.webp" width="960" height="380" alt="제한 모드에서 변환을 골랐을 때 신뢰가 필요하다는 안내와 작업 영역 신뢰 관리 단추" loading="lazy"></a><figcaption>「작업 영역 신뢰 관리」를 누르면 「신뢰」 단추가 있는 창이 열립니다.</figcaption></figure></dd>
     <dt>변환 중에 열린 탭을 닫았더니 취소됐습니다.</dt>
-    <dd><code>Converting notebook…</code> 탭은 쪽을 그리는 화면입니다. 저절로 닫힐 때까지 두고 다시 변환합니다.</dd>
+    <dd><code>PDF로 변환 중…</code> 탭은 쪽을 그리는 화면입니다. 저절로 닫힐 때까지 두고 다시 변환합니다.</dd>
     <dt>PDF를 어디에 만들었는지 모르겠습니다.</dt>
     <dd>원본과 같은 폴더를 봅니다. 없으면 설정 <code>notepdf.outputDirectory</code>에 다른 폴더가 적혀 있는지 확인합니다.</dd>
     <dt>줄노트 가운데에 세로줄이 생깁니다.</dt>
