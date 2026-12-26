@@ -26,7 +26,7 @@ section.part p:not(.lead) { color: var(--color-ink-2); }
 .part b { color: var(--color-ink); font-weight: 600; }
 .part code { padding: 0.1em 0.35em; border-radius: var(--radius-part); background: var(--color-paper-3); font-size: 0.9em; overflow-wrap: anywhere; }
 .part pre code { padding: 0; background: none; font-size: inherit; overflow-wrap: normal; }
-.part li pre, .part details pre { margin: var(--space-xs) 0 0; padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-part); background: var(--color-paper-2); font-size: var(--text-xs); overflow-x: auto; }
+.part li pre, .part details pre { margin: var(--space-xs) 0; padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-part); background: var(--color-paper-2); font-size: var(--text-xs); overflow-x: auto; }
 .part kbd { padding: 0.1em 0.45em; border: var(--rule-hair) solid var(--metal-hi); border-radius: var(--radius-part); background: var(--color-paper-3); font: 500 0.875em var(--font-body); }
 
 .brief { display: grid; gap: var(--space-xs); padding: var(--space-md) var(--space-lg); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); }
