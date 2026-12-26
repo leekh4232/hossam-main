@@ -371,7 +371,7 @@
 <p><code>과제제출</code> 폴더가 생겼습니다. <kbd>Enter</kbd>로 들어가면 파일 2개가 있습니다. 확인했으면 <kbd>Backspace</kbd>로 나옵니다.</p>
 <figure><a href="assets/manual/zip-4-done.webp"><img src="assets/manual/zip-4-done.webp" width="1280" height="440" loading="lazy" alt="과제제출 폴더가 생긴 목록"></a></figure>
 </div>
-<p class="done"><b>끝났을 때의 화면</b> <code>정리/과제</code>에 원본 2개, <code>과제제출.zip</code>, <code>과제제출</code> 폴더가 있습니다. 푸는 곳에 같은 이름이 이미 있으면 덮어쓸지 묻는 창이 나옵니다.</p>
+<p class="done"><b>끝났을 때의 화면</b> <code>정리/과제</code>에 원본 2개, <code>과제제출.zip</code>, <code>과제제출</code> 폴더가 있습니다. 푸는 곳에 같은 이름이 이미 있으면 덮어쓸지 묻는 창이 나옵니다. 암호가 걸린 압축 파일은 풀 수 없으므로 압축 프로그램을 씁니다.</p>
 </section>
 <section class="lesson" id="l10">
 <h3>실습 10. 안전하게 삭제</h3>
@@ -574,9 +574,9 @@
 <section class="qa"><h3>Mac에서 delete 키가 파일을 지우지 않는 경우</h3><p>Mac 키보드의 <kbd>delete ⌫</kbd>는 <kbd>Backspace</kbd>라서 상위 폴더로 갑니다. 삭제는 <kbd>Alt</kbd>+<kbd>D</kbd>나 <kbd>Cmd ⌘</kbd>+<kbd>delete ⌫</kbd>입니다.</p></section>
 <section class="qa"><h3>고른 파일이 아닌 다른 파일에 적용되는 경우</h3><p>표시한 항목이 있으면 커서가 어디에 있든 표시한 항목에 적용됩니다. 아래쪽에 「개 표시됨」이 보이면 <kbd>Esc</kbd>로 풀고 다시 합니다.</p></section>
 <section class="qa"><h3>Windows에서 Ctrl+Z가 실행 취소가 아닌 경우</h3><p>Mdir 묶음에서 <kbd>Ctrl</kbd>+<kbd>Z</kbd>는 속성 바꾸기입니다. 실행 취소는 <kbd>Alt</kbd>+<kbd>Backspace</kbd>입니다.</p></section>
-<section class="qa"><h3>지운 파일을 되살리는 방법</h3><p>컴퓨터의 휴지통을 열어 되살립니다. 실행 취소로는 되돌아오지 않습니다.</p></section>
+<section class="qa"><h3>지운 파일을 되살리는 방법</h3><p>컴퓨터의 휴지통을 열어 되살립니다. 실행 취소로는 되돌아오지 않습니다. 네트워크 드라이브처럼 휴지통이 없는 곳에서는 영구 삭제할지 따로 묻습니다. 영구 삭제한 파일은 되살릴 수 없습니다.</p></section>
 <section class="qa"><h3>F2~F9를 누르면 「지정된 명령이 없습니다」가 나오는 경우</h3><p>비어 있는 기능키라서 그렇습니다. <a href="#f-fkey">기능키에 내 명령 넣기</a>를 봅니다.</p></section>
-<section class="qa"><h3>목록이 최신이 아닌 경우</h3><p>도구 모음 맨 왼쪽의 새로 고침 단추를 누릅니다. 네트워크 드라이브는 자동으로 바뀌지 않을 수 있습니다.</p></section>
+<section class="qa"><h3>목록이 최신이 아닌 경우</h3><p>도구 모음 맨 왼쪽의 새로 고침 단추를 누릅니다. 네트워크 드라이브는 자동으로 바뀌지 않을 수 있습니다. 방금 꽂은 USB 드라이브도 이 단추를 누르면 드라이브 목록에 나옵니다.</p></section>
 <section class="qa"><h3>Windows에서 네트워크 경로가 열리지 않는 경우</h3><p><code>\\서버\공유</code> 경로에서 「VS Code가 네트워크 서버에 접근하는 것을 막았습니다」가 나오면 VS Code가 허용하지 않은 서버입니다. 믿을 수 있는 서버이면 알림의 <b>설정 열기</b>를 누르고, 설정 <code>security.allowedUNCHosts</code>에 서버 이름을 추가합니다. <code>\\server1\자료</code>라면 <code>server1</code>만 넣습니다. VS Code 창을 모두 닫았다가 다시 켜면 열립니다. 0.7.8 이하 버전에서는 영어 안내만 나오므로 설정을 직접 열어 추가합니다.</p></section>
 <section class="qa"><h3>Git 표시가 나오지 않는 경우</h3><p>Git이 설치돼 있고 그 폴더가 Git 저장소인지 확인합니다. 예제의 <code>프로젝트</code> 폴더는 처음에는 저장소가 아닙니다.</p></section>
 <section class="qa"><h3>연습을 처음부터 다시 하는 방법</h3><p><code>vsmdir-연습</code> 폴더를 지우고 예제 압축 파일을 다시 풉니다.</p></section>
