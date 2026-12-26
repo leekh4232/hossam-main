@@ -31,7 +31,7 @@
 
 <main class="wrap doc manual">
   <h1>사용법</h1>
-  <p class="meta">설치부터 PDF 저장까지 그림을 보며 차례로 따라 하는 안내입니다. 0.1.11 판 기준입니다.</p>
+  <p class="meta">설치부터 PDF 저장까지 그림을 보며 차례로 따라 하는 안내입니다. 0.1.12 판 기준입니다.</p>
   <p class="fig-note">그림은 맥용 크롬에서 찍은 실제 화면입니다. 윈도우 크롬은 창 단추의 모양과 위치가 조금 다릅니다. 빨간 테두리가 볼 곳이고, 번호는 설명 속 번호와 같습니다. 그림을 누르면 크게 보입니다.</p>
   <nav class="contents" aria-label="사용법 차례"><ul>
     <li><a href="#install">1. 준비물과 설치</a></li>
@@ -90,7 +90,7 @@
     <tr><td>13</td><td>본문</td><td>문서 내용. 글자를 끌면 강조 도구 막대가 뜸</td></tr>
     <tr><td>14</td><td>미니맵 · 북마크</td><td>문서 전체의 축소판과 형광펜으로 강조한 곳의 목록</td></tr>
   </tbody></table></div>
-  <p>창 너비가 960px 이하이면 도구 막대가 두 줄로 바뀌고, 11번 단추와 14번 사이드바는 보이지 않습니다. 미니맵과 북마크를 쓰려면 창을 넓히세요.</p>
+  <p>창 너비가 1100px 이하이면 11번 단추와 14번 사이드바가 보이지 않고, 960px 이하이면 도구 막대가 두 줄로 바뀝니다. 미니맵과 북마크를 쓰려면 창을 넓히세요.</p>
   <figure class="figone"><a href="assets/manual/tour-narrow.webp" target="_blank" rel="noopener"><img src="assets/manual/tour-narrow.webp" alt="좁은 창에서 도구 막대가 두 줄로 바뀐 뷰어 화면. 윗줄에 파일 이름, 아랫줄에 테마와 PDF 단추" width="1440" height="896" loading="lazy"></a><figcaption>너비 900px 창에서 목차를 닫은 화면</figcaption></figure>
 
   <h2 id="practice">3. 따라 하기</h2>
@@ -149,7 +149,7 @@
   <ul class="goal"><li><b>목표</b> 문서를 PDF 파일로 만들기</li><li><b>준비 파일</b> <code>travel.md</code> (그림까지 넣으려면 실습 2처럼 <b>일반 탭</b>에 놓아 열기)</li></ul>
   <ol class="figsteps">
     <li><figure><a href="assets/manual/pdf-1-button.webp" target="_blank" rel="noopener"><img src="assets/manual/pdf-1-button.webp" alt="툴바의 「PDF」 단추에 테두리" width="1440" height="449" loading="lazy"></a><figcaption><b>1단계.</b> 오른쪽 위의 <b>PDF</b> 단추를 누릅니다.</figcaption></figure></li>
-    <li><figure><a href="assets/manual/pdf-2-toast.webp" target="_blank" rel="noopener"><img src="assets/manual/pdf-2-toast.webp" alt="저장을 알리는 안내와 디버깅 알림줄에 번호 표시" width="1440" height="968" loading="lazy"></a><figcaption><b>2단계.</b> 오른쪽 아래에 「travel.pdf 을(를) 다운로드 폴더에 저장했습니다」가 나오면(1) 끝난 것입니다. 위쪽의 「디버깅을 시작함」 알림(2)은 크롬의 인쇄 기능을 쓰는 동안 잠깐 나오는 정상 표시입니다. <b>취소</b>를 누르지 말고 두시면 사라집니다.</figcaption></figure></li>
+    <li><figure><a href="assets/manual/pdf-2-toast.webp" target="_blank" rel="noopener"><img src="assets/manual/pdf-2-toast.webp" alt="저장을 알리는 안내와 디버깅 알림줄에 번호 표시" width="1440" height="968" loading="lazy"></a><figcaption><b>2단계.</b> 오른쪽 아래에 「travel.pdf 을(를) Downloads 폴더에 저장했습니다」가 나오면(1) 끝난 것입니다. 위쪽의 「디버깅을 시작함」 알림(2)은 크롬의 인쇄 기능을 쓰는 동안 잠깐 나오는 정상 표시입니다. <b>취소</b>를 누르지 말고 두시면 사라집니다.</figcaption></figure></li>
     <li><figure><a href="assets/manual/pdf-3-result.webp" target="_blank" rel="noopener"><img src="assets/manual/pdf-3-result.webp" alt="크롬에서 연 travel.pdf. 세 쪽짜리 문서" width="1440" height="871" loading="lazy"></a><figcaption><b>3단계.</b> 다운로드 폴더에서 <code>travel.pdf</code>를 엽니다. 머릿말(위쪽 여백의 글)에 파일 이름이, 꼬릿말(아래쪽 여백의 글)에 쪽 번호가 들어 있습니다. 칠한 형광펜도 그대로 보입니다.</figcaption></figure></li>
   </ol>
   <p>화면이 어두운 테마여도 PDF는 흰 종이로 만들어집니다. 제목은 PDF의 책갈피가 되어 PDF 보기 프로그램에서 바로 이동할 수 있습니다.</p>
@@ -163,6 +163,7 @@
     <li><figure><a href="assets/manual/lock-4-ask.webp" target="_blank" rel="noopener"><img src="assets/manual/lock-4-ask.webp" alt="크롬의 PDF 비밀번호 입력 창. 입력란과 「제출」 단추에 번호 표시" width="1440" height="738" loading="lazy"></a><figcaption><b>4단계.</b> 저장된 PDF를 엽니다. 비밀번호를 묻는 창에 넣은 비밀번호를 입력하고(1) <b>제출</b>을 누르면(2) 열립니다.</figcaption></figure></li>
   </ol>
   <div class="note">비밀번호를 잊으면 그 PDF는 다시 열 수 없습니다. 원본 파일을 지우지 말고 새로 만들어 주세요. <b>이 비밀번호를 기억하기</b>를 켜면 비밀번호가 이 브라우저에 그대로 저장되므로, 여럿이 쓰는 컴퓨터에서는 켜지 않는 것이 안전합니다.</div>
+  <p>환경 설정에서 소유자 비밀번호를 따로 정하지 않으면 여는 비밀번호로 인쇄 · 복사 제한도 풀 수 있습니다.</p>
 
   <h3 id="p7">실습 7. 자동 새로 고침</h3>
   <ul class="goal"><li><b>목표</b> 글을 고치면서 결과를 바로 보기</li><li><b>준비 파일</b> <code>travel.md</code>, 메모장이나 VS Code 같은 편집 프로그램</li></ul>
@@ -208,7 +209,8 @@
     <tr><td>빈 뷰어에 끌어다 놓기 · 파일 열기</td><td>보이지 않음</td><td>저장 허용만 누르면 됨</td><td><b>원본 다시 연결</b>을 눌러야 함</td></tr>
     <tr><td>웹 주소로 열기</td><td>보임</td><td>할 수 없음</td><td>서버에서 새로 받음</td></tr>
   </tbody></table></div>
-  <p>문서 안의 다른 <code>.md</code> · <code>.ipynb</code> 링크도 뷰어로 열립니다. 내 컴퓨터의 문서는 일반 탭에 놓거나 두 번 눌러 연 경우에만 이어집니다.</p>
+  <p>문서 안의 다른 <code>.md</code> · <code>.ipynb</code> 링크도 뷰어로 열립니다. 내 컴퓨터의 문서는 일반 탭에 놓거나 두 번 눌러 연 경우에만 이어집니다. 빈 뷰어에 놓거나 파일 열기로 연 문서에서 다른 문서로 가는 링크를 누르면 열 수 없는 까닭을 알려 줍니다.</p>
+  <p>윈도우의 네트워크 폴더(<code>\\서버\폴더</code>)에 있는 문서는 크롬이 확장 프로그램에 읽기를 허락하지 않아 주소나 두 번 누르기로 열리지 않습니다. 빈 뷰어의 <b>파일 열기</b>로 그 파일을 고르면 열립니다.</p>
 
   <h3 id="f-look">색상 테마와 스타일 테마</h3>
   <p>색상 테마는 라이트 3가지와 다크 6가지입니다. 스타일 테마는 6가지이고 색상 테마와 자유롭게 섞어 쓸 수 있습니다. PDF에는 스타일 테마만 들어가고 색은 흰 종이 기준입니다.</p>
@@ -231,6 +233,7 @@
     <li>강조할 수 없는 곳: 코드 셀, 실행 결과, 코드 블록, 웹 주소로 연 문서</li>
     <li>저장 형식: 원본 글 사이에 <code>&lt;mark&gt;</code> · <code>&lt;b&gt;</code> · <code>&lt;i&gt;</code> · <code>&lt;u&gt;</code> 태그</li>
   </ul>
+  <p>UTF-8이 아닌 파일은 볼 수는 있지만 강조를 저장하지 않습니다. 강조하면 굵은 글씨나 링크가 깨지는 자리도 저장하지 않고 알려 줍니다.</p>
 
   <h3 id="f-reload">새로 고침 뒤 원본 다시 연결</h3>
   <p>빈 뷰어에 놓아 연 문서를 새로 고치면 크롬이 파일 읽기 허락을 거두어 갑니다. 내용은 그대로 보이지만 파일이 바뀌어도 따라가지 않습니다.</p>
@@ -268,7 +271,7 @@
 
   <h3 id="f-reset">기본값으로 되돌리기</h3>
   <ol class="figsteps">
-    <li><figure><a href="assets/manual/opt-8-reset.webp" target="_blank" rel="noopener"><img src="assets/manual/opt-8-reset.webp" alt="모든 설정을 되돌릴지 묻는 창에서 「확인」 단추에 테두리" width="1440" height="335" loading="lazy"></a><figcaption><b>1단계.</b> 환경 설정 오른쪽 위의 <b>기본값으로 되돌리기</b>를 누르고, 확인 창에서 <b>확인</b>을 누릅니다. 기억해 둔 비밀번호도 함께 지워지며 되살릴 수 없습니다.</figcaption></figure></li>
+    <li><figure><a href="assets/manual/opt-8-reset.webp" target="_blank" rel="noopener"><img src="assets/manual/opt-8-reset.webp" alt="모든 설정을 되돌릴지 묻는 창에서 「확인」 단추에 테두리" width="1440" height="335" loading="lazy"></a><figcaption><b>1단계.</b> 환경 설정 오른쪽 위의 <b>기본값으로 되돌리기</b>를 누르고, 확인 창에서 <b>확인</b>을 누릅니다. 기억해 둔 비밀번호도 함께 지워지며 되살릴 수 없습니다. 웹 주소의 파일 자동 열기도 꺼집니다.</figcaption></figure></li>
   </ol>
 
   <h3 id="f-help">도움말로 이 사용법 열기</h3>
