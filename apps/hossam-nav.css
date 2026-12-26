@@ -1,4 +1,4 @@
-/* 모든 앱 소개 페이지의 맨 위에 같은 이름과 순서로 보이는 「hossam.kr · 블로그」 메뉴.
+/* 모든 앱 소개 페이지와 slidev-themes의 맨 위에 같은 이름과 순서로 보이는 「hossam.kr · 블로그」 메뉴.
    폭은 안쪽 div에 붙인 각 사이트의 클래스가, 색은 아래에서 각 사이트의 변수가 정한다. */
 .hossam-nav {
   display: block;
@@ -45,6 +45,7 @@
 [data-app="hossam-open-with-slidev-for-ai"] { --nav-bg: var(--color-field); --nav-ink: var(--color-on-field); }
 [data-app="hossam-open-with-slidev-for-ops"] { --nav-bg: var(--field); --nav-ink: var(--on-field); }
 [data-app="hossam-lecture-studio"] { --nav-bg: var(--marker); --nav-ink: var(--ink); --nav-line: var(--field-rule); }
+[data-app="slidev-themes"] { --nav-ink: var(--muted); --nav-line: var(--line); }
 
 @media (max-width: 700px) {
   [data-app="hossam-orcaboard"] > div { padding-inline: 20px; }
