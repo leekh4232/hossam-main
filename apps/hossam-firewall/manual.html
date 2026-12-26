@@ -133,7 +133,22 @@ sudo pfctl -a com.apple/hossam-firewall-keep -F rules</pre>
     <li>실습용 Python 3. 실습 2부터 연습 서버를 띄울 때 사용</li>
   </ul>
 
-  <h3 id="install-mac">맥에 설치</h3>
+  <h3 id="brew">맥에 Homebrew로 설치</h3>
+  <p><a href="https://brew.sh/">Homebrew</a>는 터미널에서 명령으로 앱을 설치하는 맥용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+  <ol class="steps">
+    <li>「터미널」 앱을 엽니다. Homebrew가 없으면 아래 명령으로 먼저 설치합니다. 이미 쓰고 있으면 2번으로 넘어갑니다.
+      <pre>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre>
+      <p>맥의 로그인 암호를 물으며, 입력해도 화면에는 보이지 않습니다. 끝에 「Next steps」가 나오면 그 아래의 명령도 실행합니다.</p></li>
+    <li>아래 명령으로 앱을 설치합니다.
+      <pre>brew install --cask leekh4232/tap/hossam-firewall</pre></li>
+    <li>아래 명령을 한 번 실행합니다.
+      <pre>xattr -dr com.apple.quarantine "/Applications/Hossam Firewall.app"</pre>
+      <p>Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 푸는 명령입니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p></li>
+    <li>「응용 프로그램」 폴더에서 Hossam Firewall을 엽니다.</li>
+  </ol>
+  <p>직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+
+  <h3 id="install-mac">맥에 직접 받아 설치</h3>
   <ol class="steps">
     <li>화면 왼쪽 위의 애플 메뉴에서 「이 Mac에 관하여」를 열어 칩을 확인합니다. 「Apple M」으로 시작하면 Apple Silicon, 「Intel」이 보이면 Intel입니다.</li>
     <li>칩에 맞는 파일을 받습니다.
@@ -146,10 +161,27 @@ sudo pfctl -a com.apple/hossam-firewall-keep -F rules</pre>
     <li>「응용 프로그램」 폴더에서 Hossam Firewall을 두 번 눌러 엽니다.</li>
   </ol>
   <div class="note warn"><p><strong>5단계가 필요한 까닭:</strong> 이 앱에는 Apple의 서명과 공증(Apple이 앱을 검사했다는 표시)이 없어, 그대로 열면 macOS가 막을 수 있습니다. 5단계는 인터넷에서 받은 파일이라는 표시를 지워 그 확인을 건너뜁니다. 이 사이트에서 받은 파일에만 쓰세요.</p></div>
-  <p>Homebrew(맥용 프로그램 설치 도구)를 쓴다면 2~4단계 대신 아래 한 줄로 설치하고 5단계부터 이어서 합니다.</p>
-  <pre>brew install --cask leekh4232/tap/hossam-firewall</pre>
 
-  <h3 id="install-windows">윈도우에 설치</h3>
+  <h3 id="scoop">윈도우에 Scoop으로 설치</h3>
+  <p><a href="https://scoop.sh/">Scoop</a>은 PowerShell에서 명령으로 앱을 설치하는 윈도우용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+  <ol class="steps">
+    <li>시작 메뉴에서 PowerShell을 엽니다. 관리자 권한으로 열지 않습니다. Scoop이 없으면 아래 두 줄로 먼저 설치하고, 이미 쓰고 있으면 2번으로 넘어갑니다.
+      <pre>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre>
+      <p>첫 줄은 내 계정에서 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <kbd>Y</kbd>를 입력합니다.</p></li>
+    <li>Hossam 앱 목록을 추가합니다.
+      <pre>scoop install git
+scoop bucket add hossam https://github.com/leekh4232/scoop-bucket</pre>
+      <p>목록을 받을 때 Git이 필요합니다. Git이 이미 있으면 첫 줄은 건너뜁니다. 다른 Hossam 앱을 Scoop으로 설치한 적이 있으면 이 단계는 필요 없습니다.</p></li>
+    <li>아래 명령으로 앱을 설치합니다.
+      <pre>scoop install hossam/hossam-firewall</pre>
+      <p>화면을 그리는 <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2 런타임</a>이 없으면 따로 설치합니다. Windows 11에는 들어 있습니다.</p></li>
+    <li>시작 메뉴의 「Scoop Apps」에서 앱을 엽니다.
+      <p>「Windows의 PC 보호」 창이 뜨면 「추가 정보」, 「실행」을 차례로 누릅니다.</p></li>
+  </ol>
+  <p>직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다.</p>
+
+  <h3 id="install-windows">윈도우에 직접 받아 설치</h3>
   <ol class="steps">
     <li>파일을 받습니다.
       <p class="files"><a class="btn" href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-windows-x64.zip">Windows용 받기</a></p></li>
@@ -159,6 +191,15 @@ sudo pfctl -a com.apple/hossam-firewall-keep -F rules</pre>
     <li>이어서 나오는 「실행」을 누릅니다. 서명이 없는 앱이라 나오는 경고이므로, 이 사이트에서 받은 파일일 때만 누르세요.</li>
   </ol>
   <p>창이 열리지 않으면 <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2 런타임</a>을 설치합니다. Windows 11에는 들어 있습니다.</p>
+
+  <h3 id="update-remove">업데이트와 삭제</h3>
+  <p>맥에서는 앱을 끝낸 뒤 <code>brew update</code>와 <code>brew upgrade --cask hossam-firewall</code> 명령을 차례로 실행합니다. 업데이트한 앱을 맥이 다시 막으면 <code>xattr</code> 명령을 한 번 더 실행합니다.</p>
+  <p>윈도우에서는 앱을 완전히 끝낸 뒤 아래 명령을 실행합니다. 켜져 있는 앱은 업데이트하지 않고 알립니다.</p>
+  <pre>scoop update
+scoop update hossam-firewall</pre>
+  <p>앱을 끝내고 자기 컴퓨터에 맞는 명령을 실행하면 앱이 지워집니다. 맥은 첫째, 윈도우는 둘째 명령입니다. 설정은 남습니다.</p>
+  <pre>brew uninstall --cask hossam-firewall</pre>
+  <pre>scoop uninstall hossam-firewall</pre>
 
   <h3>그림 보는 법</h3>
   <ul>
@@ -677,7 +718,7 @@ sudo pfctl -a com.apple/hossam-firewall-keep -F rules</pre>
   <h2>6. 막힐 때</h2>
 
   <h3>맥에서 앱이 열리지 않음</h3>
-  <p><a href="#install-mac">맥에 설치</a>의 5단계를 했는지 확인합니다. <code>No such file</code>이라고 나오면 앱이 「응용 프로그램」 폴더에 있는지 봅니다.</p>
+  <p><a href="#install-mac">맥에 직접 받아 설치</a>의 5단계를 했는지 확인합니다. <code>No such file</code>이라고 나오면 앱이 「응용 프로그램」 폴더에 있는지 봅니다.</p>
 
   <h3>연습 서버가 켜지지 않음</h3>
   <ul>

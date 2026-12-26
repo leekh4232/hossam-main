@@ -118,7 +118,8 @@
       <dl>
         <div><dt>JSON 결과</dt><dd><code>hossam-firewall</code> 명령은 한 가지 일을 하고 결과를 JSON으로 냅니다. Claude Code처럼 터미널 명령을 쓰는 AI에게 맡길 수 있습니다.<pre>hossam-firewall diagnose 8080</pre></dd></div>
         <div><dt>사람의 승인</dt><dd>명령으로 바꿀 때도 화면에 뜨는 관리자 인증 창에서 60초 안에 승인해야 합니다. 보호 대상을 막는 변경은 거절합니다.</dd></div>
-        <div><dt>명령 내려받기</dt><dd>앱과 따로 받습니다. <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-arm64.zip">맥 Apple Silicon</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-x64.zip">맥 Intel</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-windows-x64.zip">윈도우</a>용이 있고, 쓰는 법은 <a href="https://github.com/leekh4232/hossam-firewall#명령">README</a>에 있습니다.</dd></div>
+        <div><dt>명령 설치</dt><dd>앱과 따로 설치합니다. 맥에서는 설치한 뒤와 새 버전으로 올린 뒤에 둘째 명령을 한 번씩 실행합니다.<pre>brew install --cask leekh4232/tap/hossam-firewall-cli
+xattr -d com.apple.quarantine "$(brew --prefix)/bin/hossam-firewall"</pre> 윈도우에서는 아래 <a href="#install">설치</a>의 방법으로 Scoop과 Hossam 앱 목록을 준비한 뒤 실행합니다.<pre>scoop install hossam/hossam-firewall-cli</pre> 직접 받으려면 <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-arm64.zip">맥 Apple Silicon</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-x64.zip">맥 Intel</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-windows-x64.zip">윈도우</a>용이 있고, 쓰는 법은 <a href="https://github.com/leekh4232/hossam-firewall#명령">README</a>에 있습니다.</dd></div>
       </dl>
     </section>
   </div>
@@ -137,11 +138,19 @@
   <div class="band">
     <section class="wrap install" id="install">
       <h2>설치</h2>
-      <p>설치 과정 없이 압축을 풀어 씁니다. 아래 방법은 운영체제의 보호 경고를 건너뛰므로, 이 페이지나 GitHub 릴리스에서 받은 파일에만 쓰세요. 그림과 함께 차례로 익히려면 <a href="manual.html">사용법</a>을 보세요.</p>
+      <p>맥은 Homebrew, 윈도우는 Scoop으로 설치하거나 파일을 직접 받아 압축을 풀어 씁니다. 처음 열 때 운영체제의 보호 경고를 건너뛰는 방법은 이 페이지의 명령이나 GitHub 릴리스로 받은 앱에만 쓰세요. 그림과 함께 차례로 익히려면 <a href="manual.html">사용법</a>을 보세요.</p>
       <div class="os">
         <div>
           <h3>macOS</h3>
           <p class="need">macOS 13 이상</p>
+          <p><a href="https://brew.sh/">Homebrew</a>로 설치하는 방법을 권합니다. Homebrew가 없으면 터미널에서 아래 명령으로 먼저 설치하고, 끝에 나오는 「Next steps」의 명령까지 실행합니다.</p>
+          <pre>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre>
+          <p>이어서 아래 두 명령을 차례로 실행합니다. 둘째 명령은 Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 풉니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p>
+          <pre>brew install --cask leekh4232/tap/hossam-firewall
+xattr -dr com.apple.quarantine "/Applications/Hossam Firewall.app"</pre>
+          <p>직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+          <p>맥에서는 앱을 끝낸 뒤 <code>brew update</code>와 <code>brew upgrade --cask hossam-firewall</code> 명령을 차례로 실행합니다. 업데이트한 앱을 맥이 다시 막으면 <code>xattr</code> 명령을 한 번 더 실행합니다. 지울 때는 앱을 끝낸 뒤 <code>brew uninstall --cask hossam-firewall</code> 명령을 실행합니다.</p>
+          <p><b>직접 내려받기</b></p>
           <p class="files">
             <a class="btn" href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-macos-arm64.zip">Apple Silicon용 받기</a>
             <a class="btn" href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-macos-x64.zip">Intel용 받기</a>
@@ -149,12 +158,21 @@
           <ol>
             <li>압축을 풀고 <code>Hossam Firewall.app</code>을 응용 프로그램 폴더로 옮깁니다.</li>
             <li>터미널에서 아래 명령을 한 번 실행한 뒤 앱을 엽니다.<pre>xattr -d -r com.apple.quarantine "/Applications/Hossam Firewall.app"</pre></li>
-            <li>파일을 직접 받는 대신 Homebrew로도 설치합니다. 설치한 뒤 바로 위의 명령을 한 번 실행합니다.<pre>brew install --cask leekh4232/tap/hossam-firewall</pre></li>
           </ol>
         </div>
         <div>
           <h3>Windows</h3>
           <p class="need">Windows 10 이상 64비트</p>
+          <p><a href="https://scoop.sh/">Scoop</a>으로 설치하는 방법을 권합니다. Scoop이 없으면 PowerShell을 관리자 권한이 아닌 보통 창으로 열어 먼저 설치합니다. 첫 줄은 설치 스크립트를 실행할 수 있게 하는 설정입니다.</p>
+          <pre>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre>
+          <p>이어서 Hossam 앱 목록을 추가하고 앱을 설치합니다. 목록을 받을 때 Git이 필요하며, 이미 있으면 첫 줄은 건너뜁니다. 설치한 앱은 시작 메뉴의 「Scoop Apps」에서 엽니다.</p>
+          <pre>scoop install git
+scoop bucket add hossam https://github.com/leekh4232/scoop-bucket
+scoop install hossam/hossam-firewall</pre>
+          <p>직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다.</p>
+          <p>업데이트할 때는 앱을 완전히 끝내고 <code>scoop update</code>와 <code>scoop update hossam-firewall</code> 명령을 차례로 실행합니다. 지울 때는 앱을 끝낸 뒤 <code>scoop uninstall hossam-firewall</code> 명령을 실행합니다.</p>
+          <p><b>직접 내려받기</b></p>
           <p class="files"><a class="btn" href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-windows-x64.zip">Windows용 받기</a></p>
           <ol>
             <li>압축을 풀고 <code>hossam-firewall-gui.exe</code>를 실행합니다.</li>

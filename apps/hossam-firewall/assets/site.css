@@ -75,6 +75,7 @@ pre { margin: 12px 0 0; padding: 12px 14px; border: 1px solid var(--line); borde
 .os { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
 .os > div { padding: 28px; border: 1px solid var(--line); border-radius: 8px; }
 .os .need { margin-top: 4px; color: var(--sub); }
+.os > div > p:not([class]) { margin-top: 14px; color: var(--sub); }
 .files { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .os ol { margin-top: 20px; padding-left: 1.3em; }
 .os li + li { margin-top: 12px; }
