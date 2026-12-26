@@ -7,7 +7,7 @@
       "summary": "Claude Code·Codex 같은 AI가 교안으로 만든 강의 파일(대본·음성·판서 순서)을 재생하고 자막과 함께 MP4 강의 영상으로 만들며, 교안 보기와 펜 판서, 화면 녹화도 되는 macOS·Windows·Android 앱(Android판의 강의 영상은 PDF만)",
       "platforms": ["macOS", "Windows", "Android"],
       "ai": "MCP(PC판)",
-      "url": "https://lecture-studio.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-lecture-studio/",
       "image": "https://hossam.kr/assets/apps/hossam-lecture-studio.jpg",
       "screen": "https://hossam.kr/assets/apps/hossam-lecture-studio.webp"
     },
@@ -18,7 +18,7 @@
       "platforms": ["Chrome"],
       "released": "2026-12-19",
       "updated": "2026-12-24",
-      "url": "https://hpv.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-pdf-viewer/",
       "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg",
       "screen": "https://hossam.kr/assets/apps/hossam-pdf-viewer.webp"
     },
@@ -30,7 +30,7 @@
       "ai": "MCP",
       "released": "2026-12-13",
       "updated": "2026-12-26",
-      "url": "https://hsm.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-site-manager/",
       "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg",
       "screen": "https://hossam.kr/assets/apps/hossam-site-manager.webp"
     },
@@ -42,7 +42,7 @@
       "ai": "명령줄",
       "released": "2026-12-10",
       "updated": "2026-12-26",
-      "url": "https://txt2epub.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-text2epub/",
       "image": "https://hossam.kr/assets/apps/txt2epub.jpg"
     },
     {
@@ -53,7 +53,7 @@
       "ai": "Orca 봇",
       "released": "2026-12-14",
       "updated": "2026-12-26",
-      "url": "https://orcaboard.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-orcaboard/",
       "image": "https://hossam.kr/assets/apps/hossam-orcaboard.jpg"
     },
     {
@@ -63,7 +63,7 @@
       "platforms": ["Chrome"],
       "released": "2026-12-07",
       "updated": "2026-12-23",
-      "url": "https://hmv.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-md-viewer/",
       "image": "https://hossam.kr/assets/apps/hossam-md-viewer.jpg"
     },
     {
@@ -74,7 +74,7 @@
       "ai": "MCP",
       "released": "2026-12-08",
       "updated": "2026-12-26",
-      "url": "https://hrs.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-repo-sync/",
       "image": "https://hossam.kr/assets/apps/hossam-repo-sync.jpg"
     },
     {
@@ -85,7 +85,7 @@
       "ai": "MCP",
       "released": "2026-12-06",
       "updated": "2026-12-26",
-      "url": "https://soriamp.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-soriamp/",
       "image": "https://hossam.kr/assets/apps/soriamp.jpg"
     },
     {
@@ -95,7 +95,7 @@
       "platforms": ["VS Code"],
       "released": "2026-12-03",
       "updated": "2026-12-26",
-      "url": "https://hvm.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-vsmdir/",
       "image": "https://hossam.kr/assets/apps/vsmdir.jpg"
     },
     {
@@ -106,7 +106,7 @@
       "ai": "명령줄",
       "released": "2026-12-24",
       "updated": "2026-12-26",
-      "url": "https://hfw.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-firewall/",
       "image": "https://hossam.kr/assets/apps/hossam-firewall.jpg"
     },
     {
@@ -117,7 +117,7 @@
       "ai": "MCP",
       "released": "2026-12-14",
       "updated": "2026-12-26",
-      "url": "https://ham.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-app-manager/",
       "image": "https://hossam.kr/assets/apps/hossam-app-manager.jpg"
     },
     {
@@ -128,7 +128,7 @@
       "ai": "명령줄",
       "released": "2026-05-21",
       "updated": "2026-12-26",
-      "url": "https://hnp.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-notepdf/",
       "image": "https://hossam.kr/assets/apps/notepdf.jpg"
     },
     {
@@ -138,7 +138,7 @@
       "platforms": ["Obsidian"],
       "released": "2026-12-15",
       "updated": "2026-12-26",
-      "url": "https://leekh4232.github.io/hossam-open-with-slidev-for-ops/",
+      "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-ops/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev-obsidian.jpg"
     },
     {
@@ -148,7 +148,7 @@
       "platforms": ["VS Code"],
       "released": "2026-10-22",
       "updated": "2026-12-26",
-      "url": "https://open-with-slidev.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev.jpg"
     },
     {
@@ -159,7 +159,7 @@
       "ai": "플러그인",
       "released": "2026-12-23",
       "updated": "2026-12-26",
-      "url": "https://leekh4232.github.io/hossam-open-with-slidev-for-ai/",
+      "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-ai/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev-for-ai.jpg"
     },
     {
@@ -169,7 +169,7 @@
       "platforms": ["VS Code"],
       "released": "2026-12-21",
       "updated": "2026-12-26",
-      "url": "https://leekh4232.github.io/hossam-ipynb-theme/",
+      "url": "https://hossam.kr/apps/hossam-ipynb-theme/",
       "image": "https://hossam.kr/assets/apps/hossam-notebook-theme.jpg"
     },
     {
@@ -180,7 +180,7 @@
       "ai": "Claude Code·Codex",
       "released": "2026-12-24",
       "updated": "2026-12-26",
-      "url": "https://hib.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-idea-board/",
       "image": "https://hossam.kr/assets/apps/hossam-idea-board.jpg"
     },
     {
@@ -191,7 +191,7 @@
       "ai": "MCP",
       "released": "2026-12-26",
       "updated": "2026-12-26",
-      "url": "https://had.hossam.kr/",
+      "url": "https://hossam.kr/apps/hossam-android-drive/",
       "image": "https://hossam.kr/assets/apps/hossam-android-drive.jpg"
     },
     {
