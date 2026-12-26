@@ -39,7 +39,7 @@
 <article class="sheet"><div class="doc">
   <h1>사용법</h1>
   <p class="lede">예제 파일을 내려받아 그림과 똑같이 따라 하면서 Hossam NotePDF를 익히는 매뉴얼입니다. 실습 1부터 차례로 하면 노트북을 PDF로 바꾸는 일부터 필기 영역 추가, 정답 빼기까지 할 수 있습니다.</p>
-  <p class="figs-note">이 사용법은 Hossam NotePDF 0.26.5 기준이며, 그림은 맥의 VS Code 1.151 한국어 화면에서 찍은 것입니다. 윈도우에서도 메뉴 이름은 같고, 단축키와 <span class="ui">Finder에 표시</span> 같은 몇몇 항목만 다르게 보입니다. 그림을 누르면 크게 볼 수 있고, 휴대폰에서는 넓은 그림을 옆으로 밀어 봅니다.</p>
+  <p class="figs-note">이 사용법은 Hossam NotePDF 0.26.6 기준이며, 그림은 맥의 VS Code 1.151 한국어 화면에서 찍은 것입니다. 윈도우에서도 메뉴 이름은 같고, 단축키와 <span class="ui">Finder에 표시</span> 같은 몇몇 항목만 다르게 보입니다. 그림을 누르면 크게 볼 수 있고, 휴대폰에서는 넓은 그림을 옆으로 밀어 봅니다.</p>
 
   <ol class="toc">
     <li><a href="#ready">준비물과 설치</a></li>
@@ -364,13 +364,14 @@
   <p>셀에 태그를 달려면 Microsoft의 <span class="ui">Jupyter Cell Tags</span> 확장이 필요합니다. <span class="ui">Jupyter</span> 확장을 설치하면 함께 설치됩니다. 태그가 이미 하나라도 달린 셀은 아래쪽에 태그와 <span class="ui">+ Tag</span>가 보입니다. 태그가 없는 셀은 셀 오른쪽 위의 <span class="ui">…</span> → <span class="ui">Add Cell Tag</span>를 누릅니다.</p>
   <figure class="shot"><a href="assets/shots/tag-add.webp"><img src="assets/shots/tag-add.webp" width="1040" height="1160" alt="셀 아래쪽의 answer 태그와 Tag 추가 단추" loading="lazy"></a><figcaption>① 이미 달린 태그. 누르면 지워집니다. ② 태그 추가</figcaption></figure>
   <figure class="shot"><a href="assets/shots/tag-input.webp"><img src="assets/shots/tag-input.webp" width="1420" height="1200" alt="위쪽에 열린 태그 이름 입력창" loading="lazy"></a><figcaption>입력창에 태그 이름을 적고 Enter를 누릅니다.</figcaption></figure>
-  <p>Hossam NotePDF는 셀을 실행하지 않고 노트북에 저장된 출력을 그대로 넣습니다. 출력을 바꾸려면 셀을 실행하고 저장한 뒤 변환합니다.</p>
+  <p>Hossam NotePDF는 셀을 실행하지 않고 노트북에 저장된 출력을 그대로 넣습니다. 출력을 바꾸려면 셀을 실행하고 저장한 뒤 변환합니다. 저장하지 않은 편집이 있으면 변환하기 전에 먼저 저장합니다.</p>
 
   <h3 id="note-more">필기 영역의 모양</h3>
   <p><img src="assets/layout.png" alt="세 가지 배치: 가로 원본은 위아래, 세로 원본은 좌우, 피드백 모드는 배너와 분리선" class="fig" width="1840" height="660" loading="lazy"></p>
   <ul>
     <li><code>.ipynb</code> · <code>.md</code> · <code>.html</code>에도 바로 사용 가능. 중간 PDF는 따로 남지 않음</li>
     <li>원본의 글자는 결과에서도 복사와 검색 가능</li>
+    <li>원본의 형광펜 · 펜 필기 · 글상자 · 양식 값은 보이는 모양 그대로 남음. 링크와 책갈피는 옮기지 않고 경고로 알림</li>
     <li>줄 간격은 <code>notepdf.note.lineGap</code>, 용지 크기는 <code>notepdf.note.paperSize</code>에서 변경 (<a href="settings.html#note">필기 영역 설정</a>)</li>
     <li>비밀번호가 걸린 PDF는 먼저 원본 비밀번호를 묻고, 맞으면 필기 영역 추가</li>
   </ul>
@@ -386,17 +387,20 @@
 
   <h3 id="html-more">HTML 변환의 규칙</h3>
   <ul>
-    <li>문서에 연결된 CSS · 스크립트 · 글꼴 · 이미지를 함께 넣고, 찾지 못한 파일은 경고</li>
+    <li>문서에 연결된 CSS · 스크립트 · 글꼴 · 이미지를 함께 넣고, 넣지 못한 파일은 경고</li>
     <li>인쇄 기준으로 그림. <code>@media print</code> 규칙은 적용하고 <code>@media screen</code> 규칙은 적용하지 않음</li>
     <li>화면 폭은 용지 폭에서 좌우 여백을 뺀 값(A4 세로 · 여백 48이면 698 px)</li>
+    <li>용지보다 넓은 문서는 폭에 맞게 축소</li>
     <li>테마 · 글꼴 크기 · 표지 · 워터마크 설정은 적용하지 않고, 용지 · 여백 · 머릿말 · 꼬릿말 · 비밀번호는 적용</li>
   </ul>
+  <p>HTML을 변환하면 그 문서에 든 스크립트도 실행됩니다. 스크립트가 있는 문서에는 문서 폴더 밖의 파일을 넣지 않고, 넣지 않은 파일은 경고로 알립니다. CSS는 <code>.css</code>, 스크립트는 <code>.js</code>와 <code>.mjs</code> 파일만 넣습니다.</p>
+  <p><strong>남이 준 HTML은 주의하세요.</strong> 문서 내용과 문서 폴더 안에서 연결된 파일의 내용은 인터넷에 연결하는 스크립트나 그림 주소를 통해 밖으로 나갈 수 있습니다. 믿을 수 없는 HTML은 새 폴더에 따로 두고 변환하거나 <code>notepdf.allowRemoteImages</code>를 끄고 변환하세요.</p>
 
   <h3 id="result">결과 PDF에서 할 수 있는 일</h3>
   <ul>
     <li><strong>글자 복사와 검색</strong>: 보이는 글자를 드래그해 복사하고 PDF 프로그램에서 검색</li>
     <li><strong>개요(책갈피)</strong>: 문서의 제목이 PDF 개요로 들어가, 누르면 그 위치로 이동</li>
-    <li><strong>잘리지 않는 쪽 나눔</strong>: 글줄 · 표 행 · 그림 중간에서 쪽이 끊기지 않음</li>
+    <li><strong>잘리지 않는 쪽 나눔</strong>: 글줄 · 표 행 · 그림 중간에서 쪽이 끊기지 않음. 한 쪽보다 긴 그림은 한 쪽에 맞게 줄이고, 한 쪽보다 긴 표 행만 나뉨</li>
   </ul>
   <figure class="shot wide"><a href="assets/shots/pdf-outline.webp"><img src="assets/shots/pdf-outline.webp" width="1100" height="700" alt="크롬에서 연 PDF의 왼쪽에 제목 개요가 보이는 화면" loading="lazy"></a><figcaption>크롬에서 문서 개요를 연 모습입니다. 제목을 누르면 그 위치로 갑니다.</figcaption></figure>
 
