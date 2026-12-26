@@ -148,7 +148,7 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">버전 0.2.7 기준 · macOS · Windows</p>
+      <p class="eyebrow">버전 0.2.8 기준 · macOS · Windows</p>
       <h1>그림으로 따라 하는 사용법</h1>
       <p class="lead">txt 원고 한 편이 표지와 목차를 갖춘 전자책이 될 때까지, 화면을 하나씩 보며 따라 합니다. 처음이라면 1장부터 차례로 읽어 주세요.</p>
       <a class="btn" href="examples/txt2epub-example.zip" download>예제 파일 내려받기<small>실습에 쓰는 원고와 표지 · zip</small></a>
@@ -525,7 +525,7 @@ notepad 결과.txt</pre>
           <tr><th scope="row">리소스 경로</th><td>본문에 넣은 그림을 찾는 폴더. <code>.</code>은 원고가 있는 폴더</td></tr>
           <tr><th scope="row">본문 앞에 목차 페이지 넣기</th><td>책을 펼쳤을 때 보이는 차례 쪽 추가</td></tr>
           <tr><th scope="row">제목 페이지 만들기</th><td>제목과 작가가 적힌 첫 쪽 추가</td></tr>
-          <tr><th scope="row">추가 인자</th><td>pandoc을 잘 아는 사람을 위한 칸. 보통은 비워 두기</td></tr>
+          <tr><th scope="row">추가 인자</th><td>pandoc을 잘 아는 사람을 위한 칸. 보통은 비워 두기. 빈칸이 든 값은 큰따옴표로 감싸기</td></tr>
         </tbody>
       </table>
 
@@ -549,11 +549,11 @@ notepad 결과.txt</pre>
         <tbody>
           <tr><th scope="row">명령어 미리보기</th><td>실제로 실행할 pandoc 명령을 「기록」 탭에 표시</td></tr>
           <tr><th scope="row">배치 파일로 저장…</th><td>지금 설정을 Windows용 bat 파일로 저장</td></tr>
-          <tr><th scope="row">배치 파일 불러오기…</th><td>저장한 bat 파일의 설정 불러오기</td></tr>
+          <tr><th scope="row">배치 파일 불러오기…</th><td>저장한 bat 파일의 원고, 표지, 책 정보, 변환 옵션, 글꼴 불러오기</td></tr>
           <tr><th scope="row">내장 CSS 내보내기…</th><td>기본 스타일시트를 파일로 저장</td></tr>
           <tr><th scope="row">변환 옵션을 기본값으로</th><td>변환 옵션, 스타일, 글꼴 초기화</td></tr>
           <tr><th scope="row">pandoc 다시 확인</th><td>pandoc을 직접 설치한 뒤 다시 찾기</td></tr>
-          <tr><th scope="row">pandoc 직접 지정…</th><td>따로 둔 pandoc 실행 파일 선택</td></tr>
+          <tr><th scope="row">pandoc 직접 지정…</th><td>따로 둔 pandoc 실행 파일 선택. 지정하지 않으면 컴퓨터에 있는 것 가운데 가장 새 버전 사용</td></tr>
           <tr><th scope="row">pandoc 최신판 받기</th><td>공식 최신판 내려받기</td></tr>
         </tbody>
       </table>
@@ -572,7 +572,7 @@ notepad 결과.txt</pre>
         <li>「이 버전 건너뛰기」: 그 버전은 다시 알리지 않음</li>
       </ul>
       <p>직접 확인하려면 「도구」의 「업데이트 확인」을 누릅니다. 최신 버전이면 아래 창이 나옵니다.</p>
-      <figure><a class="frame" href="assets/manual/update-latest.webp"><img src="assets/manual/update-latest.webp" width="313" height="151" loading="lazy" alt="지금 쓰는 0.2.7 이 가장 새 버전입니다라는 안내 창."></a><figcaption>최신 버전일 때</figcaption></figure>
+      <figure><a class="frame" href="assets/manual/update-latest.webp"><img src="assets/manual/update-latest.webp" width="313" height="151" loading="lazy" alt="지금 쓰는 0.2.8 이 가장 새 버전입니다라는 안내 창."></a><figcaption>최신 버전일 때</figcaption></figure>
 
       <h3>불편한 점 보내기</h3>
       <p>제목과 내용을 적고 「전송」을 누르면 이 프로그램의 GitHub 저장소에 이슈(의견 글)로 등록됩니다. GitHub 계정이 필요하며, 처음 보낼 때 브라우저에서 로그인합니다.</p>
@@ -625,6 +625,7 @@ notepad 결과.txt</pre>
           <tr><th scope="row">다른 책의 표지가 들어감</th><td>원고 폴더의 <code>cover</code> 그림이 자동으로 들어간 것. 「커버 고르기」로 바꾸거나 「비우기」로 빼기</td></tr>
           <tr><th scope="row">출력 파일이 열려 있거나 읽기 전용이라는 오류</th><td>전자책 뷰어에서 그 책을 닫고 다시 변환</td></tr>
           <tr><th scope="row">Windows에서 업데이트한 뒤 <code>.exe.old</code> 파일이 남음</th><td>0.2.6까지의 업데이트가 남긴 옛 실행 파일. 0.2.7부터는 프로그램을 켜면 몇 초 뒤 저절로 지워짐</td></tr>
+          <tr><th scope="row">Windows의 다른 계정에서 프로그램이 열리지 않음</th><td>0.2.7까지의 업데이트를 거친 파일에서 생기는 문제. 업데이트한 계정에서 0.2.8 이상으로 한 번 켜면 저절로 바로잡힘</td></tr>
           <tr><th scope="row">원고 글자가 깨짐</th><td>원고를 메모장이나 텍스트 편집기에서 UTF-8로 다시 저장</td></tr>
           <tr><th scope="row">바꾼 내용이 뷰어에 보이지 않음</th><td>뷰어의 서재에서 예전 책을 지우고 새 파일 열기</td></tr>
           <tr><th scope="row">프로그램을 두 번 켰는데 창이 하나뿐임</th><td>정상 동작. 창은 한 번에 하나만 열리고, 이미 열린 창이 앞으로 나옴</td></tr>
