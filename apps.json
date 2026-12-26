@@ -29,7 +29,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "released": "2026-12-13",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://hsm.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg",
       "screen": "https://hossam.kr/assets/apps/hossam-site-manager.webp"
@@ -52,7 +52,7 @@
       "platforms": ["Orca"],
       "ai": "Orca 봇",
       "released": "2026-12-14",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://orcaboard.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-orcaboard.jpg"
     },
@@ -73,7 +73,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "released": "2026-12-08",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://hrs.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-repo-sync.jpg"
     },
@@ -94,7 +94,7 @@
       "summary": "Mdir의 키보드 조작을 VS Code 안으로 옮긴 파일 관리자 확장",
       "platforms": ["VS Code"],
       "released": "2026-12-03",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://hvm.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/vsmdir.jpg"
     },
@@ -137,7 +137,7 @@
       "summary": "옵시디언 노트를 Slidev 슬라이드로 바꿔 노트 옆에 띄우고 HTML·PDF·Markdown으로 내보내는 옵시디언 플러그인으로, 그림 넣기, 노트 링크, 콜아웃 같은 옵시디언 문법을 원본을 고치지 않고 바꿔 보여 주며 내장 테마 32종을 고를 수 있음",
       "platforms": ["Obsidian"],
       "released": "2026-12-15",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://leekh4232.github.io/hossam-open-with-slidev-for-ops/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev-obsidian.jpg"
     },
@@ -147,7 +147,7 @@
       "summary": "VS Code에서 마크다운 파일을 우클릭해 Slidev 슬라이드로 바로 열고 HTML·PDF·PPTX로 내보내며, 같은 Wi-Fi의 태블릿으로 함께 넘겨 보는 발표까지 하는 확장. AI로 만들 때는 Hossam Open with Slidev for AI를 따로 설치함",
       "platforms": ["VS Code"],
       "released": "2026-10-22",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://open-with-slidev.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev.jpg"
     },
@@ -158,7 +158,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "플러그인",
       "released": "2026-12-23",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://leekh4232.github.io/hossam-open-with-slidev-for-ai/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev-for-ai.jpg"
     },
@@ -179,7 +179,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "Claude Code·Codex",
       "released": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://hib.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/hossam-idea-board.jpg"
     },
