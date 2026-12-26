@@ -49,8 +49,11 @@
     <ul>
       <li><a href="#ready">준비물과 설치</a>
         <ul>
-        <li><a href="#install-mac">macOS 설치</a></li>
-        <li><a href="#install-win">Windows 설치</a></li>
+        <li><a href="#brew">macOS에 Homebrew로 설치</a></li>
+        <li><a href="#install-mac">macOS에 직접 받아 설치</a></li>
+        <li><a href="#scoop">Windows에 Scoop으로 설치</a></li>
+        <li><a href="#install-win">Windows에 직접 받아 설치</a></li>
+        <li><a href="#update-remove">업데이트와 삭제</a></li>
         </ul>
       </li>
       <li><a href="#tour">화면 둘러보기</a>
@@ -118,7 +121,24 @@
 <pre class="cmd" tabindex="0">git config --global user.name "내 이름"
 git config --global user.email "me@example.com"</pre>
 
-<h3 id="install-mac">macOS 설치</h3>
+<h3 id="brew">macOS에 Homebrew로 설치</h3>
+<p><a href="https://brew.sh/">Homebrew</a>는 터미널에서 명령으로 앱을 설치하는 맥용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+<ol class="steps">
+<li><b>Homebrew가 없으면 「터미널」 앱에서 먼저 설치하기</b>
+<pre class="cmd" tabindex="0">/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre>
+<p>맥의 로그인 암호를 물으며, 입력해도 화면에는 보이지 않습니다. 끝에 「Next steps」가 나오면 그 아래의 명령도 실행합니다.</p></li>
+<li><b>앱 설치하기</b>
+<pre class="cmd" tabindex="0">brew install --cask leekh4232/tap/hossam-repo-sync</pre>
+</li>
+<li><b>처음 열 때의 차단 풀기</b>
+<pre class="cmd" tabindex="0">xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"</pre>
+<p>Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 푸는 명령입니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p></li>
+<li><b>「응용 프로그램」 폴더에서 앱 열기</b>
+</li>
+</ol>
+<p>직접 받은 앱이 「응용 프로그램」 폴더에 이미 있으면 Homebrew 설치가 멈춥니다. 앱을 끝내고 휴지통으로 옮긴 뒤 설치하세요. 설정은 그대로 남습니다.</p>
+
+<h3 id="install-mac">macOS에 직접 받아 설치</h3>
 <ol class="steps">
 <li><b><a href="https://github.com/leekh4232/hossam-repo-sync/releases/latest/download/hossam-repo-sync-macos-arm64.zip">macOS용 zip</a> 내려받기</b></li>
 <li><b>zip을 두 번 눌러 압축 풀기</b></li>
@@ -130,11 +150,27 @@ git config --global user.email "me@example.com"</pre>
 <p>처음 켤 때 앱 이름이 「Hossam Repo Sync」로 바뀝니다.</p></li>
 </ol>
 <p>터미널을 쓰지 않으려면 앱을 한 번 열어 경고를 닫은 뒤, 「시스템 설정 → 개인정보 보호 및 보안」 맨 아래의 「그래도 열기」를 누릅니다. 「손상되었기 때문에」 경고가 나온 경우에는 이 단추가 없으므로 위 명령을 써야 합니다.</p>
-<p><a href="https://brew.sh/">Homebrew</a>를 쓴다면 1~4단계 대신 아래 두 명령을 차례로 실행합니다.</p>
-<pre class="cmd" tabindex="0">brew install --cask leekh4232/tap/hossam-repo-sync
-xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"</pre>
 
-<h3 id="install-win">Windows 설치</h3>
+<h3 id="scoop">Windows에 Scoop으로 설치</h3>
+<p><a href="https://scoop.sh/">Scoop</a>은 PowerShell에서 명령으로 앱을 설치하는 윈도우용 도구입니다. 처음이라면 이 방법을 권합니다.</p>
+<ol class="steps">
+<li><b>Scoop이 없으면 PowerShell에서 먼저 설치하기</b>
+<pre class="cmd" tabindex="0">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression</pre>
+<p>PowerShell은 관리자 권한이 아닌 보통 창으로 엽니다. 첫 줄은 내 계정에서 설치 스크립트를 실행할 수 있게 하는 설정이며, 물으면 <kbd>Y</kbd>를 입력합니다.</p></li>
+<li><b>Hossam 앱 목록 추가하기</b>
+<pre class="cmd" tabindex="0">scoop install git
+scoop bucket add hossam https://github.com/leekh4232/scoop-bucket</pre>
+<p>목록을 받을 때 Git이 필요합니다. Git이 이미 있으면 첫 줄은 건너뜁니다. 다른 Hossam 앱을 Scoop으로 설치한 적이 있으면 이 단계는 필요 없습니다.</p></li>
+<li><b>앱 설치하기</b>
+<pre class="cmd" tabindex="0">scoop install hossam/hossam-repo-sync</pre>
+<p>ARM용 Windows에서는 ARM용 파일을 알아서 받습니다.</p></li>
+<li><b>시작 메뉴의 「Scoop Apps」에서 앱 열기</b>
+<p>「Windows의 PC 보호」 창이 뜨면 「추가 정보」, 「실행」을 차례로 누릅니다.</p></li>
+</ol>
+<p>직접 받은 앱을 쓰고 있었다면 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일을 지웁니다. 설정은 그대로 이어집니다. 자동 시작이나 AI(MCP) 등록은 새 앱에서 다시 합니다.</p>
+
+<h3 id="install-win">Windows에 직접 받아 설치</h3>
 <ol class="steps">
 <li><b><a href="https://github.com/leekh4232/hossam-repo-sync/releases/latest/download/hossam-repo-sync-windows-x64.exe">Windows용 exe</a> 내려받기</b>
 <p>ARM용 Windows(Snapdragon PC, Apple Silicon 맥의 가상 컴퓨터)에서는 <a href="https://github.com/leekh4232/hossam-repo-sync/releases/latest/download/hossam-repo-sync-windows-arm64.exe">ARM용 Windows exe</a>를 받습니다. x64 파일로 이미 쓰고 있다면 프로그램을 끝내고 받은 ARM용 파일로 바꿉니다. 0.25.2까지의 업데이트는 x64 파일만 받습니다.</p></li>
@@ -145,6 +181,14 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"</pre>
 <li><b>이어서 나온 「실행」 누르기</b>
 <p>처음 켤 때 파일 이름이 「Hossam Repo Sync.exe」로 바뀝니다.</p></li>
 </ol>
+<h3 id="update-remove">업데이트와 삭제</h3>
+<p>맥에서는 앱 안의 업데이트로 새 버전을 받습니다.</p>
+<p>윈도우에서는 앱을 완전히 끝낸 뒤 아래 명령을 실행합니다. 켜져 있는 앱은 업데이트하지 않고 알립니다. 앱 안의 업데이트를 써도 됩니다.</p>
+<pre class="cmd" tabindex="0">scoop update
+scoop update hossam-repo-sync</pre>
+<p>자동 시작이나 AI(MCP) 등록을 켜 두었다면 먼저 끕니다. 앱을 끝내고 자기 컴퓨터에 맞는 명령을 실행하면 앱이 지워집니다. 맥은 첫째, 윈도우는 둘째 명령입니다. 설정은 남습니다.</p>
+<pre class="cmd" tabindex="0">brew uninstall --cask hossam-repo-sync</pre>
+<pre class="cmd" tabindex="0">scoop uninstall hossam-repo-sync</pre>
 <p class="note">이 매뉴얼의 화면은 macOS에서 0.24.0 버전으로 찍었고, 도움말 메뉴 그림만 0.25.0입니다. Windows도 단추 이름과 배치는 같습니다. 다만 창 맨 위에 「도움말」 메뉴가 한 줄 더 있고, 창 테두리와 폴더 선택창의 모양이 다릅니다.</p>
 </section>
 
@@ -568,7 +612,7 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"</pre>
 <h2>막힐 때</h2>
 <h3>자주 겪는 문제</h3>
 <dl class="keys qa">
-<div><dt>macOS에서 앱이 손상되었다고 나올 때</dt><dd>앱을 「응용 프로그램」 폴더로 옮기고 <a href="#install-mac">macOS 설치</a> 4단계의 명령을 실행한 뒤 다시 엽니다.</dd></div>
+<div><dt>macOS에서 앱이 손상되었다고 나올 때</dt><dd>앱을 「응용 프로그램」 폴더로 옮기고 <a href="#install-mac">macOS에 직접 받아 설치</a>의 4단계 명령을 실행한 뒤 다시 엽니다.</dd></div>
 <div><dt>Windows에서 실행이 막힐 때</dt><dd>「추가 정보」를 누르면 「실행」 단추가 나옵니다.</dd></div>
 <div><dt>Windows에서 「Failed to remove temporary directory」 창이 뜰 때</dt><dd>「확인」을 누르면 계속됩니다. 명령줄은 이 창을 닫아야 끝납니다. ARM용 Windows에서 x64 파일을 쓰면 뜰 수 있습니다. ARM용 파일은 알려진 원인을 피하므로 줄어들 것으로 보지만, 직접 비교에서는 양쪽 모두 뜨지 않아 효과를 확인하지 못했습니다.</dd></div>
 <div><dt>폴더가 등록되지 않을 때</dt><dd>git 저장소의 맨 위 폴더만 등록됩니다. <code>hrs-practice</code>가 아니라 그 안의 <code>memo</code>를 고릅니다.</dd></div>

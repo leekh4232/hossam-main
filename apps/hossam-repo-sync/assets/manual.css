@@ -65,3 +65,4 @@
   .keys > div, .qa > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .fig--wide img { width: 720px; max-width: none; }
 }
+.steps .cmd + p { margin-top: var(--space-sm); }
