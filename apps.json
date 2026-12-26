@@ -17,7 +17,7 @@
       "summary": "크롬에서 PDF를 읽고 붙임 메모, 강조, 글 상자, 펜 판서를 더하는 확장 프로그램으로, 메모와 판서는 PDF 표준 주석으로 파일 안에 저장되고 문서는 바깥 서버로 보내지 않으며, 크롬 웹 스토어에서 설치할 수 있음",
       "platforms": ["Chrome"],
       "released": "2026-12-19",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://hossam.kr/apps/hossam-pdf-viewer/",
       "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg",
       "screen": "https://hossam.kr/assets/apps/hossam-pdf-viewer.webp"
