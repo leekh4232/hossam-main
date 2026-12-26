@@ -41,7 +41,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "명령줄",
       "released": "2026-12-10",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://txt2epub.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/txt2epub.jpg"
     },
@@ -84,7 +84,7 @@
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "released": "2026-12-06",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "url": "https://soriamp.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/soriamp.jpg"
     },
