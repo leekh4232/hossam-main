@@ -12,12 +12,7 @@
 - 앱에서 유튜브에 올리기: PC판만. 쓰는 사람이 자기 구글 계정에 개인용 프로젝트를 만들어 연결해야 함. 비공개로 먼저 올리고 표지와 자막까지 끝난 뒤 고른 공개 상태로 바꿈. 가짜 서버로만 확인했고 실제 유튜브에는 아직 올려 보지 않음
 - 강의 파일에 쓰는 교안: PDF, Slidev(md, 빌드한 html), html, md, ipynb
 - 수식: md, ipynb와 강의의 멈춤 문제(문제, 보기, 풀이)에 `$…$`로 적은 TeX 수식을 그림. 「$5에서 $10」 같은 금액은 그대로 보임. 두 판 모두
-- 라이선스: AGPL-3.0-or-later, 무료
 
 ## 문서
 
 - [사용법](https://hossam.kr/apps/hossam-lecture-studio/manual.html): PC판과 Android판의 설치, 따라 하기, 기능별 사용법, 단축키, 예제 파일
-- [강의 파일 형식](https://github.com/leekh4232/hossam-lecture-studio/blob/main/docs/LESSON.md): `lesson.json`의 필드와 검사, 영상 만들기 규칙
-- [PC판 기능](https://github.com/leekh4232/hossam-lecture-studio/blob/main/desktop/docs/FEATURES.md): 기능과 AI 연결(MCP) 도구
-- [Android판](https://github.com/leekh4232/hossam-lecture-studio/blob/main/android/README.md): 되는 일과 확인하지 못한 것
-- [소스 코드](https://github.com/leekh4232/hossam-lecture-studio)
