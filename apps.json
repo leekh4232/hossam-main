@@ -204,6 +204,17 @@
       "url": "https://unse.hossam.kr/",
       "image": "https://hossam.kr/assets/apps/tojeong.jpg",
       "sites": ["blog"]
+    },
+    {
+      "name": "타로글방",
+      "tagline": "옛 그림과 옛글로 보는 타로",
+      "summary": "1910년의 타로 그림 78장으로 카드를 뽑고 자세한 풀이와 옛 책의 뜻을 함께 읽는 무료 웹 서비스로, 골라 보는 타로, 직접 뽑는 타로(한 장·세 장·열 장), 오늘의 카드, 카드 사전이 있음. 이름과 생년월일은 받지 않고, 뽑은 카드 같은 이용 자료는 동의한 경우에만 모음",
+      "platforms": ["Web"],
+      "released": "2026-12-27",
+      "updated": "2026-12-28",
+      "url": "https://tarot.hossam.kr/",
+      "image": "https://hossam.kr/assets/apps/hossam-tarot.jpg",
+      "sites": ["blog"]
     }
   ]
 }
