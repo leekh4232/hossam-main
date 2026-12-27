@@ -212,7 +212,7 @@ cols: 3
 &lt;div class="ed-caption"&gt;각 요인이 대여량에 주는 몫을 그래프로는 가를 수 없습니다.&lt;/div&gt;</code></pre>
 <figure><img src="img/editorial-bars.jpg" alt="Bars 두 개를 ed-row로 나란히, 아래 ed-caption" loading="lazy"><figcaption>Bars 두 개를 ed-row로 나란히, 아래 ed-caption</figcaption></figure>
 <h3 id="c-trend">Trend — 꺾은선 추세</h3>
-<p>점을 왼쪽에서 오른쪽으로 잇고, 최댓값 점은 금색으로 키워 옆에 값을 쓴다. <code>marks</code> 자리에는 금색 세로 점선과 이름을 긋는데, 이름끼리 겹치지 않게 한 칸씩 높이를 엇갈린다. y축 눈금은 최솟값 · 가운데 · 최댓값 세 개다. <code>facts</code>를 주면 오른쪽에 연세블루 숫자 칸이 세로로 놓인다.</p>
+<p>점을 왼쪽에서 오른쪽으로 잇고, 최댓값 점은 금색으로 키워 오른쪽에 값을 쓴다. 오른쪽에 자리가 없으면 왼쪽 위에 쓴다. <code>marks</code> 자리에는 금색 세로 점선과 이름을 긋는데, 이름끼리 겹치지 않게 한 칸씩 높이를 엇갈린다. y축 눈금은 최솟값 · 가운데 · 최댓값 세 개다. <code>facts</code>를 주면 오른쪽에 연세블루 숫자 칸이 세로로 놓인다.</p>
 <table><thead><tr><th>프롭</th><th>뜻</th><th>기본</th></tr></thead><tbody><tr><td><code>points</code></td><td><code>{ label, value }</code> 배열</td><td>필수</td></tr><tr><td><code>marks</code></td><td><code>{ at, text }</code> 배열. <code>at</code>은 점 순번(0부터)</td><td><code>[]</code></td></tr><tr><td><code>ticks</code></td><td>x축에 이름을 쓸 순번 배열</td><td>처음 · 끝 · <code>marks</code> 자리</td></tr><tr><td><code>min</code> · <code>max</code></td><td>y축 범위</td><td>값의 최소 · 최대</td></tr><tr><td><code>unit</code></td><td>최댓값 옆 단위</td><td>-</td></tr><tr><td><code>title</code> · <code>note</code></td><td>차트 제목 · 아래 설명 한 줄</td><td>-</td></tr><tr><td><code>facts</code> · <code>factsTitle</code></td><td>오른쪽 숫자 칸(<code>{ value, label }</code> 배열)과 그 머리말</td><td>-</td></tr></tbody></table>
 <pre><code class="language-md">&lt;Trend title="월별 대여 건수(만 건)" :points="[
   {label:'25.01',value:82},{label:'25.02',value:88},{label:'25.03',value:121},{label:'25.04',value:168}
