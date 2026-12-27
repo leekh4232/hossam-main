@@ -1,6 +1,6 @@
 # Slidev Themes
 
-> Slidev 테마 여덟 가지. 코딩 강의용 `hossam`(기본은 어두운 바탕, d 키로 밝게, 직각 상자), LAB 실습용 `lab`(hossam 사이드바 · 옅은 색 면의 직각 상자 · 문제 상자 Problem · `palette: teal`), 특강·발표용 `jussam`(기본은 검정 바탕, 메시 그라디언트 · 둥근 카드 · 차트 컴포넌트), 큰 무대 발표용 `cupertino`(기본은 순검정 바탕, 가운데 정렬 큰 제목 · 큰 숫자 · 벤토 카드, 애플과 관계없는 비공식 테마), 보고서 발표용 `editorial`(편집 디자인 · 연세블루 · 인포그래픽 컴포넌트 15종), 유튜브 영상 녹화용 `onair`(기본은 어두운 바탕 · 상단 시리즈 바 · 둥근 카드 · 진행자 캐릭터 · 동영상 클립 · 클릭 단계마다 장면이 쌓이는 흰 보드 · 커서 · 흐름도 · 픽셀 로봇), 시즌 테마 `noel`(크리스마스 밤 · 눈 내림)과 `mitten`(귀여운 겨울). noel · mitten 은 jussam 을 바탕으로 만들었다. 테마끼리는 서로 참조하지 않고 공통 부분은 `_core/`에서 함께 쓴다. 모든 테마가 같은 컴포넌트 73종과 레이아웃 11종을 쓰고, 테마는 Bootstrap 테마처럼 색 · 글꼴 · 모서리 · 그림자만 바꾼다. 모든 테마는 덱 헤더의 `sidebar: true | false`로 왼쪽 목차 사이드바를 켜고 끈다(기본은 켬, cupertino 만 끔. 켜도 처음에는 접힌 채 열리고 ☰ 버튼 · s 키로 펼친다). 간지(# 제목 슬라이드) 뒤의 목차 항목은 한 단계 들여 쓴다. (Eight Slidev themes, for coding lectures, labs, talks, report reviews, recorded videos with step-by-step motion graphics and winter seasons, used by path from a cloned repository rather than from npm.)
+> Slidev 테마 아홉 가지. 코딩 강의용 `hossam`(기본은 어두운 바탕, d 키로 밝게, 직각 상자), LAB 실습용 `lab`(hossam 사이드바 · 옅은 색 면의 직각 상자 · 문제 상자 Problem · `palette: teal`), 특강·발표용 `jussam`(기본은 검정 바탕, 메시 그라디언트 · 둥근 카드 · 차트 컴포넌트), 큰 무대 발표용 `cupertino`(기본은 순검정 바탕, 가운데 정렬 큰 제목 · 큰 숫자 · 벤토 카드, 애플과 관계없는 비공식 테마), 보고서 발표용 `editorial`(편집 디자인 · 연세블루 · 인포그래픽 컴포넌트 15종), 유튜브 영상 녹화용 `onair`(기본은 어두운 바탕 · 상단 시리즈 바 · 둥근 카드 · 진행자 캐릭터 · 동영상 클립 · 클릭 단계마다 장면이 쌓이는 흰 보드 · 커서 · 흐름도 · 픽셀 로봇), 시즌 테마 `noel`(크리스마스 밤 · 눈 내림)과 `mitten`(귀여운 겨울), 이야기 · 낭독 영상용 `seoga`(기본은 짙은 나무색 바탕과 금빛 글자, 명조 · 붓글씨 한자, 펼친 책 쪽). noel · mitten · seoga 는 jussam 을 바탕으로 만들었다. 테마끼리는 서로 참조하지 않고 공통 부분은 `_core/`에서 함께 쓴다. 모든 테마가 같은 컴포넌트 77종과 레이아웃 11종을 쓰고, 테마는 Bootstrap 테마처럼 색 · 글꼴 · 모서리 · 그림자만 바꾼다. 모든 테마는 덱 헤더의 `sidebar: true | false`로 왼쪽 목차 사이드바를 켜고 끈다(기본은 켬, cupertino 만 끔. 켜도 처음에는 접힌 채 열리고 ☰ 버튼 · s 키로 펼친다). 간지(# 제목 슬라이드) 뒤의 목차 항목은 한 단계 들여 쓴다. (Eight Slidev themes, for coding lectures, labs, talks, report reviews, recorded videos with step-by-step motion graphics and winter seasons, used by path from a cloned repository rather than from npm.)
 
 - npm 패키지가 아니다. 저장소를 받아 md 프런트매터에 테마 폴더 경로를 적는다(md 파일 위치 기준).
 
@@ -10,8 +10,8 @@ git clone https://github.com/leekh4232/slidev-themes.git
 
 ```md
 ---
-theme: ./slidev-themes/hossam   # lab · jussam · cupertino · editorial · onair · noel · mitten
-sidebar: true        # 생략하면 켬(cupertino 는 끔). 처음엔 접힌 채 열리고 s 키로 펼침
+theme: ./slidev-themes/hossam   # lab · jussam · cupertino · editorial · onair · noel · mitten · seoga
+sidebar: true        # 생략하면 켬(cupertino · seoga 는 끔). 처음엔 접힌 채 열리고 s 키로 펼침
 exportDark: true     # 생략하면 켬. PDF·PNG 내보내기를 어두운 테마로
 colorMode: dark      # 생략 가능. light | dark, 덱을 열 때의 테마(d 키로 바꿀 수 있음)
 fontScale: 1        # 생략 가능. 0.6~2, 덱을 열 때의 본문 배율
@@ -30,10 +30,12 @@ author: 홍길동 강사    # 생략 가능. 표지 부제 아래 작성자
 - onair 는 hossam 과 같은 헤더 옵션(sidebar · colorMode · fontScale · manuscript · exportDark) · 사이드바 · 원고 보기 · 넘침 표시를 자체 사본으로 갖는다. 처음 열면 어두운 바탕, 쪽 전환 효과 없음. 녹화할 때는 sidebar: false 로 ☰ 버튼까지 없앤다. 레이아웃 cover(표지 · 마무리) · section(간지: part · eyebrow, 상단 바 series · label · badge) · default · video(동영상 한 쪽 가득). default 는 쪽 프런트매터에 head · camera · board 가 없으면 카드 쪽(본문을 그대로 흘림), 하나라도 있으면 보드 쪽(가운데 흰 보드 1000×500, 좌표는 보드 기준 px, board: false 면 흰 판 없이). 모든 쪽 공통 프런트매터 series · part · label · badge(상단 바) · host: right|left(진행자 칸, video 제외, 기본 그림은 동그란 틀 안의 사람 아이콘) · hostSrc · hostName · talk · hostCamera(true 면 그 쪽이 발표 화면에 보일 때만 웹캠 영상, 내보내기 · 개요 · 발표자 창 · 권한 거부에서는 사람 아이콘, 발표는 크롬에서 개발 서버 주소) · bot(픽셀 로봇, video 제외) · mood(''|dots|sweat|alert|happy|sad|talk, 단계별 배열) · botTag.
 - onair 의 단계: 쪽 프런트매터 clicks(단계 수, 단계로 움직이는 쪽에는 반드시 적음) · head(제목, 글 하나 또는 단계별 배열, **초록** *주황*) · camera(단계별 '배율 x y' 확대). 배열 값은 단계 번호로 고르고(넘치면 마지막 값), at 은 그 단계부터 보임, until 은 그 단계부터 사라짐. video 프런트매터 clip · start · end · muted · loop · contain · poster · title · note · tag · tagTop · head, 본문은 1280×720 좌표로 영상 위에 겹침. 컴포넌트 Card(num · label · title · kind: grn|amb|blu|red|gray · glow) · Stat(top · v · sub · kind · glow · big) · Bars(rows: [이름, 값, 막대 안 글, 강조 on|amb|blu|gray, 오른쪽 메모], max) · Clip(src · start · end · muted(기본 켬) · loop · contain · poster · title · note · tag · tag-top, 그 쪽이 보일 때만 재생) · Host(src 그림 또는 영상 · name · talk · mirror · bare · camera) · Chip(kind · dot) · Flow(nodes {id,x,y,label,sub,at,icon user|bot|none,tag,w,h,ghost} · edges [from,to,h|v|line|both,at] · active 단계별 id · pops {near,at,until,kind doc|code|check|ui|text,text,dx,dy}) · Chat(msgs [me|ai, 글('...' 입력 중), at, until] · title · right · bar · input · 슬롯 오른쪽 칸) · Gantt(rows [이름, [[시작%,끝%,글,색 grn|soft|red|gray,at]]] · title · legend · now) · Cursor(path [[x,y,누름]] 단계별 · hide) · Stamp(at · until · x · y · rot · kind grn|red) · Win(title · sub · right · dot · at · until · x · y · w · dark) · Bot(mood · tag · size). hossam 에서 옮긴 컴포넌트(프롭은 hossam 과 같음, 색은 onair 토큰 · 둥근 모서리): Callout · Prompt · Output · Steps(type list · flow · timeline) · Timeline · Tile · Core · Grid · YoutubeCard · Punch · Strike · Versus · Quote · DoDont · Pick · Mascot · Glyph · AgentLoop. 색 이름 py · ai · ok · yellow · warn · danger · muted. 가로 흐름도는 <Steps type="flow">(onair 의 Flow 는 좌표 흐름도), Chip · Stat 은 프롭으로 모양을 고르며 onair 에서 프롭 없이 쓰면 Pill · Metric 모양. 영상 · 그림은 덱 옆 public/ 에 두고 /clips/x.mp4 처럼 적는다. 클래스 row · col · g2 · g3 · g4 · fill · hl · grn(g) · amb · blu · red(r) · mute · mono · sm · big · center · pad · in · d1~d5. 주소 끝 ?clicks=N 으로 그 단계를 바로 연다. 예전의 studio · stage 테마를 합친 것이고 layout: screen 은 layout: video 로 바꿔 쓴다(대응 표는 매뉴얼).
 - noel 은 jussam 과 같은 레이아웃 · 컴포넌트에 전나무색 밤 바탕 · 금색 선 · 명조 제목 · 눈 내림. mitten 은 하늘색 바탕 · 둥근 제목 글꼴 · 눈 언덕에, place · photos 를 엽서 · 승차권 모양으로 꾸민다. colorMode: light 를 권한다.
-- 모든 테마가 같은 컴포넌트 73종을 쓴다. 위에서 테마별로 적은 컴포넌트는 처음 만든 테마이고, 어느 테마 덱에서나 프롭 그대로 쓰면 그 테마의 색 · 글꼴 · 모서리 · 그림자로 그려진다. 공통 토큰은 `_core/styles/tokens.css`, 스킨 손잡이는 `--skin-*`(radius · shadow · font · accent · chart).
-- 모든 테마의 모든 레이아웃이 쪽 프런트매터 series · part · label · badge(상단 바, bar: false 면 끔)와 head(큰 제목, 글 하나 또는 단계별 배열) · host · hostSrc · hostName · talk · hostCamera(진행자) · bot · mood · botTag(로봇)를 읽는다(video 는 진행자 · 로봇 제외). default 는 board · camera 를 적으면 보드 쪽(1000×500)이 되고, onair 만 head 하나로도 보드 쪽이 된다. jussam 계열(jussam · noel · mitten, cupertino 는 색이 바뀌지 않음)은 part 가 파트 색도 정하므로, 색만 쓰려면 bar: false 를 함께 적는다. 배치 · 글자 클래스 row · col · g2~g4 · fill · center · pad · grn(g) · amb · blu · red(r) · mute · mono · sm · big, 등장 클래스 .in(쪽이 열릴 때 떠오름) · .d1~.d5(순서 늦춤), v-click 의 튀어 오름도 모든 테마에서 같다.
+- seoga 는 jussam 과 같은 레이아웃 · 컴포넌트를 쓰는 이야기 · 낭독 영상용 스킨. 헤더 기본값이 다르다: sidebar 끔, colorMode dark(열 때마다), pageNumber · talkBar 끔(이 테마만의 옵션), transition fade. light 는 낡은 종이 바탕 · 먹색 글자. cover 는 달빛 서재, section 은 닫은 책과 등불 그림이고 글은 왼쪽에 짧게 둔다. 큰 한자는 <span class="hanja">.
+- 책 쪽(모든 테마): Night(art: study | closed | 그림, top, moves, 슬롯 글은 u-night-name · u-brand · u-date · u-subtitle 또는 u-end-title · u-end-line · u-end-source) → Shelf(words, books 다섯 권의 [그림, 이름, 가로 %], clicks: 1) → Reading(volume · title · verse · source · hanja · sounds · news · caution · item · item-name · last · art · moves · loop, clicks: 5. 0 이야기 · 1 원문 · 2 소식 · 3 주의 · 4 행운 물건 · 5 마지막 문장, 줄은 " / "로 나눔) → Night. 그림은 쪽의 <script setup> 에서 import 해 :art 로 넘긴다. Moves 의 kind: snow · dust(inside 다각형) · mist · ripple([왼쪽, 위, 너비, 높이]) · glow([x, y, 반지름]). 책에 얹을 그림은 tools/book_art.py 로 굽는다. 덱 첫 쪽이 책 쪽이면 layout: default 를 적는다.
+- 모든 테마가 같은 컴포넌트 77종을 쓴다. 위에서 테마별로 적은 컴포넌트는 처음 만든 테마이고, 어느 테마 덱에서나 프롭 그대로 쓰면 그 테마의 색 · 글꼴 · 모서리 · 그림자로 그려진다. 공통 토큰은 `_core/styles/tokens.css`, 스킨 손잡이는 `--skin-*`(radius · shadow · font · accent · chart).
+- 모든 테마의 모든 레이아웃이 쪽 프런트매터 series · part · label · badge(상단 바, bar: false 면 끔)와 head(큰 제목, 글 하나 또는 단계별 배열) · host · hostSrc · hostName · talk · hostCamera(진행자) · bot · mood · botTag(로봇)를 읽는다(video 는 진행자 · 로봇 제외). default 는 board · camera 를 적으면 보드 쪽(1000×500)이 되고, onair 만 head 하나로도 보드 쪽이 된다. jussam 계열(jussam · noel · mitten · seoga, cupertino 는 색이 바뀌지 않음)은 part 가 파트 색도 정하므로, 색만 쓰려면 bar: false 를 함께 적는다. 배치 · 글자 클래스 row · col · g2~g4 · fill · center · pad · grn(g) · amb · blu · red(r) · mute · mono · sm · big, 등장 클래스 .in(쪽이 열릴 때 떠오름) · .d1~.d5(순서 늦춤), v-click 의 튀어 오름도 모든 테마에서 같다.
 - Card · Bars · Flow · Stat · Chip 은 받은 프롭으로 모양을 고른다. Card: label · title · num → onair 카드, k · t → Panel. Bars: rows → onair 막대, labels · groups → ColBars, items → editorial 막대. Flow: li 슬롯 → Steps 흐름도, nodes → NodeFlow, steps → editorial 단계 카드. Stat: value · unit → 숫자 타일, n · fill → 눈금 카드, v · top · sub → Metric. Chip: color · kind fill|outline|dashed → hossam 칩, kind grn|amb|blu|red|gray · dot → Pill.
-- 컴포넌트 프롭은 각 `.vue` 파일 머리 주석과 매뉴얼에 있다. 매뉴얼마다 「모든 컴포넌트」 절에 73종 목록과 프롭이 설명된 매뉴얼 링크가 있다.
+- 컴포넌트 프롭은 각 `.vue` 파일 머리 주석과 매뉴얼에 있다. 매뉴얼마다 「모든 컴포넌트」 절에 77종 목록과 프롭이 설명된 매뉴얼 링크가 있다.
 
 ## Docs
 
@@ -45,7 +47,8 @@ author: 홍길동 강사    # 생략 가능. 표지 부제 아래 작성자
 - [onair 매뉴얼](https://hossam.kr/slidev-themes/onair.html): 미리보기, 설정, 사이드바와 테마, 카드 쪽과 보드 쪽, 단계로 움직이기, 쪽 프런트매터, 레이아웃, 컴포넌트, hossam에서 옮긴 컴포넌트, 모든 컴포넌트, 영상 · 그림 파일, 클래스, 녹화하기, 옛 이름 대응, 전체 예제
 - [noel 매뉴얼](https://hossam.kr/slidev-themes/noel.html): 미리보기, 설정, jussam과 다른 점, 레이아웃, 컴포넌트, 모든 컴포넌트, 전체 예제
 - [mitten 매뉴얼](https://hossam.kr/slidev-themes/mitten.html): 미리보기, 설정, jussam과 다른 점, place · photos 레이아웃, 컴포넌트, 모든 컴포넌트, 전체 예제
-- [컴포넌트 갤러리](https://hossam.kr/slidev-themes/components.html): 같은 컴포넌트 73종을 테마 탭마다 실제 그린 그림 · 한 줄 설명 · 사용 예로 모은 페이지(모든 탭에 같은 칸)
+- [seoga 매뉴얼](https://hossam.kr/slidev-themes/seoga.html): 미리보기, 설정, 사이드바, 책 쪽 만들기(그림 굽기 · 그림 넘기기 · Reading · Shelf · Night · Moves · 글꼴 · 덱 옮기기), 레이아웃, 색과 글꼴, 모든 컴포넌트, 전체 예제
+- [컴포넌트 갤러리](https://hossam.kr/slidev-themes/components.html): 같은 컴포넌트 77종을 테마 탭마다 실제 그린 그림 · 한 줄 설명 · 사용 예로 모은 페이지(모든 탭에 같은 칸)
 - [README](https://raw.githubusercontent.com/leekh4232/slidev-themes/main/README.md): 테마 고르기 표, 쓰는 법, 폴더 구조
 
 ## Examples
@@ -58,6 +61,7 @@ author: 홍길동 강사    # 생략 가능. 표지 부제 아래 작성자
 - [onair-example.md](https://raw.githubusercontent.com/leekh4232/slidev-themes/main/docs/examples/onair-example.md): onair 예제 덱(양말 실종 사건, 가상의 이야기로 만든 영상 한 편)
 - [noel-example.md](https://raw.githubusercontent.com/leekh4232/slidev-themes/main/docs/examples/noel-example.md): noel 예제 덱(연말 가족 여행)
 - [mitten-example.md](https://raw.githubusercontent.com/leekh4232/slidev-themes/main/docs/examples/mitten-example.md): mitten 예제 덱(겨울 실내 나들이)
+- [seoga-example.md](https://raw.githubusercontent.com/leekh4232/slidev-themes/main/docs/examples/seoga-example.md): seoga 예제 덱(언덕 위 헌책방, 가상의 이야기)
 
 ## Optional
 
@@ -65,5 +69,5 @@ author: 홍길동 강사    # 생략 가능. 표지 부제 아래 작성자
 - [hossam 소스](https://github.com/leekh4232/slidev-themes/tree/main/hossam)
 - [jussam 소스](https://github.com/leekh4232/slidev-themes/tree/main/jussam)
 - [cupertino 소스](https://github.com/leekh4232/slidev-themes/tree/main/cupertino)
-- [lab 소스](https://github.com/leekh4232/slidev-themes/tree/main/lab) · [editorial 소스](https://github.com/leekh4232/slidev-themes/tree/main/editorial) · [onair 소스](https://github.com/leekh4232/slidev-themes/tree/main/onair) · [noel 소스](https://github.com/leekh4232/slidev-themes/tree/main/noel) · [mitten 소스](https://github.com/leekh4232/slidev-themes/tree/main/mitten)
+- [lab 소스](https://github.com/leekh4232/slidev-themes/tree/main/lab) · [editorial 소스](https://github.com/leekh4232/slidev-themes/tree/main/editorial) · [onair 소스](https://github.com/leekh4232/slidev-themes/tree/main/onair) · [noel 소스](https://github.com/leekh4232/slidev-themes/tree/main/noel) · [mitten 소스](https://github.com/leekh4232/slidev-themes/tree/main/mitten) · [seoga 소스](https://github.com/leekh4232/slidev-themes/tree/main/seoga)
 - [Open with Slidev](https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/llms.txt): 이 테마를 VS Code에서 바로 여는 확장
