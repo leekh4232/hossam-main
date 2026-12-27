@@ -101,7 +101,7 @@
 
 ## 최신 영상 갱신
 
-GitHub Actions가 3시간마다 [호쌤코딩클럽](https://www.youtube.com/@hossam-codingclub) 채널의 공개 피드를 읽음. 최신 영상 4개의 번호, 제목, 올린 때(한국 시각)가 달라졌을 때만 `videos.json`을 `main`에 커밋하고 배포를 요청함
+GitHub Actions가 3시간마다 [호쌤스쿨](https://www.youtube.com/@hossam-school) 채널의 공개 피드를 읽음. 최신 영상 4개의 번호, 제목, 올린 때(한국 시각)가 달라졌을 때만 `videos.json`을 `main`에 커밋하고 배포를 요청함
 
 - 바로 갱신: 저장소의 Actions 탭에서 「최신 영상 갱신」의 Run workflow 실행
 - 갱신 실패: 피드를 세 번 읽어도 안 되거나 내용이 이상하면 앞선 목록을 그대로 두고 실패로 표시
