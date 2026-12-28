@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hossam Lecture Studio: 교안을 보여 주고 판서하는 수업용 뷰어</title>
-<meta name="description" content="강의실에서 PDF, Slidev, html, md, ipynb 교안을 열어 보여 주고 펜으로 판서하는 Windows, macOS, Android 태블릿용 뷰어입니다. 같은 교안으로 강의 영상도 만들 수 있습니다.">
+<meta name="description" content="강의실에서 PDF, Slidev, html, md, ipynb 교안을 열어 보여 주고 펜으로 판서하는 Windows, macOS, Android 태블릿용 뷰어입니다. 교안을 고르면 AI가 대본과 판서를 쓰고 음성이 든 강의 영상까지 만듭니다.">
 <link rel="canonical" href="https://hossam.kr/apps/hossam-lecture-studio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="Hossam Lecture Studio">
-<meta property="og:description" content="강의실에서 교안을 보여 주고 판서합니다. 같은 교안으로 강의 영상도 만들 수 있습니다.">
+<meta property="og:description" content="강의실에서 교안을 보여 주고 판서합니다. 그 교안을 고르면 AI가 강의 영상까지 만듭니다.">
 <meta property="og:url" content="https://hossam.kr/apps/hossam-lecture-studio/">
 <meta property="og:image" content="https://hossam.kr/apps/hossam-lecture-studio/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
   <div class="wrap">
     <a class="name" href="#main"><img src="icon.png" width="34" height="34" alt="">Hossam Lecture Studio</a>
     <nav aria-label="페이지 안">
-      <a href="#roles">역할</a>
+      <a href="#auto">AI 강의 생성</a>
       <a href="#video">영상</a>
       <a href="#tools">수업 도구</a>
       <a href="#editions">PC판·Android판</a>
@@ -44,9 +44,9 @@
   <section class="hero">
     <div class="wrap">
       <div class="intro">
-        <h1>교안을 보여 주고 판서하는<br>수업용 뷰어</h1>
+        <h1>교안을 보여 주고<br>판서하는 수업용 뷰어</h1>
         <div>
-          <p class="lead">강의실에서 PDF, Slidev, html, md, ipynb 교안을 열어 펜으로 판서하고 수업을 녹화합니다. 같은 교안에 대본과 음성을 더해 강의 영상으로 만들 수도 있습니다.</p>
+          <p class="lead">강의실에서 PDF, Slidev, html, md, ipynb 교안을 열어 펜으로 판서하고 수업을 녹화합니다. 그리고 같은 교안을 고르기만 하면 AI가 대본과 판서를 쓰고, 음성이 든 강의 영상까지 만듭니다.</p>
           <p class="soon"><strong>설치 파일 준비 중</strong> 첫 배포 전이라 아직 받을 수 없습니다. <a href="manual.html">그림으로 보는 사용법</a>은 미리 볼 수 있습니다.</p>
         </div>
       </div>
@@ -90,38 +90,38 @@
     </div>
   </section>
 
-  <section class="roles" id="roles">
+  <section class="auto" id="auto">
     <div class="wrap">
-      <h2>AI와 앱의 역할</h2>
-      <p class="lead">대본은 평소 쓰시는 AI로 만듭니다. PC판에서 대본을 확인해 승인하고, 직접 녹음하거나 컴퓨터가 읽게 해 강의로 묶습니다. 두 판 모두 그 강의를 화면과 영상으로 옮깁니다.</p>
-      <ol class="steps">
-        <li class="you">
-          <p class="who">선생님</p>
-          <h3>교안 준비</h3>
-          <p>PDF, Slidev 슬라이드, html, md, ipynb로 된 교안을 AI에게 줍니다.</p>
-        </li>
-        <li class="ai">
-          <p class="who">AI</p>
-          <h3>강의 초안 쓰기</h3>
-          <ul>
-            <li>장면마다의 대본</li>
-            <li>대본의 근거와 확인이 필요한 문장 표시</li>
-            <li>어느 말에서 어느 글에 밑줄을 그을지 정한 판서 순서</li>
-          </ul>
-        </li>
-        <li class="app">
-          <p class="who">Hossam Lecture Studio</p>
-          <h3>강의와 영상 만들기</h3>
-          <ul>
-            <li>대본 확인과 승인을 돕는 화면</li>
-            <li>음성 만들기와 강의로 묶기(PC판)</li>
-            <li>강의 파일의 오류 검사</li>
-            <li>음성에 맞춘 쪽 넘김, 판서, 자막</li>
-            <li>MP4 영상과 SRT 자막 저장</li>
-          </ul>
-        </li>
+      <div class="top">
+        <div>
+          <h2>교안 하나로 끝내는<br>AI 강의 자동 생성</h2>
+          <p class="lead">Hossam Lecture Studio는 교안을 보여 주는 데서 끝나지 않습니다. 수업에 쓰던 교안을 고르고 「영상까지 만들기」를 한 번 누르면, 대본과 판서부터 음성, 자막, 영상까지 이어서 만듭니다. 선생님은 다 된 강의를 보고 승인하면 됩니다.</p>
+        </div>
+        <figure>
+          <img src="img/auto.webp" width="1000" height="540" loading="lazy" alt="강의 영상 만들기의 진행 화면. 음성 모델 받기와 대본과 판서는 끝났고, 음성을 40문장 가운데 16문장까지 만들었으며, 강의 파일과 영상이 기다리고 있음">
+          <figcaption>단계마다 걸린 시간과 남은 시간을 보여 주는 PC판 화면</figcaption>
+        </figure>
+      </div>
+      <ol class="flow">
+        <li class="you"><p class="who">선생님</p><h3>교안 고르기</h3><p>PDF, Slidev, html, md, ipynb 가운데 하나를 고르고 목소리와 AI를 정합니다.</p></li>
+        <li><p class="who">AI</p><h3>대본과 판서</h3><p>교안을 읽고 장면마다 할 말을 씁니다. 어느 말에서 어느 글에 밑줄을 그을지도 정합니다.</p></li>
+        <li><p class="who">앱</p><h3>음성</h3><p>고른 목소리로 대본을 읽고, 받아쓴 글과 대본을 비교해 다르게 들리는 곳을 찾습니다.</p></li>
+        <li><p class="who">앱</p><h3>강의 영상</h3><p>말에 맞춰 쪽을 넘기고 판서를 그려 MP4 영상과 SRT 자막으로 저장합니다.</p></li>
+        <li class="you"><p class="who">선생님</p><h3>완성본 확인</h3><p>영상을 보고 승인합니다. 고칠 곳이 있으면 그 장면만 다시 만듭니다.</p></li>
       </ol>
-      <p class="fine">강의 파일은 교안, 음성, 순서를 적은 <code>lesson.json</code>을 한 폴더에 담은 것입니다. 음성까지 든 강의 파일을 AI가 바로 만들게 할 수도 있습니다.</p>
+      <dl class="took">
+        <div><dt>4쪽 Slidev 교안</dt><dd><b>2분 29초</b> 만에 1분 58초짜리 강의 영상</dd></div>
+        <div><dt>20쪽 PDF 교안</dt><dd><b>8분 43초</b> 만에 9분 7초짜리 강의 영상</dd></div>
+      </dl>
+      <p class="fine">Mac Studio(M2 Ultra)에서 한 번씩 잰 시간입니다. 교안과 컴퓨터, 고른 AI에 따라 달라지고, 준비된 목소리를 처음 쓸 때는 음성 모델(5.1GB)을 받는 시간이 더 걸립니다.</p>
+      <dl class="rows">
+        <div><dt>대본이 되는 슬라이드 노트</dt><dd>Slidev 교안에 슬라이드 노트가 있으면 그 말을 그대로 대본으로 씁니다. 노트가 없는 쪽은 AI가 새로 씁니다.</dd></div>
+        <div><dt>영상에서도 움직이는 슬라이드</dt><dd>Slidev의 클릭 단계, 코드 강조, 쪽 넘김 효과, 움직이는 배경이 만든 영상에도 담깁니다.</dd></div>
+        <div><dt>고를 수 있는 목소리</dt><dd>준비된 목소리, 내 목소리를 본뜬 음성, 직접 녹음 가운데 고릅니다. 앞의 두 음성은 컴퓨터 안에서 만듭니다.</dd></div>
+        <div><dt>먼저 읽어 보는 대본</dt><dd>「대본 먼저 보기」를 켜면 대본을 다 쓴 뒤 기다립니다. 고쳐서 승인하면 음성과 영상으로 이어집니다.</dd></div>
+        <div><dt>멈춰도 남는 작업</dt><dd>도중에 멈추거나 앱을 꺼도 끝난 단계는 남습니다. 「이어서 하기」를 누르면 그다음부터 만듭니다.</dd></div>
+        <div><dt>필요한 것</dt><dd>PC판에서만 되며, Claude Code나 Codex를 따로 설치하고 로그인해야 합니다. 교안의 글과 그림이 그 AI의 회사로 보내지고, 그 AI의 사용 한도가 적용됩니다. AI가 쓴 내용이 맞는지는 선생님이 확인해야 합니다.</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -192,6 +192,7 @@
       <table>
         <thead><tr><th scope="col">기능</th><th scope="col">PC판</th><th scope="col">Android판</th></tr></thead>
         <tbody>
+          <tr><th scope="row">교안으로 강의 영상까지 자동 생성</th><td>됨(Claude Code나 Codex 필요)</td><td>없음</td></tr>
           <tr><th scope="row">강의 파일 재생과 영상 만들기</th><td>됨</td><td>됨(Slidev md 제외)</td></tr>
           <tr><th scope="row">대본 확인과 승인</th><td>됨</td><td>됨</td></tr>
           <tr><th scope="row">대본 녹음, 컴퓨터로 음성 만들기, 강의로 묶기</th><td>됨</td><td>없음</td></tr>
@@ -213,24 +214,17 @@
       <div>
         <h2>확인 상태</h2>
         <p class="lead">첫 배포를 준비하는 0.1.0입니다. 확인하지 않은 것도 그대로 적었습니다.</p>
-        <p class="fine">2026년 12월 26일 기준입니다.</p>
+        <p class="fine">2026년 12월 28일 기준입니다.</p>
       </div>
       <dl class="rows">
+        <div><dt>AI 강의 자동 생성</dt><dd>macOS에서 PDF, Slidev, md, ipynb 교안으로 영상까지 만들었습니다. 빌드한 Slidev가 아닌 html 교안과 Windows에서는 아직 확인하지 않았습니다.</dd></div>
         <div><dt>강의 영상(macOS)</dt><dd>PDF, Slidev, html, md, ipynb 강의로 영상을 만들어 화면을 확인했습니다.</dd></div>
         <div><dt>Windows</dt><dd>Windows 11 가상 컴퓨터에서 설치, PDF와 md 보기, 멈춤 문제, 영상 만들기, 완성본 승인을 확인했습니다. 실제 소리는 확인하지 않았습니다. <a href="manual.html#pc-win">Windows에서 다른 점</a>을 사용법에 모았습니다.</dd></div>
         <div><dt>Android</dt><dd>에뮬레이터에서만 PDF 판서와 저장, 문서 열기, 녹화 저장, 강의의 재생과 영상 만들기(PDF, 빌드한 Slidev, html, md, ipynb)를 확인했습니다. 실제 태블릿과 S펜, 녹화와 강의의 실제 소리는 확인하지 않았습니다.</dd></div>
         <div><dt>컴퓨터로 음성 만들기</dt><dd>macOS와 Windows에서 준비된 목소리로 만들어 강의까지 묶는 것을 확인했습니다. Windows는 프로세서로 만들어 macOS보다 훨씬 느립니다. Windows에서 내 목소리로 만들기는 확인하지 않았습니다.</dd></div>
         <div><dt>PC판의 녹화와 방송</dt><dd>녹화는 macOS에서 시험용 화면과 소리로만 해 보았습니다. 실제 화면과 마이크의 녹화, 다른 기기로 보는 방송은 확인하지 않았습니다.</dd></div>
-        <div><dt>영상의 한계</dt><dd>교안 안의 동영상과 움직이는 효과는 강의 영상에서 움직이지 않습니다.</dd></div>
+        <div><dt>영상의 한계</dt><dd>Slidev가 아닌 교안의 움직이는 효과는 멈춘 모습으로 나옵니다. 움직이는 그림(gif)은 영상에서 빠르기가 다르거나 멈출 수 있습니다. Android판이 만든 영상에서는 Slidev의 효과도 멈춰 있습니다.</dd></div>
       </dl>
-    </div>
-  </section>
-
-  <section class="get" id="get">
-    <div class="wrap">
-      <h2>설치 파일 준비 중</h2>
-      <p class="lead">첫 배포 전이라 받을 수 있는 파일이 없습니다. 나오면 이 자리에 받는 곳을 적겠습니다.</p>
-      <p>화면과 기능은 <a href="manual.html">사용법</a>에서 미리 볼 수 있습니다. PC판과 Android판의 그림과 예제 파일이 있습니다.</p>
     </div>
   </section>
 </main>

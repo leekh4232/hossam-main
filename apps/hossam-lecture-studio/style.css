@@ -65,14 +65,23 @@ figcaption { margin-top: 12px; }
 section:not(.hero) { padding-block: var(--gap); }
 section h2 + .lead { margin-top: 18px; }
 
-/* 역할 */
-.steps { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 4fr); margin: 56px 0 28px; padding: 0; list-style: none; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
-.steps > li { display: grid; align-content: start; gap: 10px; padding: 24px 32px 32px; border-left: 1px solid var(--rule); }
-.steps > li:first-child { padding-left: 0; border-left: 0; }
-.steps ul { padding-left: 1.15em; list-style: disc; }
-.steps .who { color: var(--soft); }
-.steps .app { background: var(--marker); }
-.steps .app .who { color: var(--field-soft); }
+/* AI 강의 자동 생성: 다른 뷰어와 다른 점이라 이 섹션만 어둡게 둠 */
+.auto { background: var(--ink); color: var(--white); }
+.auto :focus-visible { outline-color: var(--marker); }
+.auto h2 { color: var(--marker); font-size: clamp(2.125rem, 4.4vw, 4rem); }
+.auto :is(.fine, figcaption, .who) { color: #b9c1d0; }
+.auto .top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; }
+.auto img { border: 1px solid var(--white); }
+.flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 64px 0 0; padding: 0; list-style: none; border-block: 2px solid var(--marker); }
+.flow > li { display: grid; align-content: start; gap: 8px; padding: 22px 22px 28px; border-left: 1px solid #465066; }
+.flow > li:first-child { border-left: 0; }
+.flow .you { background: var(--marker); color: var(--ink); }
+.flow .you .who { color: var(--field-soft); }
+.took { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 56px; margin: 48px 0 16px; }
+.took dt { font-weight: 700; }
+.took b { display: block; color: var(--marker); font: 800 clamp(2.25rem, 4.4vw, 4rem)/1.2 var(--display); letter-spacing: -0.02em; }
+.auto .rows { margin-top: 56px; }
+.auto .rows > div { border-color: #465066; }
 
 .rows > div { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 4px 28px; padding-block: 18px; border-top: 1px solid var(--rule); }
 .rows dt { font-weight: 700; }
@@ -100,7 +109,6 @@ tbody th { width: 40%; }
 .status .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 40px 56px; }
 .status .fine { margin-top: 12px; }
 
-.get p + p { margin-top: 14px; }
 footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 0.9375rem; }
 footer .wrap { padding-block: 32px 48px; }
 footer p { max-width: 60rem; }
@@ -110,14 +118,13 @@ footer p { max-width: 60rem; }
   .intro { gap: 20px; }
   .film { order: -1; margin-bottom: 36px; }
   .tools .flip figure { order: 0; }
-  .steps { grid-template-columns: minmax(0, 1fr); }
-  .steps > li, .steps > li:first-child { padding: 20px 0 24px; border-left: 0; }
-  .steps > li + li { border-top: 1px solid var(--rule); }
-  .steps .app { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+  .auto .top, .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow > li { padding: 20px 18px 24px; border-left: 0; }
+  .flow > li + li { border-top: 1px solid #465066; }
 }
 @media (max-width: 44rem) {
   .bar nav { display: none; }
-  .rows > div, .tools .plain { grid-template-columns: minmax(0, 1fr); }
+  .rows > div, .took, .tools .plain { grid-template-columns: minmax(0, 1fr); }
   th, td { padding-right: 12px; font-size: 0.9375rem; }
   tbody th { width: 36%; }
 }
