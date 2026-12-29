@@ -160,6 +160,7 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .posts h3 { margin-top: 2px; font-size: clamp(18px, 1.4vw, 22px); line-height: 1.4; letter-spacing: -.02em; }
 
 .videos .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); align-items: center; gap: 40px var(--gap); }
+.videos .wrap:not(:has(.clips)) { grid-template-columns: minmax(0, 1fr); }
 .intro p { margin: 20px 0 32px; color: var(--mute); }
 .clips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
 .clips img { aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); background: var(--rule); } /* 4:3 그림의 위아래 검은 띠를 잘라 낸다 */

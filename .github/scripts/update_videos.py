@@ -18,6 +18,7 @@ from urllib.request import urlopen
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UCfWUDYYuWDxWfBLjauoQy-A"
 OUTPUT = Path(__file__).resolve().parents[2] / "videos.json"
 COUNT = 4
+SKIP = {"R60kPRXe5yI"}  # 강의가 아닌 공개 영상(음악)
 RETRY_WAITS = (10, 30)  # 초
 KST = timezone(timedelta(hours=9))
 NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
@@ -38,7 +39,8 @@ def latest():
         entries = ET.fromstring(response.read()).findall("atom:entry", NS)
     if not entries:
         raise ValueError("피드에 영상이 없음")
-    return sorted(map(parse, entries), key=lambda video: video["published"], reverse=True)[:COUNT]
+    videos = [video for video in map(parse, entries) if video["id"] not in SKIP]
+    return sorted(videos, key=lambda video: video["published"], reverse=True)[:COUNT]
 
 
 def latest_with_retry():

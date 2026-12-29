@@ -12,7 +12,7 @@
 
   const draw = ({ videos }) => {
     const shown = videos.filter(video => /^[A-Za-z0-9_-]{11}$/.test(video.id));
-    if (!shown.length) throw new Error("videos.json에 보일 영상이 없음");
+    if (!shown.length) return fail(); // 공개한 강의가 아직 없을 때
     cards.forEach((link, i) => {
       const video = shown[i];
       if (!video) return link.remove();
