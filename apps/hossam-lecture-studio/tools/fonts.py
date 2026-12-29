@@ -7,7 +7,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 
 root = pathlib.Path(__file__).parent.parent
-page = ''.join((root / name).read_text() for name in ('index.html', 'manual.html'))
+page = ''.join((root / name).read_text() for name in ('index.html', 'manual.html', 'privacy.html'))
 every = set(re.sub(r'<style.*?</style>', '', page, flags=re.S)) | set(map(chr, range(32, 127)))
 heads = set(''.join(re.findall(r'<(?:h[123]|b)\b[^>]*>(.*?)</(?:h[123]|b)>', page, re.S))) | set(map(chr, range(32, 127)))
 for source, chars, out, name in ((sys.argv[1], heads, 'display', 'HLS Display'), (sys.argv[2], every, 'body', 'HLS Body')):

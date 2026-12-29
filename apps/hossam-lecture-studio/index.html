@@ -31,6 +31,7 @@
     <a class="name" href="#main"><img src="icon.png" width="34" height="34" alt="">Hossam Lecture Studio</a>
     <nav aria-label="페이지 안">
       <a href="#auto">AI 강의 생성</a>
+      <a href="#project">직접 강의</a>
       <a href="#video">영상</a>
       <a href="#tools">수업 도구</a>
       <a href="#editions">PC판·Android판</a>
@@ -154,6 +155,27 @@
     </div>
   </section>
 
+  <section class="video project" id="project">
+    <div class="wrap">
+      <div class="side">
+        <h2>직접 강의해서 만들기</h2>
+        <p class="lead">새 프로젝트에 교안을 넣고 「녹화 시작」을 누른 뒤 평소처럼 강의하세요. 말과 판서, 쪽을 넘긴 때가 그대로 강의가 됩니다. 녹화한 뒤에는 편집 화면에서 자르고 고칩니다.</p>
+        <p class="fine">PC판에서 됩니다. 따라 하는 방법은 사용법의 <a href="manual.html#pc-m1">프로젝트 실습</a>에 있습니다.</p>
+      </div>
+      <figure>
+        <img src="img/manual/pm-rec-pen.webp" width="1600" height="1035" loading="lazy" alt="강의를 녹화하는 PC판 화면. 가운데 교안의 제목 아래에 밑줄을 그었고, 펜에 1번, 다음 쪽 단추에 2번, 다음 장면 미리 보기에 3번이 붙어 있음">
+        <figcaption>교안을 넘기며 녹화하는 PC판 화면. 펜(1), 다음 쪽(2), 다음 장면 미리 보기(3)</figcaption>
+      </figure>
+      <dl class="rows">
+        <div><dt>말과 판서의 녹화</dt><dd>펜으로 쓴 획을 쓴 순서와 빠르기 그대로 담습니다. 녹화 단추와 강사 노트는 영상에 나오지 않습니다.</dd></div>
+        <div><dt>틀린 곳만 다시</dt><dd>한 장면이나 고른 구간만 다시 녹음하고, 장면 사이에 끼워 녹음합니다. 말한 구간을 잘라 내고, 말 없는 곳을 찾아 줄입니다.</dd></div>
+        <div><dt>녹화한 뒤에 고치는 판서</dt><dd>이미 쓴 판서의 자리, 색, 굵기를 바꾸거나 지우고, 새 판서를 원하는 시간에 더합니다.</dd></div>
+        <div><dt>꺼져도 남는 녹화</dt><dd>녹화하는 동안 소리와 판서를 계속 저장합니다. 앱이나 컴퓨터가 꺼져도 다시 켜면 그때까지의 녹화를 넣을 수 있습니다.</dd></div>
+        <div><dt>AI와 번갈아 고치기</dt><dd>이 컴퓨터의 AI를 연결하면 AI가 같은 프로젝트를 열어 장면을 더하고 고칩니다. 선생님이 하던 것을 AI가 잇고, 그 반대도 됩니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
   <section class="video" id="video">
     <div class="wrap">
       <div class="side">
@@ -166,7 +188,7 @@
         <figcaption>강의 파일을 재생하는 PC판 화면</figcaption>
       </figure>
       <dl class="rows">
-        <div><dt>글을 따라가는 판서</dt><dd>판서는 화면의 좌표가 아니라 글이나 그림을 가리킵니다. 형광펜, 밑줄, 동그라미, 네모, 화살표를 씁니다.</dd></div>
+        <div><dt>글을 따라가는 판서</dt><dd>판서는 화면의 좌표가 아니라 글이나 그림을 가리킵니다. 형광펜, 밑줄, 동그라미, 네모, 화살표를 쓰고, 빈 자리에는 손글씨를 씁니다.</dd></div>
         <div><dt>만들기 전 검사</dt><dd>없는 쪽, 찾지 못한 글, 빠진 음성을 장면 이름과 함께 모두 알려 줍니다. 오류가 있으면 영상을 만들지 않습니다.</dd></div>
         <div><dt>화면 녹화가 아닌 그리기</dt><dd>영상을 한 장씩 그려서 만듭니다. 화면 기록 권한이 필요 없고, 만드는 동안 다른 일을 해도 영상에 나타나지 않습니다.</dd></div>
         <div><dt>AI의 직접 실행</dt><dd>이 컴퓨터의 AI를 연결하면 AI가 강의 파일의 검사, 재생, 영상 만들기까지 시킬 수 있습니다. 처음에는 꺼져 있고 설정에서 켭니다.</dd></div>
@@ -222,11 +244,12 @@
         <thead><tr><th scope="col">기능</th><th scope="col">PC판</th><th scope="col">Android판</th></tr></thead>
         <tbody>
           <tr><th scope="row">교안으로 강의 영상까지 자동 생성</th><td>됨(Claude Code나 Codex 필요)</td><td>없음</td></tr>
+          <tr><th scope="row">직접 강의를 녹화하고 고치기</th><td>됨</td><td>없음</td></tr>
           <tr><th scope="row">강의 파일 재생과 영상 만들기</th><td>됨</td><td>됨(Slidev md 제외)</td></tr>
           <tr><th scope="row">대본 확인과 승인</th><td>됨</td><td>됨</td></tr>
           <tr><th scope="row">대본 녹음, 컴퓨터로 음성 만들기, 강의로 묶기</th><td>됨</td><td>없음</td></tr>
           <tr><th scope="row">강의의 자동 점검</th><td>됨</td><td>없음</td></tr>
-          <tr><th scope="row">완성본 확인, 유튜브에 올릴 글과 표지</th><td>됨</td><td>없음</td></tr>
+          <tr><th scope="row">완성본 확인, 유튜브에 올리기</th><td>됨</td><td>없음</td></tr>
           <tr><th scope="row">PDF, md, ipynb, html 보기와 판서</th><td>됨</td><td>됨</td></tr>
           <tr><th scope="row">Slidev 슬라이드</th><td>md, 빌드한 html</td><td>빌드한 html</td></tr>
           <tr><th scope="row">화면 녹화</th><td>됨</td><td>됨</td></tr>
@@ -243,16 +266,18 @@
       <div>
         <h2>확인 상태</h2>
         <p class="lead">첫 배포를 준비하는 0.1.0입니다. 확인하지 않은 것도 그대로 적었습니다.</p>
-        <p class="fine">2026년 12월 28일 기준입니다.</p>
+        <p class="fine">2026년 12월 30일 기준입니다.</p>
       </div>
       <dl class="rows">
         <div><dt>AI 강의 자동 생성</dt><dd>macOS에서 PDF, Slidev, md, ipynb 교안으로 영상까지 만들었습니다. 빌드한 Slidev가 아닌 html 교안과 Windows에서는 아직 확인하지 않았습니다.</dd></div>
+        <div><dt>직접 강의</dt><dd>macOS에서 시험용 소리와 펜 입력으로 녹화, 편집, 저장, 영상 만들기를 확인했습니다. 사람이 마이크에 대고 한 강의는 확인하지 않았습니다.</dd></div>
+        <div><dt>유튜브에 올리기</dt><dd>macOS에서 실제 유튜브에 비공개로 한 번 올렸습니다. 일부 공개와 공개, 이어 올리기, Windows에서 올리기는 확인하지 않았습니다.</dd></div>
         <div><dt>강의 영상(macOS)</dt><dd>PDF, Slidev, html, md, ipynb 강의로 영상을 만들어 화면을 확인했습니다.</dd></div>
         <div><dt>Windows</dt><dd>Windows 11 가상 컴퓨터에서 설치, PDF와 md 보기, 멈춤 문제, 영상 만들기, 완성본 승인을 확인했습니다. 실제 소리는 확인하지 않았습니다. <a href="manual.html#pc-win">Windows에서 다른 점</a>을 사용법에 모았습니다.</dd></div>
-        <div><dt>Android</dt><dd>에뮬레이터에서만 PDF 판서와 저장, 문서 열기, 녹화 저장, 강의의 재생과 영상 만들기(PDF, 빌드한 Slidev, html, md, ipynb)를 확인했습니다. 실제 태블릿과 S펜, 녹화와 강의의 실제 소리는 확인하지 않았습니다.</dd></div>
+        <div><dt>Android</dt><dd>에뮬레이터에서 PDF 판서와 저장, 문서 열기, 녹화 저장, 강의의 재생과 영상 만들기(PDF, 빌드한 Slidev, html, md, ipynb)를 확인했습니다. 실제 태블릿(갤럭시탭)에서는 문서 열기, 판서와 저장, 강의 재생과 영상 만들기를 해 보았습니다. S펜의 필압과 단추, 녹화와 강의의 실제 소리는 확인하지 않았습니다.</dd></div>
         <div><dt>컴퓨터로 음성 만들기</dt><dd>macOS와 Windows에서 준비된 목소리로 만들어 강의까지 묶는 것을 확인했습니다. Windows는 프로세서로 만들어 macOS보다 훨씬 느립니다. Windows에서 내 목소리로 만들기는 확인하지 않았습니다.</dd></div>
         <div><dt>PC판의 녹화와 방송</dt><dd>녹화는 macOS에서 시험용 화면과 소리로만 해 보았습니다. 실제 화면과 마이크의 녹화, 다른 기기로 보는 방송은 확인하지 않았습니다.</dd></div>
-        <div><dt>영상의 한계</dt><dd>Slidev가 아닌 교안의 움직이는 효과는 멈춘 모습으로 나옵니다. 움직이는 그림(gif)은 영상에서 빠르기가 다르거나 멈출 수 있습니다. Android판이 만든 영상에서는 Slidev의 효과도 멈춰 있습니다.</dd></div>
+        <div><dt>영상의 한계</dt><dd>Slidev가 아닌 교안의 움직이는 효과는 멈춘 모습으로 나옵니다. 움직이는 그림(gif)은 영상에서 빠르기가 다르거나 멈출 수 있습니다.</dd></div>
       </dl>
     </div>
   </section>

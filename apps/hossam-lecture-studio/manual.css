@@ -33,6 +33,9 @@ figure img { border: 1px solid var(--rule); background: var(--white); }
 .plan { margin-top: 16px; }
 .plan > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 4px 20px; padding-block: 8px; }
 .plan dt { font-weight: 700; }
+.part > h4 { margin-top: 32px; }
+.do .say p + p { margin-top: 8px; }
+.part > .note { margin-top: 18px; padding: 12px 18px; background: var(--marker); }
 
 /* 단계: 넓으면 글과 그림을 나란히, 좁으면 위아래로 */
 .do { margin-top: 20px; padding: 0; list-style: none; counter-reset: do; }
@@ -42,7 +45,7 @@ figure img { border: 1px solid var(--rule); background: var(--white); }
 .do > li > ul { margin: 0; padding: 4px 0 0 1.2em; }
 .do > li > ul li + li, .part > ul li + li { margin-top: 8px; }
 .part > ul { max-width: 46rem; margin-top: 16px; padding-left: 1.2em; }
-.do pre { margin: 0; padding: 14px 18px; background: var(--ink); color: var(--white); white-space: pre-wrap; overflow-wrap: anywhere; }
+.do pre, .feats pre { margin: 0; padding: 14px 18px; background: var(--ink); color: var(--white); white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; }
 
 .done { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 24px clamp(18px, 3vw, 36px) 28px; background: var(--marker); }
 .done p { max-width: 46rem; }
