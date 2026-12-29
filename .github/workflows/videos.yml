@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: write
   pages: write
 
@@ -22,7 +23,28 @@ jobs:
           ref: main
 
       - name: 피드 읽기
+        id: feed
         run: python3 .github/scripts/update_videos.py
+
+      # 앞선 두 실행에서도 이 단계가 돌았으면 3번 연속이므로 실패로 표시한다.
+      # 단계 이름으로 찾으므로 이름을 바꾸면 아래 STEP도 함께 바꾼다.
+      - name: 유튜브 무응답 횟수 확인
+        if: steps.feed.outputs.unavailable == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STEP: 유튜브 무응답 횟수 확인
+        run: |
+          count=1
+          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/videos.yml/runs?status=completed&per_page=2" --jq '.workflow_runs[].id')
+          for run in $runs; do
+            ran=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/jobs" --jq 'any(.jobs[].steps[]; .name == env.STEP and (.conclusion == "success" or .conclusion == "failure"))')
+            if [ "$ran" = true ]; then count=$((count + 1)); fi
+          done
+          if [ "$count" -ge 3 ]; then
+            echo "::error::유튜브가 3번 이상 이어서 응답하지 않음. 앞선 영상 목록을 그대로 둠"
+            exit 1
+          fi
+          echo "::warning::유튜브가 응답하지 않아 앞선 영상 목록을 그대로 둠. 다음 예약 때 다시 받음"
 
       - name: 바뀐 목록 올리기
         id: push

@@ -1,14 +1,18 @@
 """유튜브 채널의 공개 피드를 읽어 저장소 루트의 videos.json에 최신 영상을 적는다.
 
-피드를 못 읽거나 내용이 이상하면 videos.json을 그대로 두고 실패로 끝난다.
+유튜브가 잠깐 응답하지 않으면 videos.json을 그대로 두고 unavailable=true를 남긴 뒤 정상으로 끝난다.
+그 밖의 오류나 이상한 내용이면 videos.json을 그대로 두고 실패로 끝난다.
 """
 
 import json
+import os
 import re
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from http.client import IncompleteRead
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import urlopen
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UCfWUDYYuWDxWfBLjauoQy-A"
@@ -47,5 +51,20 @@ def latest_with_retry():
     return latest()
 
 
-videos = latest_with_retry()
-OUTPUT.write_text(json.dumps({"videos": videos}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+def is_outage(error):
+    if isinstance(error, HTTPError):
+        return error.code >= 500 or error.code == 429
+    # 시간 초과와 연결 실패(URLError 포함)는 모두 OSError다.
+    return isinstance(error, (OSError, IncompleteRead))
+
+
+try:
+    videos = latest_with_retry()
+except Exception as error:
+    if not is_outage(error):
+        raise
+    print(f"유튜브가 응답하지 않아 앞선 목록을 그대로 둠: {error}")
+    with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+        output.write("unavailable=true\n")
+else:
+    OUTPUT.write_text(json.dumps({"videos": videos}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
