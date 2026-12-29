@@ -111,7 +111,7 @@
       "steps": ["글의 상태 측정", "두드러진 문제 진단", "해당 문장 다듬기", "원문과 대조"],
       "input": ["한국어 글"], "output": ["다듬은 글", "무엇을 고쳤는지 정리한 요약"],
       "env": "Claude Code 플러그인",
-      "origin": {"type": "open", "repo": "epoko77-ai/im-not-ai", "url": "https://github.com/epoko77-ai/im-not-ai", "author": "epoko77-ai와 기여자들", "license": "MIT", "note": "원 저장소를 제 계정으로 포크해 설치해 쓰며, 포크본에서 바꾼 내용은 없습니다.", "refs": [{"name": "leekh4232/im-not-ai", "url": "https://github.com/leekh4232/im-not-ai", "note": "설치에 쓰는 포크 저장소"}]}
+      "origin": {"type": "open", "repo": "epoko77-ai/im-not-ai", "url": "https://github.com/epoko77-ai/im-not-ai", "author": "epoko77-ai와 기여자들", "license": "MIT", "note": "원 저장소의 플러그인을 바꾸지 않고 그대로 설치해 씁니다."}
     },
     {
       "name": "eli5", "title": "눈높이 설명", "group": "media", "command": "/eli5",
