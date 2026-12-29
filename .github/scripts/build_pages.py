@@ -118,21 +118,29 @@ def meta(skill, group):
     return f'<p class="meta"><span>{group["name"]}</span><span class="origin {kind}">{ORIGINS[kind]}</span></p>'
 
 
-def card(skill, group):
-    return f"""<li data-group="{skill['group']}"><a class="card" href="{skill['name']}/">
+def card(skill, group, base):
+    return f"""<li data-group="{skill['group']}"><a class="card" href="{base}{skill['name']}/">
 {art(skill, group)}
 <div class="text"><h3>{escape(skill['title'])}</h3><p class="sub">{skill['name']}</p><p>{escape(skill['summary'])}</p>
 {meta(skill, group)}</div></a></li>"""
+
+
+def cards(skills, groups, base=""):
+    """base는 카드가 놓일 페이지에서 본 skills/의 주소다."""
+    return "\n".join(card(skill, groups[skill["group"]], base) for skill in skills)
+
+
+def filters(groups):
+    buttons = "".join(
+        f'<button type="button" value="{key}" aria-pressed="{"false" if key else "true"}">{name}</button>'
+        for key, name in [("", "전체"), *((key, group["name"]) for key, group in groups.items())])
+    return f'<div class="sort" role="group" aria-label="분류" hidden>{buttons}</div>'
 
 
 def index(skills, groups, tools):
     total = len(skills)
     counts = ", ".join(
         f"{label} {sum(skill['origin']['type'] == kind for skill in skills)}개" for kind, label in ORIGINS.items())
-    buttons = "".join(
-        f'<button type="button" value="{key}" aria-pressed="{"false" if key else "true"}">{name}</button>'
-        for key, name in [("", "전체"), *((key, group["name"]) for key, group in groups.items())])
-    cards = "\n".join(card(skill, groups[skill["group"]]) for skill in skills)
     body = f"""<section class="part opening"><div class="wrap">
   <h1>일을 맡기는 방법을<br>담은 Claude 스킬</h1>
   <p>스킬은 AI에게 일하는 순서와 기준을 알려 주는 지침 묶음입니다. 강의 자료를 만들고, 글을 쓰고, 앱을 개발하면서 쓰는 스킬 {total}개를 모았습니다. 카드를 누르면 하는 일과 출처를 볼 수 있습니다.</p>
@@ -140,9 +148,9 @@ def index(skills, groups, tools):
 </div></section>
 <section class="part list"><div class="wrap">
   <h2>스킬 목록</h2>
-  <div class="sort" role="group" aria-label="분류" hidden>{buttons}</div>
+  {filters(groups)}
   <ul class="cards">
-{cards}
+{cards(skills, groups)}
   </ul>
   <p class="note">문서와 표를 다루는 Anthropic 공식 스킬도 함께 쓰지만, 자동으로 설치되는 것이어서 목록에 넣지 않았습니다.</p>
 </div></section>
@@ -156,22 +164,15 @@ def index(skills, groups, tools):
 
 
 def home(skills, groups):
-    """첫 페이지의 스킬 화면. 직접 만들지 않은 스킬에만 출처를 붙인다."""
-    def row(skill):
-        kind = skill["origin"]["type"]
-        mark = "" if kind == "own" else f" <small>{ORIGINS[kind]}</small>"
-        return f'<li><a href="/skills/{skill["name"]}/"><b>{escape(skill["title"])}</b><span>{escape(skill["brief"])}{mark}</span></a></li>'
-
+    """첫 페이지의 스킬 화면. 카드와 분류 단추는 스킬 카드 페이지와 같다."""
     own = sum(skill["origin"]["type"] == "own" for skill in skills)
-    columns = "\n".join(
-        f'      <div data-step><h3>{group["name"]}</h3><ul>'
-        + "".join(row(skill) for skill in skills if skill["group"] == key) + "</ul></div>"
-        for key, group in groups.items())
     return f"""    <!-- .github/scripts/build_pages.py가 skills.json으로 채운다. 직접 고치지 않는다. -->
-    <header data-step><h2>수업과 업무에 쓰는 AI 스킬</h2><p>스킬은 AI에게 일하는 순서를 알려 주는 지침입니다. 직접 만든 {own}개와 오픈소스에서 가져온 {len(skills) - own}개로, 가져온 것에는 표시했습니다.</p><a class="more" href="/skills/">스킬 모두 보기</a></header>
-    <div class="kinds">
-{columns}
-    </div>
+    <header data-step><h2>수업과 업무에 쓰는 AI 스킬</h2><p>스킬은 AI에게 일하는 순서를 알려 주는 지침입니다. 직접 만든 {own}개와 오픈소스에서 가져온 {len(skills) - own}개입니다.</p><a class="more" href="/skills/">스킬 소개 페이지</a>
+      {filters(groups)}
+    </header>
+    <ul class="cards" data-step>
+{cards(skills, groups, "/skills/")}
+    </ul>
 """
 
 

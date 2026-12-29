@@ -1,6 +1,6 @@
-// 목록을 그리는 코드(apps.js, videos.js, app-cards.js, skills.js)가 함께 쓰는 도구. apps.js와 videos.js는 script.js가 화면 넘기기 효과를 붙일 요소를 찾기 전에 빈 칸부터 만들어,
-// 목록이 늦게 와도 효과와 화면 높이가 그대로이게 한다. 그래서 index.html에서 이 파일, 두 파일, script.js 순서로 부른다.
-const { make, picture, load, https, tagline, orders, choose } = (() => {
+// 목록을 그리는 코드(apps.js, videos.js, app-cards.js, skills.js)가 함께 쓰는 도구. videos.js는 script.js가 화면 넘기기 효과를 붙일 요소를 찾기 전에 빈 칸부터 만들어,
+// 목록이 늦게 와도 효과와 화면 높이가 그대로이게 한다. 그래서 index.html에서 이 파일, 목록 파일들, script.js 순서로 부른다.
+const { make, picture, load, choose, listApps } = (() => {
   const make = (tag, ...kids) => {
     const el = document.createElement(tag);
     el.append(...kids);
@@ -17,7 +17,17 @@ const { make, picture, load, https, tagline, orders, choose } = (() => {
 
   // 휴대폰에서는 목록이 들어오며 화면의 높이가 달라진다. 이미 그 아래를 보고 있으면 늘거나 준 만큼 스크롤을 옮겨
   // 보던 자리를 지킨다. Safari에는 이 일을 하는 overflow-anchor가 없으므로 직접 하고, 다른 브라우저와 겹치지 않게 잠시 끈다.
+  // 주소의 #으로 들어와 아직 아무것도 하지 않았으면, 옮겨 가는 중일 수 있으므로 그 화면으로 다시 맞춘다.
+  let used = false;
+  ["wheel", "touchstart", "pointerdown", "keydown"].forEach(type =>
+    addEventListener(type, () => { used = true; }, { once: true, passive: true }));
   const steady = (section, change) => value => {
+    const goal = !used && location.hash && document.getElementById(location.hash.slice(1));
+    if (goal) {
+      change(value);
+      goal.scrollIntoView({ behavior: "instant" });
+      return;
+    }
     const root = document.documentElement, below = section.nextElementSibling;
     const top = below.getBoundingClientRect().top;
     if (top > innerHeight / 2) return change(value);
@@ -46,9 +56,7 @@ const { make, picture, load, https, tagline, orders, choose } = (() => {
 
   const https = url => /^https:\/\//i.test(url);
 
-  const tagline = app => app.tagline + (app.status ? ` (${app.status})` : "");
-
-  // 앱의 정렬 규칙. 첫 페이지에서 뗀 「Hossam 」도 이름에 넣어 비교한다.
+  // 앱의 정렬 규칙.
   const byName = (a, b) => {
     const x = a.name.toLowerCase(), y = b.name.toLowerCase();
     return x < y ? -1 : x > y ? 1 : 0;
@@ -72,5 +80,50 @@ const { make, picture, load, https, tagline, orders, choose } = (() => {
     }));
     bar.hidden = false;
   };
-  return { make, picture, load, https, tagline, orders, choose };
+
+  const text = (tag, className, ...kids) => Object.assign(make(tag, ...kids), { className });
+  const day = (label, date) => {
+    if (!date) return [];
+    const time = make("time", date.replaceAll("-", "."));
+    time.dateTime = date;
+    return [make("span", `${label} `, time)];
+  };
+  const appCard = (app, heading) => {
+    const img = picture(1600, 840);
+    if (https(app.image)) img.src = app.image;
+    const link = text("a", "card", img, text("div", "text",
+      make(heading, app.name),
+      text("p", "sub", app.tagline + (app.status ? ` (${app.status})` : "")),
+      make("p", app.summary),
+      text("p", "meta", make("span", app.platforms.join(", ")), ...(app.ai ? [make("span", `AI 연동: ${app.ai}`)] : [])),
+      text("p", "dates", ...day("출시", app.released), ...day("수정", app.updated))));
+    link.href = app.url;
+    return make("li", link);
+  };
+  // section의 .cards를 file의 앱 카드로 채운다. keep으로 보일 앱을 고르고, 다 그리면 앱 수로 drawn을 부른다.
+  const listApps = (section, file, { heading, keep = () => true, drawn }) => {
+    const grid = section.querySelector(".cards"), sort = section.querySelector(".sort");
+    let cards = [], order = orders.updated;
+
+    // 카드는 한 번만 만들고 자리만 옮긴다. 다시 만들면 받아 둔 그림이 깜박인다.
+    const show = () => grid.append(...cards.sort((a, b) => order(a.app, b.app)).map(({ item }) => item));
+    const draw = ({ apps }) => {
+      cards = apps.filter(app => https(app.url) && keep(app)).map(app => ({ app, item: appCard(app, heading) }));
+      if (!cards.length) throw new Error("apps.json에 보일 앱이 없음");
+      show();
+      drawn(cards.length);
+    };
+    const fail = () => {
+      sort.hidden = true;
+      // 자바스크립트가 꺼졌을 때와 같은 안내를 쓴다.
+      grid.outerHTML = section.querySelector("noscript").textContent;
+    };
+
+    choose(sort, key => {
+      order = orders[key];
+      show();
+    });
+    load(section, file, draw, fail);
+  };
+  return { make, picture, load, choose, listApps };
 })();

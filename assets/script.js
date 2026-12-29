@@ -66,16 +66,21 @@
   const jump = top => scrollTo({ top, behavior: "instant" });
   let frame = 0, target;
   const land = () => {
+    stop();
     if (!frame) return;
     cancelAnimationFrame(frame);
     frame = 0;
     jump(target);
     root.style.scrollSnapType = "";
   };
-  const glide = screen => {
+  const glide = (screen, dir) => {
+    stop();
     cancelAnimationFrame(frame);
     const from = scrollY, begin = performance.now();
-    target = from + screen.getBoundingClientRect().top - bar.offsetHeight;
+    const { top, bottom } = screen.getBoundingClientRect();
+    const head = top - bar.offsetHeight;
+    // 창보다 긴 화면으로 되돌아갈 때는 보던 순서대로 그 화면의 끝에 닿는다.
+    target = Math.floor(from + (dir < 0 ? Math.max(head, bottom - innerHeight) : head));
     root.style.scrollSnapType = "none";
     const draw = now => {
       const left = 1 - Math.max(0, now - begin) / 600;
@@ -84,6 +89,27 @@
       frame = requestAnimationFrame(draw);
     };
     frame = requestAnimationFrame(draw);
+  };
+  // 창보다 긴 화면(앱, 스킬) 안에서는 끝에 닿을 때까지 휠이 미는 만큼 부드럽게 따라간다.
+  let sliding = 0, end;
+  const stop = () => {
+    cancelAnimationFrame(sliding);
+    sliding = 0;
+  };
+  const slide = by => {
+    if (sliding) {
+      end += by;
+      return;
+    }
+    let spot = scrollY;
+    end = spot + by;
+    const draw = () => {
+      spot += (end - spot) * .3;
+      const near = still.matches || Math.abs(end - spot) < 1;
+      jump(near ? end : spot);
+      sliding = near ? 0 : requestAnimationFrame(draw);
+    };
+    sliding = requestAnimationFrame(draw);
   };
   addEventListener("click", land, true);
   addEventListener("keydown", land, true);
@@ -96,7 +122,8 @@
   // 화면이 창보다 길 때 그 방향으로 남은 거리. 24px까지는 아래 여백이라 넘친 것으로 보지 않는다.
   const room = dir => {
     const { top, bottom } = screens[current].getBoundingClientRect();
-    return Math.max(0, dir > 0 ? bottom - innerHeight : bar.offsetHeight - top);
+    const coming = sliding ? (end - scrollY) * dir : 0; // 아직 따라가는 중인 거리
+    return Math.max(0, (dir > 0 ? bottom - innerHeight : bar.offsetHeight - top) - coming);
   };
   addEventListener("wheel", e => {
     if (!paged.matches || e.ctrlKey || !e.cancelable) return;
@@ -126,13 +153,16 @@
     if (pace >= peak) peak = low = pace;
     else low = Math.min(low, pace);
 
-    if (inner) scrollBy({ top: dir * Math.min(size, room(dir)), behavior: "instant" });
-    else if (!done && (moved += size) >= 12) {
+    if (inner) {
+      const left = room(dir);
+      if (left) slide(dir * Math.min(size, left));
+      if (size >= left) turned = last; // 빠르게 굴리다 끝에 닿은 힘으로 다음 화면까지 넘어가지 않게 한다
+    } else if (!done && (moved += size) >= 12) {
       done = true;
       turned = last;
       if (!frame) goal = null; // 메뉴나 키로 옮긴 뒤 남은 예전 목적지는 쓰지 않는다
       const screen = aim(dir);
-      if (screen) glide(screen);
+      if (screen) glide(screen, dir);
     }
   }, { passive: false });
 
@@ -153,9 +183,10 @@
   });
   document.documentElement.classList.add("steps");
 
-  const turn = entries => entries.forEach(({ target, intersectionRatio, isIntersecting, boundingClientRect }) => {
+  const turn = entries => entries.forEach(({ target, intersectionRect, isIntersecting, boundingClientRect, rootBounds }) => {
     const parts = target.querySelectorAll("[data-step]");
-    if (intersectionRatio >= .3) parts.forEach(el => el.classList.add("on"));
+    // 창보다 긴 화면은 제 높이의 3할이 한꺼번에 보이지 않을 수 있어 창 높이로도 잰다.
+    if (intersectionRect.height >= .3 * Math.min(boundingClientRect.height, rootBounds.height)) parts.forEach(el => el.classList.add("on"));
     else if (!isIntersecting) parts.forEach(el => {
       el.classList.remove("on");
       el.style.setProperty("--from", boundingClientRect.top < 0 ? -1 : 1); // 위로 되돌아가면 위쪽에서 들어온다
@@ -170,7 +201,7 @@
   const watch = () => {
     watcher?.disconnect();
     watcher = paged.matches
-      ? new IntersectionObserver(turn, { threshold: [0, .3] })
+      ? new IntersectionObserver(turn, { threshold: [0, .02, .05, .1, .15, .2, .25, .3] })
       : new IntersectionObserver(flow, { rootMargin: "0px 0px -6% 0px" });
     (paged.matches ? screens : steps).forEach(el => watcher.observe(el));
   };

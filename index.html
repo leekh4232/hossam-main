@@ -75,9 +75,8 @@
     <header data-step><h2>수업을 위해 만든 AI 도구</h2><p><a href="/apps/">Hossam Apps</a>라는 이름으로 공개한 <span data-count="# 가지 "></span>앱입니다.</p>
       <div class="sort" role="group" aria-label="정렬" hidden><button type="button" value="updated" aria-pressed="true">최신 업데이트순</button><button type="button" value="released" aria-pressed="false">출시일순</button><button type="button" value="name" aria-pressed="false">이름순</button></div>
     </header>
+    <ul class="cards" data-step></ul>
     <noscript><p class="missing">앱 목록을 불러오지 못했습니다. <a class="more" href="/apps/">전체 앱 목록 보기</a></p></noscript>
-    <div class="lead"></div>
-    <ul class="rest" data-step aria-label="다른 앱"></ul>
   </div>
 </section>
 
@@ -85,14 +84,111 @@
   <div class="wrap">
     <!-- 스킬 목록 시작 -->
     <!-- .github/scripts/build_pages.py가 skills.json으로 채운다. 직접 고치지 않는다. -->
-    <header data-step><h2>수업과 업무에 쓰는 AI 스킬</h2><p>스킬은 AI에게 일하는 순서를 알려 주는 지침입니다. 직접 만든 16개와 오픈소스에서 가져온 9개로, 가져온 것에는 표시했습니다.</p><a class="more" href="/skills/">스킬 모두 보기</a></header>
-    <div class="kinds">
-      <div data-step><h3>강의 자료</h3><ul><li><a href="/skills/lecture-slidev-deck/"><b>Slidev 강의 덱</b><span>원고를 웹 슬라이드로</span></a></li><li><a href="/skills/lecture-pptx-builder/"><b>교안 PowerPoint</b><span>원고를 PPT 교안으로</span></a></li><li><a href="/skills/lecture-pptx-master-batch/"><b>교안 일괄 수정</b><span>꼬리말과 글꼴 맞춤, PDF</span></a></li><li><a href="/skills/lecture-genspark-outline/"><b>젠스파크 개요와 의견서</b><span>슬라이드 개요와 검토</span></a></li><li><a href="/skills/lecture-data-quiz/"><b>복습 퀴즈</b><span>실습 결과로 만드는 문제</span></a></li></ul></div>
-      <div data-step><h3>글과 미디어</h3><ul><li><a href="/skills/blog-post-publish/"><b>블로그 글</b><span>글쓰기부터 게시 확인까지</span></a></li><li><a href="/skills/humanize-korean/"><b>한국어 글 다듬기</b><span>번역투와 AI 말투 교정 <small>오픈소스</small></span></a></li><li><a href="/skills/eli5/"><b>눈높이 설명</b><span>듣는 사람에 맞춘 풀이 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/text-to-epub/"><b>전자책 변환</b><span>소설 원고를 EPUB으로</span></a></li><li><a href="/skills/youtube-download/"><b>유튜브 받기</b><span>mp3와 mp4 저장, 곡 정보</span></a></li></ul></div>
-      <div data-step><h3>디자인</h3><ul><li><a href="/skills/hallmark/"><b>새 화면 디자인</b><span>주제에 맞는 새 페이지 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/impeccable/"><b>화면 개선</b><span>배치, 글자, 색 점검 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/apple-design/"><b>Apple 스타일 화면</b><span>Apple 지침으로 검토 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/baoyu-infographic/"><b>개념 정리 그림</b><span>자료를 한 장 그림으로 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/baoyu-image-gen/"><b>AI 그림 생성</b><span>설명 글을 그림으로 <small>오픈소스 수정</small></span></a></li></ul></div>
-      <div data-step><h3>기획과 앱 개발</h3><ul><li><a href="/skills/idea-brief/"><b>아이디어 기획</b><span>한 줄 생각을 요청서로</span></a></li><li><a href="/skills/app-prototype/"><b>앱 시제품</b><span>아이디어를 써 볼 앱으로</span></a></li><li><a href="/skills/mcp-builder/"><b>MCP 서버 제작</b><span>AI와 앱을 잇는 서버 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/karpathy-guidelines/"><b>코딩 원칙</b><span>AI의 코딩 실수 예방 <small>오픈소스 수정</small></span></a></li></ul></div>
-      <div data-step><h3>업무 관리</h3><ul><li><a href="/skills/project-home-link/"><b>프로젝트 폴더 연결</b><span>작업 지침 함께 쓰기</span></a></li><li><a href="/skills/office-day-end/"><b>업무 종료</b><span>작업 저장과 인계 자료</span></a></li><li><a href="/skills/office-resume/"><b>업무 재개</b><span>다른 컴퓨터에서 이어 하기</span></a></li><li><a href="/skills/temp-cleanup/"><b>임시 파일 정리</b><span>AI가 남긴 파일 치우기</span></a></li><li><a href="/skills/session-picker/"><b>스킬 고르기</b><span>이번 대화에 쓸 것 선택</span></a></li><li><a href="/skills/guide-review/"><b>지침 공동 검토</b><span>GPT와 Claude의 교차 검토</span></a></li></ul></div>
-    </div>
+    <header data-step><h2>수업과 업무에 쓰는 AI 스킬</h2><p>스킬은 AI에게 일하는 순서를 알려 주는 지침입니다. 직접 만든 16개와 오픈소스에서 가져온 9개입니다.</p><a class="more" href="/skills/">스킬 소개 페이지</a>
+      <div class="sort" role="group" aria-label="분류" hidden><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="lecture" aria-pressed="false">강의 자료</button><button type="button" value="media" aria-pressed="false">글과 미디어</button><button type="button" value="design" aria-pressed="false">디자인</button><button type="button" value="app" aria-pressed="false">기획과 앱 개발</button><button type="button" value="work" aria-pressed="false">업무 관리</button></div>
+    </header>
+    <ul class="cards" data-step>
+<li data-group="lecture"><a class="card" href="/skills/lecture-slidev-deck/">
+<div class="art" style="--tint: #c9d8d0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 9h36v24H6zM24 33v7M15 40h18M13 17h12M13 24h8'/><path d='m31 16 6 5-6 5z'/></svg></div>
+<div class="text"><h3>Slidev 강의 덱</h3><p class="sub">lecture-slidev-deck</p><p>Markdown 원고를 웹 브라우저에서 여는 강의 슬라이드로 만듭니다. 내용이 넘치면 줄이지 않고 쪽을 나눕니다.</p>
+<p class="meta"><span>강의 자료</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="lecture"><a class="card" href="/skills/lecture-pptx-builder/">
+<div class="art" style="--tint: #c9d8d0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M11 5h18l9 9v29H11zM29 5v9h9'/><path d='M18 23h13v11H18zM18 28h13M24 23v11'/></svg></div>
+<div class="text"><h3>교안 PowerPoint</h3><p class="sub">lecture-pptx-builder</p><p>Markdown 원고를 정해진 템플릿에 맞춘 PowerPoint 교안으로 만듭니다. 원고에 어울리는 색을 권하고, 고른 색으로 완성합니다.</p>
+<p class="meta"><span>강의 자료</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="lecture"><a class="card" href="/skills/lecture-pptx-master-batch/">
+<div class="art" style="--tint: #c9d8d0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M15 5h26v20H15z'/><path d='M11 13H7v20h26v-4M23 13h10M23 18h6M20 43l-5-4 5-4M15 39h20'/></svg></div>
+<div class="text"><h3>교안 일괄 수정</h3><p class="sub">lecture-pptx-master-batch</p><p>PowerPoint 교안 여러 개의 꼬리말과 글꼴을 한꺼번에 맞추고, 인쇄용 PDF까지 만듭니다.</p>
+<p class="meta"><span>강의 자료</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="lecture"><a class="card" href="/skills/lecture-genspark-outline/">
+<div class="art" style="--tint: #c9d8d0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 7h25v18H17l-7 6v-6H5z'/><path d='M35 17h8v18h-5v6l-7-6H19v-5M12 13h11M12 18h7'/></svg></div>
+<div class="text"><h3>젠스파크 개요와 의견서</h3><p class="sub">lecture-genspark-outline</p><p>참고 자료를 정리해 젠스파크 AI에 맡길 슬라이드 개요를 쓰고, 결과를 검토해 고칠 점을 다시 전합니다.</p>
+<p class="meta"><span>강의 자료</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="lecture"><a class="card" href="/skills/lecture-data-quiz/">
+<div class="art" style="--tint: #c9d8d0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M9 5h30v38H9zM5 13h8M5 24h8M5 35h8'/><path d='M20 18a5 5 0 1 1 7 5c-2 1-2 2-2 4M25 32v1'/></svg></div>
+<div class="text"><h3>복습 퀴즈</h3><p class="sub">lecture-data-quiz</p><p>데이터 분석 실습 노트북에 이미 나온 결과를 근거로 이야기가 있는 단답형 복습 문제를 만듭니다.</p>
+<p class="meta"><span>강의 자료</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="media"><a class="card" href="/skills/blog-post-publish/">
+<div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M36 25v17H7V13h17'/><path d='m18 30 2-8L37 5l6 6-17 17zM32 10l6 6'/></svg></div>
+<div class="text"><h3>블로그 글</h3><p class="sub">blog-post-publish</p><p>따라 하는 작업 글을 쓰고 블로그에 올린 뒤, 글이 제대로 열리는지까지 확인합니다.</p>
+<p class="meta"><span>글과 미디어</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="media"><a class="card" href="/skills/humanize-korean/">
+<div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 11h24M6 19h17M6 27h12'/><path d='M22 38c0-8 6-13 19-14-1 12-7 17-16 16M19 43c4-7 9-11 14-13'/></svg></div>
+<div class="text"><h3>한국어 글 다듬기</h3><p class="sub">humanize-korean</p><p>AI가 쓴 한국어 글에서 번역투와 판에 박힌 표현을 찾아, 뜻은 그대로 두고 자연스럽게 다듬습니다.</p>
+<p class="meta"><span>글과 미디어</span><span class="origin open">오픈소스</span></p></div></a></li>
+<li data-group="media"><a class="card" href="/skills/eli5/">
+<div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx='13' cy='31' r='4'/><circle cx='33' cy='13' r='6'/><path d='M6 43c0-5 3-8 7-8s7 3 7 8M22 43c0-12 4-20 11-20s10 8 10 20'/></svg></div>
+<div class="text"><h3>눈높이 설명</h3><p class="sub">eli5</p><p>어려운 내용을 어린이, 중·고등학생, 비전공 성인, 실무자 가운데 고른 수준에 맞춰 다시 설명합니다.</p>
+<p class="meta"><span>글과 미디어</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="media"><a class="card" href="/skills/text-to-epub/">
+<div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M24 12C19 8 12 8 5 9v29c7-1 14-1 19 3 5-4 12-4 19-3V9c-7-1-14-1-19 3zM24 12v29M11 17h7M11 23h7M30 17h7M30 23h7'/></svg></div>
+<div class="text"><h3>전자책 변환</h3><p class="sub">text-to-epub</p><p>소설 텍스트 원고에서 권과 장을 찾아 목차와 표지가 있는 EPUB 전자책으로 만듭니다.</p>
+<p class="meta"><span>글과 미디어</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="media"><a class="card" href="/skills/youtube-download/">
+<div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 8h38v24H5z'/><path d='m20 14 10 6-10 6zM24 36v8M19 40l5 4 5-4'/></svg></div>
+<div class="text"><h3>유튜브 받기</h3><p class="sub">youtube-download</p><p>유튜브 영상과 재생목록을 mp3나 mp4로 받고, 곡 이름과 표지 같은 정보를 채워 정리합니다.</p>
+<p class="meta"><span>글과 미디어</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="design"><a class="card" href="/skills/hallmark/">
+<div class="art" style="--tint: #d6e0e8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 8h38v32H5zM5 15h38M11 22h14v12H11zM31 22h6M31 28h6M31 34h4'/></svg></div>
+<div class="text"><h3>새 화면 디자인</h3><p class="sub">hallmark</p><p>웹사이트와 새 페이지를 AI가 만든 듯한 틀에 박힌 모습이 아니라, 주제에 맞는 모습으로 디자인합니다.</p>
+<p class="meta"><span>디자인</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="design"><a class="card" href="/skills/impeccable/">
+<div class="art" style="--tint: #d6e0e8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 12h20M34 12h8M6 24h6M20 24h22M6 36h17M31 36h11'/><circle cx='30' cy='12' r='4'/><circle cx='16' cy='24' r='4'/><circle cx='27' cy='36' r='4'/></svg></div>
+<div class="text"><h3>화면 개선</h3><p class="sub">impeccable</p><p>이미 있는 화면의 배치, 글자, 색, 움직임을 점검하고 목적에 맞게 다듬습니다.</p>
+<p class="meta"><span>디자인</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="design"><a class="card" href="/skills/apple-design/">
+<div class="art" style="--tint: #d6e0e8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M14 4h20v40H14zM21 9h6'/><path d='M19 17h4v4h-4zM26 17h4v4h-4zM19 25h4v4h-4zM26 25h4v4h-4zM20 38h8'/></svg></div>
+<div class="text"><h3>Apple 스타일 화면</h3><p class="sub">apple-design</p><p>Apple의 디자인 지침을 기준으로 앱 화면을 검토하고, 같은 원칙으로 새 화면을 설계합니다.</p>
+<p class="meta"><span>디자인</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="design"><a class="card" href="/skills/baoyu-infographic/">
+<div class="art" style="--tint: #d6e0e8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M7 5h34v38H7zM13 12h15'/><circle cx='16' cy='23' r='4'/><path d='M25 21h10M25 26h7M13 38v-4M20 38v-7M27 38v-3M34 38v-6'/></svg></div>
+<div class="text"><h3>개념 정리 그림</h3><p class="sub">baoyu-infographic</p><p>글이나 자료의 핵심을 한 장짜리 정리 그림으로 만듭니다. 배치와 그림체를 골라 조합할 수 있습니다.</p>
+<p class="meta"><span>디자인</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="design"><a class="card" href="/skills/baoyu-image-gen/">
+<div class="art" style="--tint: #d6e0e8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 11h28v30H6z'/><circle cx='14' cy='20' r='3'/><path d='m6 36 9-9 7 7 4-4 8 7M40 3l1.5 5.5L47 10l-5.5 1.5L40 17l-1.5-5.5L33 10l5.5-1.5z'/></svg></div>
+<div class="text"><h3>AI 그림 생성</h3><p class="sub">baoyu-image-gen</p><p>글로 적은 설명을 그림으로 만듭니다. 여러 AI 그림 서비스를 같은 방법으로 부릅니다.</p>
+<p class="meta"><span>디자인</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="app"><a class="card" href="/skills/idea-brief/">
+<div class="art" style="--tint: #dfe5cd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M17 34c0-5-7-8-7-17a14 14 0 0 1 28 0c0 9-7 12-7 17zM18 39h12M21 44h6M24 34V23M19 19l5 4 5-4'/></svg></div>
+<div class="text"><h3>아이디어 기획</h3><p class="sub">idea-brief</p><p>만들 프로그램을 한 줄로 적으면, 설계 결정을 하나씩 물어 개발 AI에 넘길 요청서로 완성합니다.</p>
+<p class="meta"><span>기획과 앱 개발</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="app"><a class="card" href="/skills/app-prototype/">
+<div class="art" style="--tint: #dfe5cd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 7h28v22H5zM5 13h28'/><path d='M27 21h16v22H27zM32 38h6' /><path d='M11 19h9M11 24h6'/></svg></div>
+<div class="text"><h3>앱 시제품</h3><p class="sub">app-prototype</p><p>앱 아이디어를 분석, 설계, 화면 시안, 핵심 기능 순서로 구체화해 써 볼 수 있는 시제품으로 만듭니다.</p>
+<p class="meta"><span>기획과 앱 개발</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="app"><a class="card" href="/skills/mcp-builder/">
+<div class="art" style="--tint: #dfe5cd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M17 17h14v14H17zM24 5v12M24 31v12M5 24h12M31 24h12'/><circle cx='24' cy='5' r='2'/><circle cx='24' cy='43' r='2'/><circle cx='5' cy='24' r='2'/><circle cx='43' cy='24' r='2'/></svg></div>
+<div class="text"><h3>MCP 서버 제작</h3><p class="sub">mcp-builder</p><p>AI가 앱과 외부 서비스를 직접 다룰 수 있게 이어 주는 MCP 서버를 설계하고 만듭니다.</p>
+<p class="meta"><span>기획과 앱 개발</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="app"><a class="card" href="/skills/karpathy-guidelines/">
+<div class="art" style="--tint: #dfe5cd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='m15 14-9 10 9 10M33 14l9 10-9 10'/><path d='m18 25 5 5 8-12'/></svg></div>
+<div class="text"><h3>코딩 원칙</h3><p class="sub">karpathy-guidelines</p><p>AI가 코드를 쓸 때 자주 하는 실수를 줄이는 네 가지 원칙입니다. 모든 코딩 작업에 늘 적용합니다.</p>
+<p class="meta"><span>기획과 앱 개발</span><span class="origin modified">오픈소스 수정</span></p></div></a></li>
+<li data-group="work"><a class="card" href="/skills/project-home-link/">
+<div class="art" style="--tint: #e2d6c3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 9h12l4 5h14v9M5 9v27h13'/><path d='M27 33h10M29 27h-3a6 6 0 0 0 0 12h3M35 27h3a6 6 0 0 1 0 12h-3'/></svg></div>
+<div class="text"><h3>프로젝트 폴더 연결</h3><p class="sub">project-home-link</p><p>새 프로젝트 폴더에 짧은 안내 파일을 만들어, 원래 작업 지침을 복사하지 않고 함께 쓰게 합니다.</p>
+<p class="meta"><span>업무 관리</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="work"><a class="card" href="/skills/office-day-end/">
+<div class="art" style="--tint: #e2d6c3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M36 29A17 17 0 1 1 20 8a13 13 0 0 0 16 21z'/><path d='m33 13 4 4 7-8'/></svg></div>
+<div class="text"><h3>업무 종료</h3><p class="sub">office-day-end</p><p>하루 일을 마칠 때 작업을 저장하고, 다른 컴퓨터에서 이어 갈 수 있는 인계 자료를 만듭니다.</p>
+<p class="meta"><span>업무 관리</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="work"><a class="card" href="/skills/office-resume/">
+<div class="art" style="--tint: #e2d6c3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 33h38M13 33a11 11 0 0 1 22 0M24 8v7M8 17l5 5M40 17l-5 5M17 41h14'/></svg></div>
+<div class="text"><h3>업무 재개</h3><p class="sub">office-resume</p><p>다른 컴퓨터에서 남긴 인계 자료를 확인하고, 멈춘 곳부터 일을 이어 갑니다.</p>
+<p class="meta"><span>업무 관리</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="work"><a class="card" href="/skills/temp-cleanup/">
+<div class="art" style="--tint: #e2d6c3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M8 13h32M18 13V7h12v6M12 13l3 30h18l3-30M20 21l1 14M28 21l-1 14'/></svg></div>
+<div class="text"><h3>임시 파일 정리</h3><p class="sub">temp-cleanup</p><p>AI가 시험하고 작업하며 남긴 임시 파일을 찾아, 만든 작업이 끝났는지 확인한 뒤 휴지통으로 옮깁니다.</p>
+<p class="meta"><span>업무 관리</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="work"><a class="card" href="/skills/session-picker/">
+<div class="art" style="--tint: #e2d6c3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 7h15v15H6zM27 7h15v15H27zM6 28h15v13H6z'/><path d='m28 35 5 5 10-12'/></svg></div>
+<div class="text"><h3>스킬 고르기</h3><p class="sub">session-picker</p><p>대화를 시작할 때 이번에 쓸 스킬을 고르는 선택 창을 띄웁니다.</p>
+<p class="meta"><span>업무 관리</span><span class="origin own">직접 제작</span></p></div></a></li>
+<li data-group="work"><a class="card" href="/skills/guide-review/">
+<div class="art" style="--tint: #e2d6c3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M14 5h20v20H14zM19 12h10M19 18h6'/><circle cx='10' cy='36' r='5'/><circle cx='38' cy='36' r='5'/><path d='m18 36 4 4 8-9'/></svg></div>
+<div class="text"><h3>지침 공동 검토</h3><p class="sub">guide-review</p><p>GPT와 Claude가 같은 작업 지침을 따로 검토한 뒤, 둘이 동의한 개선안만 모읍니다.</p>
+<p class="meta"><span>업무 관리</span><span class="origin own">직접 제작</span></p></div></a></li>
+    </ul>
     <!-- 스킬 목록 끝 -->
   </div>
 </section>
@@ -154,6 +250,7 @@
 </main>
 <script src="assets/lists.js" defer></script>
 <script src="assets/apps.js" defer></script>
+<script src="assets/skills.js" defer></script>
 <script src="assets/videos.js" defer></script>
 <script src="assets/script.js" defer></script>
 </body>

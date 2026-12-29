@@ -8,8 +8,7 @@
       "platforms": ["macOS", "Windows", "Android"],
       "ai": "MCP(PC판)",
       "url": "https://hossam.kr/apps/hossam-lecture-studio/",
-      "image": "https://hossam.kr/assets/apps/hossam-lecture-studio.jpg",
-      "screen": "https://hossam.kr/assets/apps/hossam-lecture-studio.webp"
+      "image": "https://hossam.kr/assets/apps/hossam-lecture-studio.jpg"
     },
     {
       "name": "Hossam PDF Viewer",
@@ -19,8 +18,7 @@
       "released": "2026-12-19",
       "updated": "2026-12-26",
       "url": "https://hossam.kr/apps/hossam-pdf-viewer/",
-      "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg",
-      "screen": "https://hossam.kr/assets/apps/hossam-pdf-viewer.webp"
+      "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg"
     },
     {
       "name": "Hossam Site Manager",
@@ -31,8 +29,7 @@
       "released": "2026-12-13",
       "updated": "2026-12-26",
       "url": "https://hossam.kr/apps/hossam-site-manager/",
-      "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg",
-      "screen": "https://hossam.kr/assets/apps/hossam-site-manager.webp"
+      "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg"
     },
     {
       "name": "Hossam Text2Epub",
