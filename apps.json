@@ -3,7 +3,7 @@
     {
       "name": "Hossam Lecture Studio",
       "tagline": "교안을 강의 영상으로",
-      "status": "준비 중",
+      "pinned": true,
       "summary": "Claude Code·Codex 같은 AI가 교안으로 만든 강의 파일(대본·음성·판서 순서)을 재생하고 자막과 함께 MP4 강의 영상으로 만들며, 교안 보기와 펜 판서, 화면 녹화도 되는 macOS·Windows·Android 앱(Android판의 강의 영상은 PDF만)",
       "platforms": ["macOS", "Windows", "Android"],
       "ai": "MCP(PC판)",
