@@ -4,11 +4,11 @@
 
 ## 파일 구성
 
-- `index.html`: 아홉 화면으로 된 본문
+- `index.html`: 열 화면으로 된 본문. 스킬 화면의 목록은 스크립트가 채우므로 직접 고치지 않음
 - `404.html`: 없는 주소로 들어왔을 때의 안내
 - `apps.json`: 첫 페이지의 앱 화면과 앱 카드 페이지가 함께 읽는 앱 목록
 - `skills.json`: 스킬 목록과 소개 글. 아래 「스킬 소개 페이지」 참고
-- `.github/scripts/build_pages.py`: 앱 카드 페이지의 틀과, `skills.json`으로 `skills/`의 HTML과 `sitemap.xml`의 스킬 주소를 만드는 스크립트
+- `.github/scripts/build_pages.py`: 앱 카드 페이지의 틀과, `skills.json`으로 `skills/`의 HTML, 첫 페이지의 스킬 화면, `sitemap.xml`의 스킬 주소를 만드는 스크립트
 - `videos.json`: 유튜브 화면에 보이는 최신 영상 4개. 자동으로 갱신하므로 직접 고치지 않음
 - `.github/workflows/videos.yml`, `.github/scripts/update_videos.py`: `videos.json`을 갱신하는 예약 작업
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
@@ -95,13 +95,13 @@
 
 ## 스킬 소개 페이지
 
-`skills/`가 `https://hossam.kr/skills/`로 공개됨. 글은 `skills.json` 한 곳에 있고, 스크립트가 목록과 개별 페이지를 HTML로 만듦
+`skills/`가 `https://hossam.kr/skills/`로 공개됨. 글은 `skills.json` 한 곳에 있고, 스크립트가 목록과 개별 페이지, 첫 페이지의 스킬 화면을 HTML로 만듦
 
 ### 스킬 추가와 삭제
 
 1. `skills.json`의 `skills`에 항목을 더하거나 빼거나 고침
 2. `python3 .github/scripts/build_pages.py` 실행. 뺀 스킬의 폴더와 `sitemap.xml`의 주소도 함께 정리됨
-3. `skills.json`과 바뀐 HTML, `sitemap.xml`을 함께 커밋
+3. `skills.json`과 바뀐 HTML(`index.html` 포함), `sitemap.xml`을 함께 커밋
 
 개수와 이전·다음 스킬은 스크립트가 채움. 분류의 이름과 카드 색은 `groups`, 목록 아래의 「공개한 도구」는 `tools`에서 고침. 순서는 `groups`의 분류 순서, 그 안에서는 적은 순서임
 
@@ -112,6 +112,7 @@
 | `name`, `title` | 예 | 스킬 이름(폴더와 주소가 됨)과 한국어 이름 |
 | `group` | 예 | `groups`에 있는 분류의 `id` |
 | `icon` | 예 | 48x48 칸에 선으로 그린 SVG 도형 |
+| `brief` | 예 | 첫 페이지의 이름 아래에 보이는 짧은 설명. 14자 안팎의 명사구 |
 | `summary`, `about` | 예 | 카드의 설명과 「쓰임새」의 문단 배열 |
 | `when`, `features`, `steps`, `input`, `output` | 예 | 쓰는 상황, 주요 기능, 일하는 순서, 넣는 것, 나오는 것의 배열 |
 | `command` | 예 | 부르는 커맨드. 커맨드가 없으면 쓰는 방법 |

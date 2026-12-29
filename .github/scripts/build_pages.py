@@ -1,7 +1,7 @@
-"""앱 카드 페이지의 틀과, skills.json으로 skills/의 모든 페이지와 sitemap.xml의 스킬 주소를 만든다.
+"""앱 카드 페이지의 틀과, skills.json으로 skills/의 모든 페이지, index.html의 스킬 화면, sitemap.xml의 스킬 주소를 만든다.
 
 사용: python3 .github/scripts/build_pages.py
-목록에서 뺀 스킬의 폴더는 지운다. 만들어진 HTML은 직접 고치지 않는다.
+목록에서 뺀 스킬의 폴더는 지운다. 만들어진 HTML은 직접 고치지 않는다. index.html에서는 표시한 구간만 바꾼다.
 """
 
 import json
@@ -155,6 +155,26 @@ def index(skills, groups, tools):
     return page("skills", "Claude 스킬 | 이광호, 호쌤", description, "skills/", body, "skills.js")
 
 
+def home(skills, groups):
+    """첫 페이지의 스킬 화면. 직접 만들지 않은 스킬에만 출처를 붙인다."""
+    def row(skill):
+        kind = skill["origin"]["type"]
+        mark = "" if kind == "own" else f" <small>{ORIGINS[kind]}</small>"
+        return f'<li><a href="/skills/{skill["name"]}/"><b>{escape(skill["title"])}</b><span>{escape(skill["brief"])}{mark}</span></a></li>'
+
+    own = sum(skill["origin"]["type"] == "own" for skill in skills)
+    columns = "\n".join(
+        f'      <div data-step><h3>{group["name"]}</h3><ul>'
+        + "".join(row(skill) for skill in skills if skill["group"] == key) + "</ul></div>"
+        for key, group in groups.items())
+    return f"""    <!-- .github/scripts/build_pages.py가 skills.json으로 채운다. 직접 고치지 않는다. -->
+    <header data-step><h2>수업과 업무에 쓰는 AI 스킬</h2><p>스킬은 AI에게 일하는 순서를 알려 주는 지침입니다. 직접 만든 {own}개와 오픈소스에서 가져온 {len(skills) - own}개로, 가져온 것에는 표시했습니다.</p><a class="more" href="/skills/">스킬 모두 보기</a></header>
+    <div class="kinds">
+{columns}
+    </div>
+"""
+
+
 def source(skill):
     origin = skill["origin"]
     entries = [("구분", ORIGINS[origin["type"]])]
@@ -204,6 +224,15 @@ def detail(skill, group, before, after):
     return page("skills", f"{skill['title']} | Claude 스킬", description, f"skills/{skill['name']}/", body)
 
 
+def refill(name, pattern, new):
+    """파일에서 pattern에 맞는 한 곳을 new로 바꾼다."""
+    path = ROOT / name
+    text, found = re.subn(pattern, lambda _: new, path.read_text(encoding="utf-8"))
+    if found != 1:
+        raise SystemExit(f"{name}에서 바꿀 곳을 찾지 못함")
+    path.write_text(text, encoding="utf-8")
+
+
 def main():
     data = json.loads((ROOT / "skills.json").read_text(encoding="utf-8"))
     groups = {group["id"]: group for group in data["groups"]}
@@ -225,12 +254,9 @@ def main():
         folder.mkdir(exist_ok=True)
         (folder / "index.html").write_text(detail(skill, groups[skill["group"]], before, after), encoding="utf-8")
 
-    sitemap = ROOT / "sitemap.xml"
     urls = "".join(f"  <url><loc>{SITE}{path}</loc></url>\n" for path in ["", *(f"{name}/" for name in names)])
-    text, found = re.subn(rf"(  <url><loc>{re.escape(SITE)}.*\n)+", urls, sitemap.read_text(encoding="utf-8"))
-    if found != 1:
-        raise SystemExit("sitemap.xml에서 스킬 주소가 모인 곳을 찾지 못함")
-    sitemap.write_text(text, encoding="utf-8")
+    refill("sitemap.xml", rf"(  <url><loc>{re.escape(SITE)}.*\n)+", urls)
+    refill("index.html", r"(?s)(?<=<!-- 스킬 목록 시작 -->\n).*?(?=    <!-- 스킬 목록 끝 -->)", home(skills, groups))
     print(f"스킬 {len(names)}개의 페이지를 만듦")
 
 

@@ -33,13 +33,13 @@
 <header class="bar"><div class="wrap">
   <a class="name" href="#top">이광호</a>
   <span class="here" aria-hidden="true"></span>
-  <nav class="links" aria-label="주요 메뉴"><a href="#work">하는 일</a><a href="#subjects">강의 과목</a><a href="#apps">제품</a><a href="#posts">소식</a><a href="#videos">유튜브</a><a href="#career">연혁</a><a href="#about">소개</a><a href="https://blog.hossam.kr/">블로그</a></nav>
+  <nav class="links" aria-label="주요 메뉴"><a href="#work">하는 일</a><a href="#subjects">강의 과목</a><a href="#apps">제품</a><a href="#skills">스킬</a><a href="#posts">소식</a><a href="#videos">유튜브</a><a href="#career">연혁</a><a href="#about">소개</a><a href="https://blog.hossam.kr/">블로그</a></nav>
   <a class="btn" href="mailto:leekh4232@gmail.com?subject=%EA%B0%95%EC%9D%98%20%EC%9D%98%EB%A2%B0">강의 의뢰</a>
-  <details class="menu"><summary>메뉴</summary><nav aria-label="휴대폰 메뉴"><a href="#work">하는 일</a><a href="#subjects">강의 과목</a><a href="#apps">제품</a><a href="#posts">소식</a><a href="#videos">유튜브</a><a href="#career">연혁</a><a href="#about">소개</a><a href="https://blog.hossam.kr/">블로그</a></nav></details>
+  <details class="menu"><summary>메뉴</summary><nav aria-label="휴대폰 메뉴"><a href="#work">하는 일</a><a href="#subjects">강의 과목</a><a href="#apps">제품</a><a href="#skills">스킬</a><a href="#posts">소식</a><a href="#videos">유튜브</a><a href="#career">연혁</a><a href="#about">소개</a><a href="https://blog.hossam.kr/">블로그</a></nav></details>
 </div></header>
 <nav class="rail" aria-label="화면 이동">
   <a class="step prev" href="#top" aria-label="이전 화면" hidden></a>
-  <ol><li><a href="#top"><span>첫 화면</span></a></li><li><a href="#work"><span>하는 일</span></a></li><li><a href="#subjects"><span>강의 과목</span></a></li><li><a href="#apps"><span>제품</span></a></li><li><a href="#posts"><span>소식</span></a></li><li><a href="#videos"><span>유튜브</span></a></li><li><a href="#career"><span>연혁</span></a></li><li><a href="#about"><span>소개</span></a></li><li><a href="#contact"><span>강의 의뢰</span></a></li></ol>
+  <ol><li><a href="#top"><span>첫 화면</span></a></li><li><a href="#work"><span>하는 일</span></a></li><li><a href="#subjects"><span>강의 과목</span></a></li><li><a href="#apps"><span>제품</span></a></li><li><a href="#skills"><span>스킬</span></a></li><li><a href="#posts"><span>소식</span></a></li><li><a href="#videos"><span>유튜브</span></a></li><li><a href="#career"><span>연혁</span></a></li><li><a href="#about"><span>소개</span></a></li><li><a href="#contact"><span>강의 의뢰</span></a></li></ol>
   <a class="step next" href="#work" aria-label="다음 화면" hidden></a>
 </nav>
 <main>
@@ -78,6 +78,22 @@
     <noscript><p class="missing">앱 목록을 불러오지 못했습니다. <a class="more" href="/apps/">전체 앱 목록 보기</a></p></noscript>
     <div class="lead"></div>
     <ul class="rest" data-step aria-label="다른 앱"></ul>
+  </div>
+</section>
+
+<section class="screen skills" id="skills">
+  <div class="wrap">
+    <!-- 스킬 목록 시작 -->
+    <!-- .github/scripts/build_pages.py가 skills.json으로 채운다. 직접 고치지 않는다. -->
+    <header data-step><h2>수업과 업무에 쓰는 AI 스킬</h2><p>스킬은 AI에게 일하는 순서를 알려 주는 지침입니다. 직접 만든 16개와 오픈소스에서 가져온 9개로, 가져온 것에는 표시했습니다.</p><a class="more" href="/skills/">스킬 모두 보기</a></header>
+    <div class="kinds">
+      <div data-step><h3>강의 자료</h3><ul><li><a href="/skills/lecture-slidev-deck/"><b>Slidev 강의 덱</b><span>원고를 웹 슬라이드로</span></a></li><li><a href="/skills/lecture-pptx-builder/"><b>교안 PowerPoint</b><span>원고를 PPT 교안으로</span></a></li><li><a href="/skills/lecture-pptx-master-batch/"><b>교안 일괄 수정</b><span>꼬리말과 글꼴 맞춤, PDF</span></a></li><li><a href="/skills/lecture-genspark-outline/"><b>젠스파크 개요와 의견서</b><span>슬라이드 개요와 검토</span></a></li><li><a href="/skills/lecture-data-quiz/"><b>복습 퀴즈</b><span>실습 결과로 만드는 문제</span></a></li></ul></div>
+      <div data-step><h3>글과 미디어</h3><ul><li><a href="/skills/blog-post-publish/"><b>블로그 글</b><span>글쓰기부터 게시 확인까지</span></a></li><li><a href="/skills/humanize-korean/"><b>한국어 글 다듬기</b><span>번역투와 AI 말투 교정 <small>오픈소스</small></span></a></li><li><a href="/skills/eli5/"><b>눈높이 설명</b><span>듣는 사람에 맞춘 풀이 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/text-to-epub/"><b>전자책 변환</b><span>소설 원고를 EPUB으로</span></a></li><li><a href="/skills/youtube-download/"><b>유튜브 받기</b><span>mp3와 mp4 저장, 곡 정보</span></a></li></ul></div>
+      <div data-step><h3>디자인</h3><ul><li><a href="/skills/hallmark/"><b>새 화면 디자인</b><span>주제에 맞는 새 페이지 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/impeccable/"><b>화면 개선</b><span>배치, 글자, 색 점검 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/apple-design/"><b>Apple 스타일 화면</b><span>Apple 지침으로 검토 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/baoyu-infographic/"><b>개념 정리 그림</b><span>자료를 한 장 그림으로 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/baoyu-image-gen/"><b>AI 그림 생성</b><span>설명 글을 그림으로 <small>오픈소스 수정</small></span></a></li></ul></div>
+      <div data-step><h3>기획과 앱 개발</h3><ul><li><a href="/skills/idea-brief/"><b>아이디어 기획</b><span>한 줄 생각을 요청서로</span></a></li><li><a href="/skills/app-prototype/"><b>앱 시제품</b><span>아이디어를 써 볼 앱으로</span></a></li><li><a href="/skills/mcp-builder/"><b>MCP 서버 제작</b><span>AI와 앱을 잇는 서버 <small>오픈소스 수정</small></span></a></li><li><a href="/skills/karpathy-guidelines/"><b>코딩 원칙</b><span>AI의 코딩 실수 예방 <small>오픈소스 수정</small></span></a></li></ul></div>
+      <div data-step><h3>업무 관리</h3><ul><li><a href="/skills/project-home-link/"><b>프로젝트 폴더 연결</b><span>작업 지침 함께 쓰기</span></a></li><li><a href="/skills/office-day-end/"><b>업무 종료</b><span>작업 저장과 인계 자료</span></a></li><li><a href="/skills/office-resume/"><b>업무 재개</b><span>다른 컴퓨터에서 이어 하기</span></a></li><li><a href="/skills/temp-cleanup/"><b>임시 파일 정리</b><span>AI가 남긴 파일 치우기</span></a></li><li><a href="/skills/session-picker/"><b>스킬 고르기</b><span>이번 대화에 쓸 것 선택</span></a></li><li><a href="/skills/guide-review/"><b>지침 공동 검토</b><span>GPT와 Claude의 교차 검토</span></a></li></ul></div>
+    </div>
+    <!-- 스킬 목록 끝 -->
   </div>
 </section>
 
