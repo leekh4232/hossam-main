@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mallang 테마 · Slidev Themes</title>
+<meta name="description" content="「말랑말랑」 강의용 Slidev 테마 mallang: 밝은 바탕, 젤리처럼 둥근 상자와 둥근 제목 글꼴, 파트마다 바뀌는 바탕색, 말하는 호쌤과 설명 그림이 든 _kit 부품과 함께 쓰기">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://hossam.kr/slidev-themes/mallang.html">
+<meta property="og:title" content="mallang 테마 · Slidev Themes">
+<meta property="og:description" content="「말랑말랑」 강의용 Slidev 테마 mallang: 밝은 바탕, 젤리처럼 둥근 상자와 둥근 제목 글꼴, 파트마다 바뀌는 바탕색, 말하는 호쌤과 설명 그림이 든 _kit 부품과 함께 쓰기">
+<meta property="og:url" content="https://hossam.kr/slidev-themes/mallang.html">
+<meta property="og:image" content="https://hossam.kr/slidev-themes/img/mallang-cover.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="manual.css">
+<link rel="stylesheet" href="code.css">
+<link rel="stylesheet" href="../apps/hossam-nav.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "mallang 테마 매뉴얼",
+  "description": "미리보기, 설정, 사이드바, 파트와 바탕색, _kit 부품과 함께 쓰기, 레이아웃, 색과 글꼴, 모든 컴포넌트, 전체 예제.",
+  "url": "https://hossam.kr/slidev-themes/mallang.html",
+  "inLanguage": "ko",
+  "about": {
+    "@type": "SoftwareSourceCode",
+    "name": "Slidev Themes · mallang",
+    "codeRepository": "https://github.com/leekh4232/slidev-themes"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Slidev Themes",
+    "url": "https://hossam.kr/slidev-themes/"
+  }
+}
+</script>
+</head>
+<body>
+<nav class="hossam-nav" data-app="slidev-themes" aria-label="호쌤 사이트"><div><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<aside class="sidebar"><a class="brand" href="./">Slidev Themes</a><nav class="pages" aria-label="문서"><a href="hossam.html">hossam</a><a href="mallang.html" class="current">mallang</a><a href="lab.html">lab</a><a href="jussam.html">jussam</a><a href="cupertino.html">cupertino</a><a href="editorial.html">editorial</a><a href="onair.html">onair</a><a href="noel.html">noel</a><a href="mitten.html">mitten</a><a href="seoga.html">seoga</a><a href="components.html">컴포넌트 갤러리</a><a href="https://github.com/leekh4232/slidev-themes">GitHub</a></nav><nav class="toc" aria-label="이 페이지의 목차"><a href="#preview">미리보기</a><a href="#start">시작하기</a><a href="#sidebar">사이드바와 조작</a><a href="#parts">파트와 바탕색</a><a href="#kit">_kit 부품과 함께 쓰기</a><a href="#layouts">레이아웃</a><a href="#color">색과 글꼴</a><a href="#all">모든 컴포넌트</a><a href="#example">전체 예제</a></nav></aside>
+<main>
+<div class="hero"><h1>mallang 테마 <span class="badge">강의</span></h1><p>「말랑말랑」 강의에 쓰는 밝은 테마다. 젤리처럼 도톰하고 둥근 상자와 둥근 제목 글꼴을 쓰고, 간지를 지날 때마다 바탕색이 바뀌어 지금 어느 파트인지 색으로 알 수 있다. 말하는 호쌤과 움직이는 설명 그림이 든 부품 모음 <code>_kit</code>과 함께 쓴다. 짜임과 단축키, 컴포넌트는 hossam과 같다.</p></div>
+<figure><img src="img/mallang-cover.jpg" alt="표지(cover 레이아웃). 분홍 바탕에 둥근 제목, 오른쪽에는 큰 젤리 앞에서 손을 흔드는 호쌤" loading="lazy"><figcaption>표지(cover 레이아웃). 큰 젤리 앞에 호쌤을 세운다.</figcaption></figure>
+<h2 id="preview">미리보기</h2>
+<p>예제 덱(<a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/mallang-example.md">mallang-example.md</a>)의 쪽을 순서대로 찍었다. 가게와 수치는 모두 가상이다. 클릭 단계가 있는 쪽은 마지막 단계의 모습이다. 그림을 누르면 크게 본다.</p>
+<div class="gallery">
+<figure><a href="img/mallang-cover.jpg"><img src="img/mallang-cover.jpg" alt="cover: 표지. 둥근 제목과 큰 젤리 앞의 호쌤" loading="lazy"></a><figcaption><b>cover</b> 표지. 둥근 제목과 큰 젤리 앞의 호쌤</figcaption></figure>
+<figure><a href="img/mallang-stickers.jpg"><img src="img/mallang-stickers.jpg" alt="_kit · Stickers: 할 일을 한 장씩 붙이는 스티커 카드. 첫 간지 앞은 분홍" loading="lazy"></a><figcaption><b>_kit · Stickers</b> 할 일을 한 장씩 붙이는 스티커 카드. 첫 간지 앞은 분홍</figcaption></figure>
+<figure><a href="img/mallang-section-1.jpg"><img src="img/mallang-section-1.jpg" alt="section: 첫째 간지. 여기부터 민트" loading="lazy"></a><figcaption><b>section</b> 첫째 간지. 여기부터 민트</figcaption></figure>
+<figure><a href="img/mallang-code.jpg"><img src="img/mallang-code.jpg" alt="_kit · CodeTalk: 포도색 코드 창과 형광펜, 실행 결과" loading="lazy"></a><figcaption><b>_kit · CodeTalk</b> 포도색 코드 창과 형광펜, 실행 결과</figcaption></figure>
+<figure><a href="img/mallang-boxes.jpg"><img src="img/mallang-boxes.jpg" alt="_kit · Boxes: 변수에 든 값을 보여 주는 상자" loading="lazy"></a><figcaption><b>_kit · Boxes</b> 변수에 든 값을 보여 주는 상자</figcaption></figure>
+<figure><a href="img/mallang-section-2.jpg"><img src="img/mallang-section-2.jpg" alt="section: 둘째 간지. 여기부터 살구" loading="lazy"></a><figcaption><b>section</b> 둘째 간지. 여기부터 살구</figcaption></figure>
+<figure><a href="img/mallang-machine.jpg"><img src="img/mallang-machine.jpg" alt="_kit · Machine: 입력, 계산, 출력이 차례로 나오는 함수 기계" loading="lazy"></a><figcaption><b>_kit · Machine</b> 입력, 계산, 출력이 차례로 나오는 함수 기계</figcaption></figure>
+<figure><a href="img/mallang-table.jpg"><img src="img/mallang-table.jpg" alt="_kit · 표: 마크다운 표. 온몸으로 선 호쌤이 옆에서 설명" loading="lazy"></a><figcaption><b>_kit · 표</b> 마크다운 표. 온몸으로 선 호쌤이 옆에서 설명</figcaption></figure>
+<figure><a href="img/mallang-section-3.jpg"><img src="img/mallang-section-3.jpg" alt="section: 셋째 간지. 여기부터 하늘" loading="lazy"></a><figcaption><b>section</b> 셋째 간지. 여기부터 하늘</figcaption></figure>
+<figure><a href="img/mallang-lockers.jpg"><img src="img/mallang-lockers.jpg" alt="_kit · Lockers: 배열을 사물함으로 그리고 화살표로 칸을 가리킴" loading="lazy"></a><figcaption><b>_kit · Lockers</b> 배열을 사물함으로 그리고 화살표로 칸을 가리킴</figcaption></figure>
+<figure><a href="img/mallang-blanks.jpg"><img src="img/mallang-blanks.jpg" alt="_kit · Blanks: 형식문자 자리에 값을 채우는 빈칸" loading="lazy"></a><figcaption><b>_kit · Blanks</b> 형식문자 자리에 값을 채우는 빈칸</figcaption></figure>
+<figure><a href="img/mallang-section-4.jpg"><img src="img/mallang-section-4.jpg" alt="section: 넷째 간지. 여기부터 노랑" loading="lazy"></a><figcaption><b>section</b> 넷째 간지. 여기부터 노랑</figcaption></figure>
+<figure><a href="img/mallang-record.jpg"><img src="img/mallang-record.jpg" alt="_kit · Record: 묶음 자료와 표" loading="lazy"></a><figcaption><b>_kit · Record</b> 묶음 자료와 표</figcaption></figure>
+<figure><a href="img/mallang-cells.jpg"><img src="img/mallang-cells.jpg" alt="_kit · Cells: 칸 수로 견주는 크기" loading="lazy"></a><figcaption><b>_kit · Cells</b> 칸 수로 견주는 크기</figcaption></figure>
+<figure><a href="img/mallang-section-5.jpg"><img src="img/mallang-section-5.jpg" alt="section: 다섯째 간지. 여기부터 보라" loading="lazy"></a><figcaption><b>section</b> 다섯째 간지. 여기부터 보라</figcaption></figure>
+<figure><a href="img/mallang-func.jpg"><img src="img/mallang-func.jpg" alt="_kit · Func: 값이 들어가고 결과가 나오는 함수" loading="lazy"></a><figcaption><b>_kit · Func</b> 값이 들어가고 결과가 나오는 함수</figcaption></figure>
+<figure><a href="img/mallang-ring.jpg"><img src="img/mallang-ring.jpg" alt="_kit · Ring: 끝에서 처음으로 돌아가는 숫자 고리. 문제를 알리는 분홍 말풍선" loading="lazy"></a><figcaption><b>_kit · Ring</b> 끝에서 처음으로 돌아가는 숫자 고리. 문제를 알리는 분홍 말풍선</figcaption></figure>
+<figure><a href="img/mallang-default.jpg"><img src="img/mallang-default.jpg" alt="default: 보통 쪽. 흰 바탕에 hossam의 밝은 모양" loading="lazy"></a><figcaption><b>default</b> 보통 쪽. 흰 바탕에 hossam의 밝은 모양</figcaption></figure>
+<figure><a href="img/mallang-closing.jpg"><img src="img/mallang-closing.jpg" alt="cover: 마무리 쪽. 호쌤을 왼쪽에 세운 표지" loading="lazy"></a><figcaption><b>cover</b> 마무리 쪽. 호쌤을 왼쪽에 세운 표지</figcaption></figure>
+</div>
+<h2 id="start">시작하기</h2>
+<p>저장소를 받은 뒤(<code>git clone https://github.com/leekh4232/slidev-themes.git</code>) 첫 슬라이드의 프런트매터에 테마와 <code>_kit</code>의 경로를 적는다. <code>theme</code>은 md 파일이 있는 폴더에서 시작하는 경로이고, <code>addons</code>의 <code>@/</code>도 같은 폴더를 뜻한다.</p>
+<pre><code class="language-md">---
+theme: ./slidev-themes/mallang
+addons:
+  - '@/slidev-themes/_kit'
+colorMode: light        # 이 테마의 기본 쓰임
+fontScale: 1.2          # _kit 부품의 크기 기준
+title: 말랑말랑 코딩 · 붕어빵 가게 계산기   # " · " 앞은 표지 머리말
+layout: cover
+---
+
+# 붕어빵 가게 계산기
+
+주문부터 마감까지, 코드로 차린 작은 가게
+
+&lt;p class="sub"&gt;말랑말랑 코딩 · 맛보기&lt;/p&gt;
+
+&lt;Teacher pose="wave" /&gt;</code></pre>
+<table><thead><tr><th>옵션</th><th>값</th><th>기본</th></tr></thead><tbody><tr><td><code>colorMode</code></td><td><code>light</code>를 적는다. 밝은 바탕에 맞춘 색만 정해 둔 테마라, 어두운 테마용 색 묶음은 따로 없다</td><td>처음 한 번 어둡게, 그 뒤엔 마지막에 고른 테마</td></tr><tr><td><code>addons</code></td><td><code>_kit</code> 폴더의 경로. 호쌤과 설명 그림을 쓰지 않는 덱에서는 뺀다</td><td>-</td></tr><tr><td><code>fontScale</code></td><td>본문 배율(0.6~2). <code>_kit</code>을 쓰는 덱은 <code>1.2</code>로 고정한다. 글자와 창의 크기를 이 배율에 맞춰 두었다</td><td>마지막에 고른 배율</td></tr><tr><td><code>exportDark</code></td><td><code>false</code>면 PDF · PNG 내보내기를 밝은 테마로. <code>colorMode: light</code>를 적었으면 생략해도 밝게 나온다</td><td><code>true</code>(<code>colorMode</code>를 적었으면 그 테마)</td></tr><tr><td><code>sidebar</code></td><td><code>true</code>면 발표 화면 왼쪽에 목차 사이드바, <code>false</code>면 슬라이드만</td><td><code>true</code></td></tr><tr><td><code>manuscript</code></td><td>사이드바의 📄 원고 버튼</td><td><code>true</code></td></tr></tbody></table>
+<p>테마 폴더와 <code>_kit</code>은 저장소의 <code>_core/</code>를 함께 쓴다. 따로 옮길 때는 세 폴더를 같은 부모 폴더에 둔다.</p>
+<h2 id="sidebar">사이드바와 조작</h2>
+<p>목차 사이드바와 단축키, 원고 보기, 넘침 표시는 hossam과 같다. 자세한 설명은 <a href="hossam.html#sidebar">hossam 매뉴얼</a>에 있다.</p>
+<table><thead><tr><th>키</th><th>동작</th></tr></thead><tbody><tr><td><kbd>→</kbd> <kbd>Space</kbd></td><td>다음. 클릭 단계가 있으면 한 단계씩</td></tr><tr><td><kbd>←</kbd></td><td>이전 쪽. 클릭 단계를 되돌리지 않고 바로 앞 쪽으로</td></tr><tr><td><kbd>s</kbd></td><td>사이드바 접기 · 펼치기</td></tr><tr><td><kbd>a</kbd></td><td>애니메이션 켬 · 끔</td></tr><tr><td><kbd>d</kbd></td><td>밝은 · 어두운 테마 전환</td></tr><tr><td><kbd>+</kbd> <kbd>-</kbd> <kbd>0</kbd></td><td>본문 확대 · 축소 · 기본 배율</td></tr></tbody></table>
+<h2 id="parts">파트와 바탕색</h2>
+<p>바탕색은 앞에 나온 간지(<code>layout: section</code>)의 수로 정해진다. 간지를 하나 넣으면 그 간지부터 다음 간지 앞까지가 한 파트이고, 색을 따로 적을 것은 없다. 여섯 번째 간지는 분홍으로 돌아가고 그 뒤로 같은 순서가 되풀이된다.</p>
+<table><thead><tr><th>파트</th><th>색</th><th>바탕</th><th>언덕</th><th>젤리 · 상자의 아랫선</th><th>짙은 글자</th></tr></thead><tbody><tr><td>첫 간지 앞(표지 · 도입)</td><td>분홍</td><td><code>#ffeef0</code></td><td><code>#ffd3da</code></td><td><code>#ff9fb2</code></td><td><code>#b3365a</code></td></tr><tr><td>1</td><td>민트</td><td><code>#e6f8f1</code></td><td><code>#bdebda</code></td><td><code>#6fd8b5</code></td><td><code>#14735a</code></td></tr><tr><td>2</td><td>살구</td><td><code>#fff1e1</code></td><td><code>#ffd8b3</code></td><td><code>#ffb072</code></td><td><code>#a34e0d</code></td></tr><tr><td>3</td><td>하늘</td><td><code>#e6f3ff</code></td><td><code>#c0e0ff</code></td><td><code>#78bdf8</code></td><td><code>#1c5f9e</code></td></tr><tr><td>4</td><td>노랑</td><td><code>#fff8d8</code></td><td><code>#ffe990</code></td><td><code>#ffd148</code></td><td><code>#7d5b00</code></td></tr><tr><td>5</td><td>보라</td><td><code>#f2ecff</code></td><td><code>#dacbff</code></td><td><code>#b69af7</code></td><td><code>#5e3fb0</code></td></tr></tbody></table>
+<pre><code class="language-md">---
+layout: section
+eyebrow: PART 1
+---
+
+# 재료 준비
+
+가게 문을 열고 반죽을 세는 코드
+
+&lt;Teacher pose="up" /&gt;</code></pre>
+<div class="two"><figure><img src="img/mallang-section-1.jpg" alt="첫째 간지. 민트 바탕" loading="lazy"><figcaption>첫째 간지부터 민트</figcaption></figure>
+<figure><img src="img/mallang-section-2.jpg" alt="둘째 간지. 살구 바탕" loading="lazy"><figcaption>둘째 간지부터 살구</figcaption></figure></div>
+<ul><li>색이 바뀌는 쪽: <code>cover</code>, <code>section</code>, <code>_kit</code>의 <code>kit</code>과 <code>paper: false</code>를 적은 <code>sketch</code></li><li>색이 바뀌지 않는 쪽: 그 밖의 레이아웃(흰 바탕), 종이 질감 그대로인 <code>sketch</code></li><li>쪽 프런트매터의 <code>part</code>와 다른 값: <code>part</code>는 상단 바에 적는 번호이고 바탕색과 관계없음</li></ul>
+<h2 id="kit">_kit 부품과 함께 쓰기</h2>
+<p>본문 쪽은 <code>layout: kit</code>으로 만든다. 제목과 내용, 호쌤, 말풍선의 자리를 틀이 정하고, 내용은 모두 프런트매터에 적는다. 키를 한 번 누를 때마다 그림 하나와 그것을 설명하는 말 하나가 함께 바뀐다. 모든 부품과 항목은 <a href="https://github.com/leekh4232/slidev-themes/blob/main/KIT.md">KIT.md</a>에 있다.</p>
+<table><thead><tr><th>보여 줄 것</th><th>부품</th><th>적는 곳</th></tr></thead><tbody><tr><td>말하는 호쌤</td><td><code>Teacher</code></td><td><code>pose</code> · <code>at</code> · <code>say</code></td></tr><tr><td>할 일, 특징, 정리 카드</td><td><code>Stickers</code></td><td><code>cards</code></td></tr><tr><td>표</td><td>마크다운 표</td><td>본문</td></tr><tr><td>입력, 계산, 출력</td><td><code>Machine</code></td><td><code>machine</code></td></tr><tr><td>크기 견주기</td><td><code>Cells</code></td><td><code>rows</code></td></tr><tr><td>끝이 이어지는 범위</td><td><code>Ring</code></td><td><code>ring</code></td></tr><tr><td>코드와 실행 결과</td><td><code>CodeTalk</code></td><td><code>code</code> · <code>steps</code></td></tr><tr><td>변수에 든 값</td><td><code>Boxes</code></td><td><code>steps[].boxes</code></td></tr><tr><td>배열, 리스트, 2차원 표</td><td><code>Lockers</code></td><td><code>steps[].lockers</code></td></tr><tr><td>글자 하나하나의 자리</td><td><code>Slots</code></td><td><code>steps[].slots</code></td></tr><tr><td>함수의 입력과 결과</td><td><code>Func</code></td><td><code>steps[].func</code></td></tr><tr><td>묶음 자료, 객체, 표의 행</td><td><code>Record</code></td><td><code>steps[].rec</code></td></tr><tr><td>문장 속 형식문자 빈칸</td><td><code>Blanks</code></td><td><code>blank</code></td></tr><tr><td>메모리 주소와 포인터</td><td><code>Memory</code></td><td><code>steps[].mem</code></td></tr><tr><td>손그림을 조각씩</td><td><code>layout: sketch</code></td><td>본문의 <code>&lt;img&gt;</code></td></tr></tbody></table>
+<pre><code class="language-md">---
+layout: kit
+at: left                 # 호쌤의 자리. left · right · tall-left · tall-right
+pose: think              # 호쌤의 동작
+clicks: 1                # steps 개수에서 1을 뺀 수
+title: '#03. 반죽 세어 두기'
+file: shop.c
+code: |
+  int dough = 40;
+  int bean = 25;
+steps:
+  - { line: 1, boxes: [{ name: dough, type: int, value: 40, tone: green }], say: '반죽 40개를 `dough` 상자에 넣어요.' }
+  - { line: 2, boxes: [{ name: dough, type: int, value: 40 }, { name: bean, type: int, value: 25, tone: green }], say: '팥은 25개. 상자를 **하나 더** 만들어요.' }
+---</code></pre>
+<div class="two"><figure><img src="img/mallang-boxes.jpg" alt="코드 창 아래의 변수 상자 두 개" loading="lazy"><figcaption>코드 창과 변수 상자</figcaption></figure>
+<figure><img src="img/mallang-lockers.jpg" alt="배열 사물함과 칸을 가리키는 화살표" loading="lazy"><figcaption>코드 창과 배열 사물함</figcaption></figure></div>
+<h2 id="layouts">레이아웃</h2>
+<p>모든 테마와 같은 레이아웃 11종에 <code>_kit</code>의 두 가지를 더해 쓴다. <code>cover</code>와 <code>section</code>만 이 테마의 모양이고, 나머지 아홉 가지는 hossam의 밝은 모양 그대로다.</p>
+<table><thead><tr><th>레이아웃</th><th>이 테마의 모양</th><th>프런트매터</th></tr></thead><tbody><tr><td><code>cover</code></td><td>표지와 마무리. 가운데 정렬 제목, 큰 젤리 하나와 작은 젤리 둘, 바닥의 언덕. 본문 끝에 <code>&lt;Teacher at="left" /&gt;</code>를 두면 좌우가 바뀐다</td><td><code>eyebrow</code> · <code>author</code></td></tr><tr><td><code>section</code></td><td>간지. 왼쪽 정렬 제목과 알약 모양 머리말. 여기부터 새 파트</td><td><code>eyebrow</code></td></tr><tr><td><code>kit</code></td><td><code>_kit</code>의 본문 쪽</td><td><a href="https://github.com/leekh4232/slidev-themes/blob/main/KIT.md">KIT.md</a></td></tr><tr><td><code>sketch</code></td><td><code>_kit</code>의 손그림 쪽. 밝은 종이 질감</td><td><code>title</code> · <code>paper</code></td></tr><tr><td><code>default</code></td><td>본문. 적지 않으면 이것</td><td>-</td></tr><tr><td><code>cards</code></td><td>카드 격자(<a href="hossam.html#l-cards">예</a>)</td><td><code>cols</code></td></tr><tr><td><code>magazine</code></td><td>왼쪽 글, 오른쪽 <code>::right::</code> 칸(<a href="hossam.html#l-magazine">예</a>)</td><td>-</td></tr><tr><td><code>infographic</code></td><td>제목은 위, 나머지는 가운데 무대(<a href="hossam.html#l-infographic">예</a>)</td><td>-</td></tr><tr><td><code>stage</code></td><td>조명 바탕의 무대(<a href="hossam.html#l-stage">예</a>)</td><td><code>title</code> · <code>mascot</code> · <code>who</code></td></tr><tr><td><code>video</code></td><td>동영상 한 쪽 가득(<a href="hossam.html#l-video">예</a>)</td><td><code>clip</code> · <code>start</code> · <code>end</code></td></tr><tr><td><code>blocks</code></td><td><code>###</code> 소제목마다 칸(<a href="editorial.html#l-blocks">예</a>)</td><td><code>cols</code></td></tr><tr><td><code>place</code></td><td>장소 하나의 개요(<a href="mitten.html#place">예</a>)</td><td><code>no</code> · <code>kind</code> · <code>region</code> · <code>image</code></td></tr><tr><td><code>photos</code></td><td>사진 3~6장(<a href="mitten.html#photos">예</a>)</td><td><code>photos</code></td></tr></tbody></table>
+<h3 id="l-head">상단 바 · 진행자 · 보드</h3>
+<p>모든 테마의 모든 레이아웃이 같은 쪽 프런트매터를 읽고, 그 테마의 색 · 글꼴 · 모서리로 그린다. <code>series</code> · <code>part</code> · <code>label</code> · <code>badge</code>를 하나도 적지 않으면 바를 그리지 않는다. 진행자와 로봇은 <code>video</code>를 뺀 레이아웃에서, 보드는 <code>default</code>에서 쓴다.</p>
+<table><thead><tr><th>프런트매터</th><th>뜻</th><th>예</th></tr></thead><tbody><tr><td><code>series</code></td><td>바 왼쪽 초록 딱지. 시리즈 · 발표 이름</td><td><code>양말 실종 사건</code></td></tr><tr><td><code>part</code></td><td>파트 번호. <code>Part 01</code> 꼴로 보인다</td><td><code>2</code></td></tr><tr><td><code>label</code></td><td>바에 적는 쪽 제목</td><td><code>용의자 셋</code></td></tr><tr><td><code>badge</code></td><td>바 오른쪽 노란 딱지. 기준 · 출처 같은 한마디</td><td><code>가상 사례</code></td></tr><tr><td><code>head</code></td><td>큰 제목. 본문의 <code># 제목</code> 대신 쓴다. 글 하나 또는 단계별 배열이고, <code>**초록**</code> · <code>*빨강*</code>으로 강조한다. 배열이면 <code>clicks</code>에 단계 수를 적는다</td><td><code>['또 *한 짝*이 없다', '**집 안**에 있다']</code></td></tr><tr><td><code>bar</code></td><td><code>false</code>면 <code>series</code> 등을 적어도 상단 바를 그리지 않는다. 덱 머리말 <code>defaults</code>에 두면 덱 전체에 적용된다</td><td><code>false</code></td></tr><tr><td><code>host</code></td><td>진행자 칸을 붙인다. <code>right</code> · <code>left</code>. 본문은 그 자리만큼 비켜난다. <code>hostSrc</code>(그림 · 영상 경로) · <code>hostName</code>(이름표) · <code>talk</code>(들썩임) · <code>hostCamera</code>(<a href="onair.html#camera">웹캠</a>)를 함께 쓴다</td><td><code>right</code></td></tr><tr><td><code>bot</code></td><td>픽셀 로봇을 왼쪽 아래에 세운다(<code>host: left</code>면 오른쪽 아래). <code>mood</code>(표정, 단계별 배열) · <code>botTag</code>(이름표)를 함께 쓴다</td><td><code>true</code></td></tr><tr><td><code>board</code></td><td><code>default</code> 쪽의 본문을 가운데 보드(1000 × 500)에 그린다. 안의 좌표는 보드 기준 px. <code>false</code>면 같은 자리에 판 없이 그린다</td><td><code>true</code></td></tr><tr><td><code>camera</code></td><td>보드 안 화면 확대. <code>배율 가로위치 세로위치</code>를 단계별로 적는다. 적으면 <code>board</code>가 없어도 보드 쪽이 된다</td><td><code>['1', '1.3 30% 50%']</code></td></tr></tbody></table>
+<p>요소에 <code>class="in"</code>을 주면 쪽이 열릴 때 아래에서 떠오르고, <code>d1</code> ~ <code>d5</code>를 함께 주면 나타나는 순서가 늦춰진다.</p>
+<pre><code class="language-md">---
+series: 양말 실종 사건
+label: 용의자 셋
+badge: 가상 사례
+clicks: 1
+head: [&#x27;또 *한 짝*이 없다&#x27;, &#x27;**집 안**에 있다&#x27;]
+---
+
+&lt;Card class="in" title="침대 밑" /&gt;
+&lt;Card class="in d1" title="세탁기 문 틈" /&gt;</code></pre>
+<h3 id="l-classes">배치 · 글자 클래스</h3>
+<p>모든 테마에서 같은 이름으로 쓴다.</p>
+<table><thead><tr><th>클래스</th><th>뜻</th></tr></thead><tbody><tr><td><code>.row</code> · <code>.col</code></td><td>안의 칸을 같은 폭으로 나란히 · 세로로 쌓기</td></tr><tr><td><code>.g2</code> · <code>.g3</code> · <code>.g4</code></td><td>두 · 세 · 네 칸 격자. <code>default</code> 쪽에 바로 두면 남은 높이를 채운다</td></tr><tr><td><code>.fill</code></td><td>남은 높이 채우기</td></tr><tr><td><code>.center</code> · <code>.pad</code></td><td>보드 한가운데에 세로로 모으기 · 보드 안쪽 여백(26px 30px)</td></tr><tr><td><code>.grn</code>(<code>.g</code>) · <code>.amb</code> · <code>.blu</code> · <code>.red</code>(<code>.r</code>) · <code>.mute</code></td><td>글자 색(초록 · 노랑 · 파랑 · 빨강 · 회색). 그 테마의 색으로 보인다</td></tr><tr><td><code>.mono</code> · <code>.sm</code> · <code>.big</code></td><td>고정폭 글꼴 · 작은 글(17px) · 큰 숫자(56px)</td></tr><tr><td><code>v-click</code></td><td>그 단계에 살짝 튀어 오르며 나타남</td></tr></tbody></table>
+<h2 id="color">색과 글꼴</h2>
+<p>겉모습은 <code>mallang/styles/mallang.css</code> 한 파일에 있다. 파트별 색은 <code>[data-part]</code>마다 변수 네 개로 정한다: 바탕 <code>--milk</code>, 언덕 <code>--hill</code>, 젤리와 상자의 아랫선 <code>--jelly</code>, 짙은 글자 <code>--deep</code>. 글자색은 모든 파트에서 같다.</p>
+<table><thead><tr><th>쓰임</th><th>값</th></tr></thead><tbody><tr><td>제목 · 본문</td><td><code>#2b2a4c</code></td></tr><tr><td>보조 글</td><td><code>#5f5d86</code></td></tr><tr><td>코드 창</td><td><code>#2d2a4a</code></td></tr></tbody></table>
+<table><thead><tr><th>글꼴</th><th>쓰는 곳</th></tr></thead><tbody><tr><td>Jua</td><td>표지 · 간지 · <code>_kit</code> 쪽의 제목과 머리말, 그림 속 큰 글자</td></tr><tr><td>Pretendard</td><td>본문 · 말풍선 · 보통 쪽의 제목</td></tr><tr><td>JetBrains Mono</td><td>코드</td></tr></tbody></table>
+<p>글꼴은 인터넷에서 불러온다. PDF와 PNG로 내보낼 때는 상자 그림자가 꺼지므로, 젤리의 두께는 그림자가 아니라 아래쪽 테두리로 그린다.</p>
+<h2 id="all">모든 컴포넌트</h2>
+<p>모든 테마가 같은 컴포넌트 77종을 쓴다. 다른 테마 매뉴얼에 실린 컴포넌트도 이 덱에 프롭 그대로 쓰면 hossam의 밝은 모양에 이 테마의 글자색으로 그려진다. 덱 머리말에 따로 적을 것은 없다. 각 컴포넌트의 프롭과 예는 아래 표의 매뉴얼에 있고, 테마마다 그린 모양은 <a href="components.html">컴포넌트 갤러리</a>에서 탭을 바꿔 가며 견줘 볼 수 있다.</p>
+<table><thead><tr><th>처음 만든 테마</th><th>쓰임</th><th>컴포넌트</th><th>프롭 설명</th></tr></thead><tbody><tr><td>hossam</td><td>기본 상자 · 개념 · 그림</td><td><code>Grid</code> · <code>Callout</code> · <code>Prompt</code> · <code>Output</code> · <code>Steps</code> · <code>Flow</code> · <code>Timeline</code> · <code>Stat</code> · <code>Tile</code> · <code>Core</code> · <code>Chip</code> · <code>YoutubeCard</code> · <code>Punch</code> · <code>Strike</code> · <code>Versus</code> · <code>Quote</code> · <code>DoDont</code> · <code>Pick</code> · <code>Mascot</code> · <code>Glyph</code> · <code>AgentLoop</code></td><td><a href="hossam.html#components">hossam 매뉴얼</a></td></tr><tr><td>onair</td><td>카드 · 보드 · 영상</td><td><code>Card</code> · <code>Metric</code> · <code>Bars</code> · <code>Clip</code> · <code>Host</code> · <code>Pill</code> · <code>NodeFlow</code> · <code>Cursor</code> · <code>Chat</code> · <code>Gantt</code> · <code>Win</code> · <code>Stamp</code> · <code>Bot</code> · <code>SeriesBar</code> · <code>StepHead</code></td><td><a href="onair.html#components">onair 매뉴얼</a></td></tr><tr><td>jussam</td><td>발표 · 차트</td><td><code>Panel</code> · <code>Kicker</code> · <code>Note</code> · <code>Hero</code> · <code>Agenda</code> · <code>NumList</code> · <code>Item</code> · <code>BeforeAfter</code> · <code>Side</code> · <code>Gauge</code> · <code>Slope</code> · <code>Funnel</code> · <code>Branch</code> · <code>HBar</code> · <code>Meter</code> · <code>ColBars</code> · <code>Mul</code> · <code>Formula</code> · <code>Figure</code> · <code>Roadmap</code> · <code>NodeMap</code> · <code>Eras</code> · <code>Spacer</code></td><td><a href="jussam.html#components">jussam 매뉴얼</a></td></tr><tr><td>editorial</td><td>보고서 인포그래픽</td><td><code>Review</code> · <code>Trend</code> · <code>Dumbbell</code> · <code>Lanes</code> · <code>VarGrid</code> · <code>Hypo</code> · <code>HypoGrid</code> · <code>Stats</code> · <code>Checklist</code> · <code>StepTrack</code> · <code>Donut</code> · <code>Waffle</code> · <code>CanCannot</code></td><td><a href="editorial.html#components">editorial 매뉴얼</a></td></tr><tr><td>lab</td><td>실습 문제</td><td><code>Problem</code></td><td><a href="lab.html#components">lab 매뉴얼</a></td></tr><tr><td>seoga</td><td>책 쪽</td><td><code>Reading</code> · <code>Shelf</code> · <code>Night</code> · <code>Moves</code></td><td><a href="seoga.html#book">seoga 매뉴얼</a></td></tr></tbody></table>
+<h3 id="all-pick">이름 하나, 모양 여럿</h3>
+<p>아래 다섯 이름은 받은 프롭을 보고 그릴 모양을 고른다. 프롭이 겹치지 않으므로 테마마다 쓰던 대로 쓰면 예전과 같은 모양이 나온다. 모양을 가를 프롭이 하나도 없을 때만 테마에 따라 기본 모양이 다르다.</p>
+<table><thead><tr><th>이름</th><th>프롭 → 모양</th><th>가를 프롭이 없을 때</th></tr></thead><tbody><tr><td><code>Card</code></td><td><code>label</code> · <code>title</code> · <code>num</code> · <code>kind</code> · <code>glow</code> → onair 카드 / <code>k</code> · <code>t</code> · <code>acc</code> · <code>sm</code> · <code>lg</code> · <code>dim</code> → Panel</td><td>jussam · cupertino · noel · mitten · seoga는 Panel, 그 밖은 onair 카드</td></tr><tr><td><code>Bars</code></td><td><code>rows</code> → onair 가로 막대 / <code>labels</code> · <code>groups</code> → ColBars / <code>items</code> → editorial 비율 막대</td><td>onair 가로 막대</td></tr><tr><td><code>Flow</code></td><td><code>&lt;li&gt;</code> 슬롯 → Steps 흐름도 / <code>nodes</code> · <code>edges</code> → NodeFlow / <code>steps</code> → editorial 단계 카드</td><td>Steps 흐름도</td></tr><tr><td><code>Stat</code></td><td><code>value</code> · <code>unit</code> · <code>label</code> → 큰 숫자 타일 / <code>n</code> · <code>fill</code> → 눈금 막대 카드 / <code>v</code> · <code>top</code> · <code>sub</code> → Metric</td><td>onair는 Metric, 그 밖은 큰 숫자 타일</td></tr><tr><td><code>Chip</code></td><td><code>color</code>, <code>kind</code>=fill · outline · dashed → hossam 칩 / <code>kind</code>=grn · amb · blu · red · gray, <code>dot</code> → Pill</td><td>onair는 Pill, 그 밖은 hossam 칩</td></tr></tbody></table>
+<p>예전 이름 <code>OnairChip</code> · <code>OnairFlow</code> · <code>OnairStat</code>도 모든 테마에서 <code>Pill</code> · <code>NodeFlow</code> · <code>Metric</code>을 가리킨다. 다른 테마에서 온 컴포넌트는 처음 만든 테마의 글자 크기에 맞춰 만들어져 있어, 쪽 안에서 크기가 조금 다르게 보일 수 있다.</p>
+<h2 id="example">전체 예제</h2>
+<p>위 미리보기를 만든 덱이다. 원본은 <a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/mallang-example.md">mallang-example.md</a>.</p>
+<pre><code class="language-md">---
+theme: ../../mallang
+addons:
+  - '@/../../_kit'
+colorMode: light
+fontScale: 1.2
+title: 말랑말랑 코딩 · 붕어빵 가게 계산기
+layout: cover
+---
+
+&lt;!--
+mallang 테마 예제 덱 (가상의 가게와 수치). 표지 · 간지 · _kit 쪽(layout: kit)의 바탕색이 파트마다 바뀐다.
+파트 번호는 따로 적지 않는다. 앞에 나온 간지(layout: section)의 수로 정해진다: 표지 분홍 → 1 민트 → 2 살구 → 3 하늘 → 4 노랑 → 5 보라, 여섯 번째 간지부터 분홍으로 돌아가 되풀이
+_kit 부품(Teacher · Stickers · CodeTalk · Boxes · Machine · Lockers · Blanks · Record · Cells · Func · Ring)의 프런트매터는 KIT.md 에 있다
+헤더 옵션: colorMode: light(이 테마의 기본 쓰임) · fontScale: 1.2(_kit 의 크기 기준) · sidebar · exportDark · manuscript
+--&gt;
+
+# 붕어빵 가게 계산기
+
+주문부터 마감까지, 코드로 차린 작은 가게
+
+&lt;p class="sub"&gt;말랑말랑 코딩 · 맛보기&lt;/p&gt;
+
+&lt;Teacher pose="wave" /&gt;
+
+---
+layout: kit
+at: left
+pose: open
+clicks: 2
+title: '#01. 오늘 할 일'
+cards:
+  - { icon: 🐟, title: 재료 준비, text: 반죽의 양 적어 두기 }
+  - { icon: 🧮, title: 가격 계산, text: 개수만 넣으면 끝 }
+  - { icon: 🧾, title: 주문과 마감, text: 하루치 주문 더하기 }
+steps:
+  - say: '작은 붕어빵 가게를 열어 봐요. 먼저 **재료**부터!'
+  - say: '손님이 몇 개를 사든 **가격**이 바로 나와야 해요.'
+  - say: '문을 닫을 때는 하루 동안 받은 주문을 모두 더해요.'
+---
+
+---
+layout: section
+eyebrow: PART 1
+---
+
+# 재료 준비
+
+가게 문을 열고 반죽을 세는 코드
+
+&lt;Teacher pose="up" /&gt;
+
+---
+layout: kit
+at: right
+pose: type
+clicks: 2
+title: '#02. 첫 인사'
+file: shop.c
+code: |
+  #include &lt;stdio.h&gt;
+
+  int main() {
+      printf("어서 오세요!\n");
+      return 0;
+  }
+steps:
+  - { line: 4, say: '손님에게 건넬 인사를 **한 줄** 적었어요.' }
+  - { line: 4, part: 'printf', say: '`printf`는 화면에 글을 보여 주는 명령이에요.' }
+  - { line: 4, tone: green, out: "어서 오세요!\n", say: '실행하면 인사가 나와요. 가게 문이 열렸어요!' }
+---
+
+---
+layout: kit
+at: left
+pose: think
+clicks: 2
+title: '#03. 반죽 세어 두기'
+file: shop.c
+code: |
+  int dough = 40;
+  int bean = 25;
+  dough = dough - 3;
+steps:
+  - { line: 1, boxes: [{ name: dough, type: int, value: 40, tone: green }], say: '반죽 40개를 `dough` 상자에 넣어요.' }
+  - { line: 2, boxes: [{ name: dough, type: int, value: 40 }, { name: bean, type: int, value: 25, tone: green }], say: '팥은 25개. 상자를 **하나 더** 만들어요.' }
+  - { line: 3, boxes: [{ name: dough, type: int, value: 37, tone: green }, { name: bean, type: int, value: 25 }], say: '세 개를 구우면 반죽이 **37**로 줄어요.' }
+---
+
+---
+layout: section
+eyebrow: PART 2
+---
+
+# 가격 계산
+
+개수를 넣으면 값이 나오는 기계
+
+&lt;Teacher pose="ok" /&gt;
+
+---
+layout: kit
+at: left
+pose: go
+clicks: 3
+title: '#04. 가격 기계'
+machine: { name: 가격, rule: 개수 × 800, input: '3', calc: 3 × 800, output: '2400' }
+steps:
+  - say: '팥 붕어빵은 하나에 800원이에요.'
+  - say: '손님이 **세 개**를 주문했어요.'
+  - say: '기계 안에서 3에 800을 곱해요.'
+  - say: '모두 **2400원**이에요!'
+---
+
+---
+layout: kit
+at: tall-right
+pose: point
+title: '#05. 오늘의 가격표'
+say: '맛마다 가격이 달라요. **고구마**가 제일 비싸네요.'
+---
+
+| 맛 | 한 개 | 세 개 |
+| --- | --- | --- |
+| 팥 | 800원 | 2400원 |
+| 슈크림 | 1000원 | 3000원 |
+| 고구마 | 1200원 | 3600원 |
+
+---
+layout: section
+eyebrow: PART 3
+---
+
+# 주문 받기
+
+줄을 선 손님의 주문을 차례로 읽기
+
+&lt;Teacher pose="three" /&gt;
+
+---
+layout: kit
+at: right
+pose: click
+clicks: 2
+title: '#06. 주문 더하기'
+file: shop.c
+room: 150
+code: |
+  int order[] = {3, 5, 2, 4};
+  for (int i=0; i&lt;4; i++) {
+      sum += order[i];
+  }
+steps:
+  - { line: 1, lockers: [{ name: order, cells: [3, 5, 2, 4], side: [{ name: sum, value: 0 }] }], say: '손님 네 명의 주문을 사물함에 담아요.' }
+  - { line: 3, lockers: [{ name: order, cells: [3, 5, 2, 4], at: { i: 0 }, on: [0], side: [{ name: sum, value: 3, tone: green }] }], say: '첫 손님은 **세 개**. `sum`이 3이 돼요.' }
+  - { line: 3, tone: green, lockers: [{ name: order, cells: [3, 5, 2, 4], at: { i: 3 }, on: [3], done: [0, 1, 2], side: [{ name: sum, value: 14, tone: green }] }], say: '마지막 손님까지 더하면 모두 **14개**예요.' }
+---
+
+&lt;Lockers /&gt;
+
+---
+layout: kit
+at: left
+pose: good
+clicks: 3
+title: '#07. 영수증 한 줄'
+file: shop.c
+code: |
+  printf("%s %d개, %d원", name, count, total);
+blank: { text: '%s %d개, %d원', vals: [{ name: name, value: 슈크림 }, { name: count, value: 2 }, { name: total, value: 2000 }] }
+steps:
+  - { line: 1, say: '영수증에는 **빈칸**이 세 개 있어요.' }
+  - { line: 1, part: 'name', put: 1, say: '분홍 빈칸에는 맛 이름이 들어가요.' }
+  - { line: 1, part: 'count', put: 2, say: '하늘색 빈칸에는 개수!' }
+  - { line: 1, part: 'total', tone: green, put: 3, say: '마지막은 금액이에요. 영수증이 **완성**됐어요.' }
+---
+
+---
+layout: section
+eyebrow: PART 4
+---
+
+# 가게 키우기
+
+메뉴판과 봉투도 코드로 정리
+
+&lt;Teacher pose="cheer" /&gt;
+
+---
+layout: kit
+at: left
+pose: open
+clicks: 1
+title: '#08. 메뉴판 만들기'
+steps:
+  - { rec: [[{ name: menu1, type: Menu, f: [{ name: name, v: 팥, kind: str }, { name: price, v: 800, kind: int }, { name: stock, v: 25, kind: int }] }]], say: '이름, 가격, 남은 개수를 **한 묶음**으로 만들어요.' }
+  - { rec: [[{ name: menu, heads: [name, price, stock], kinds: [str, int, int], rows: [[팥, 800, 25], [슈크림, 1000, 18], [고구마, 1200, 9]], on: [2] }]], say: '묶음을 쌓으면 메뉴판! **고구마**는 아홉 개 남았어요.' }
+---
+
+&lt;Record /&gt;
+
+---
+layout: kit
+at: right
+pose: tiny
+clicks: 2
+title: '#09. 봉투의 크기'
+rows:
+  - { name: small, cells: 2, note: 두 개 }
+  - { name: medium, cells: 4, note: 네 개 }
+  - { name: large, cells: 8, note: 여덟 개 }
+steps:
+  - say: '작은 봉투에는 **두 개**가 들어가요.'
+  - say: '중간 봉투는 그 두 배예요.'
+  - say: '큰 봉투는 **여덟 개**. 열네 개는 큰 봉투 두 장이 필요해요.'
+---
+
+---
+layout: section
+eyebrow: PART 5
+---
+
+# 하루 마감
+
+번호표를 정리하고 오늘 번 돈 확인
+
+&lt;Teacher pose="good" /&gt;
+
+---
+layout: kit
+at: left
+pose: up
+clicks: 2
+title: '#10. 마감 함수'
+steps:
+  - { func: { args: [{ v: 14 }], fn: { name: close, params: [{ name: 'n', type: int, v: null }], run: 'n * 800', out: null } }, say: '오늘 판 개수를 마감 기계에 넣어요.' }
+  - { func: { args: [{ v: 14 }], fn: { name: close, params: [{ name: 'n', type: int, v: 14 }], run: '14 * 800', out: null } }, say: '`n`이 **14**가 되고 곱셈이 시작돼요.' }
+  - { func: { args: [{ v: 14 }], fn: { name: close, params: [{ name: 'n', type: int, v: 14 }], run: '14 * 800', out: { v: 11200, tone: green } } }, say: '모두 팥이라면 오늘 번 돈은 **11200원**이에요.' }
+---
+
+&lt;Func /&gt;
+
+---
+layout: kit
+at: right
+pose: oops
+clicks: 1
+title: '#11. 번호표의 끝'
+ring: { name: 번호표, range: '00 ~ 99', nums: ['97', '98', '99', '00', '01', '02'], far: '50' }
+steps:
+  - { at: 2, say: '번호표는 두 자리라서 **99**가 마지막이에요.' }
+  - { at: 3, tone: red, want: '100', say: '백 번째 손님은 100이 아니라 **00**번을 받아요.' }
+---
+
+---
+
+## 정리 — 보통 쪽도 함께
+
+&lt;Grid cols="2"&gt;
+&lt;div&gt;
+
+&lt;Steps&gt;
+&lt;li&gt;반죽과 팥을 상자에 담기&lt;/li&gt;
+&lt;li&gt;개수에 가격을 곱하기&lt;/li&gt;
+&lt;li&gt;주문을 모두 더해 마감하기&lt;/li&gt;
+&lt;/Steps&gt;
+
+&lt;/div&gt;
+&lt;div&gt;
+
+&lt;Callout kind="tip" title="다음에 해 볼 것"&gt;남은 반죽보다 주문이 많으면 어떻게 할까?&lt;/Callout&gt;
+
+&lt;Callout kind="warn" title="조심할 것"&gt;번호표는 99 다음에 00으로 돌아간다&lt;/Callout&gt;
+
+&lt;/div&gt;
+&lt;/Grid&gt;
+
+---
+layout: cover
+hideInToc: true
+---
+
+# 오늘 장사 끝!
+
+내일은 붕어빵 말고 호떡을 구워 볼까요?
+
+&lt;p class="sub"&gt;말랑말랑 코딩 · 맛보기&lt;/p&gt;
+
+&lt;Teacher pose="cheer" at="left" /&gt;</code></pre>
+</main>
+<footer>Slidev Themes · MIT · <a href="https://github.com/leekh4232/slidev-themes">GitHub</a> · VS Code에서 바로 쓰려면 <a href="https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/">Open with Slidev</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" data-manual></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-yaml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+<script>Prism.highlightAll();</script>
+<script src="lightbox.js"></script>
+</body>
+</html>
