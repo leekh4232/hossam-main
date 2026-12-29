@@ -40,11 +40,18 @@ figcaption { margin-top: 12px; }
 .name { font-weight: 700; }
 .name img { width: 34px; height: 34px; }
 
-/* 첫 화면: 왼쪽은 AI가 적은 것, 오른쪽은 앱이 그린 것 */
-.hero { padding-block: clamp(28px, 4vw, 56px) clamp(56px, 6vw, 88px); background: var(--marker); }
-.intro { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px 56px; align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
-.soon { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--field-rule); color: var(--field-soft); font-size: 1rem; }
+/* 첫 화면: 앱 화면이 스크롤하지 않아도 보이게 둠 */
+.hero { padding-block: clamp(20px, 3vw, 44px) clamp(56px, 6vw, 88px); background: var(--marker); }
+.intro { display: grid; grid-template: "words shot" "soon shot" / minmax(0, 4fr) minmax(0, 7fr); gap: 28px 48px; margin-bottom: clamp(48px, 6vw, 88px); }
+.intro h1 { font-size: clamp(2.125rem, 3.35vw, 3.125rem); }
+.words { grid-area: words; align-self: end; }
+.words .lead { margin-top: 20px; }
+.shot { grid-area: shot; }
+.shot figcaption { color: var(--field-soft); }
+.soon { grid-area: soon; color: var(--field-soft); font-size: 1rem; }
 .soon strong { display: block; color: var(--ink); }
+.go { display: inline-flex; align-items: center; min-height: 48px; margin-bottom: 16px; padding: 0 22px; background: var(--ink); color: var(--white); font-weight: 700; text-decoration: none; }
+.go:hover { text-decoration: underline; text-decoration-color: var(--marker); }
 .demo { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 0 40px; }
 .demo .who { margin-bottom: 12px; }
 .demo figcaption { color: var(--field-soft); }
@@ -132,9 +139,12 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 0.937
 footer .wrap { padding-block: 32px 48px; }
 footer p { max-width: 60rem; }
 
+@media (max-width: 68rem) {
+  .intro { grid-template: "words" "shot" "soon" / minmax(0, 1fr); gap: 20px; }
+  .words .lead { margin-top: 12px; }
+}
 @media (max-width: 60rem) {
-  .intro, .demo, .video .wrap, .tools article, .tools .flip, .status .wrap { grid-template-columns: minmax(0, 1fr); }
-  .intro { gap: 20px; }
+  .demo, .video .wrap, .tools article, .tools .flip, .status .wrap { grid-template-columns: minmax(0, 1fr); }
   .film { order: -1; margin-bottom: 36px; }
   .tools .flip figure { order: 0; }
   .auto .top, .flow, .usage { grid-template-columns: minmax(0, 1fr); }
