@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<!-- .github/scripts/build_pages.py가 만든 파일. 직접 고치지 않는다. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유튜브 받기 | Claude 스킬</title>
+<meta name="description" content="유튜브 영상과 재생목록을 mp3나 mp4로 받고, 곡 이름과 표지 같은 정보를 채워 정리합니다. (youtube-download, 직접 제작)">
+<link rel="canonical" href="https://hossam.kr/skills/youtube-download/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="hossam.kr">
+<meta property="og:url" content="https://hossam.kr/skills/youtube-download/">
+<meta property="og:title" content="유튜브 받기 | Claude 스킬">
+<meta property="og:description" content="유튜브 영상과 재생목록을 mp3나 mp4로 받고, 곡 이름과 표지 같은 정보를 채워 정리합니다. (youtube-download, 직접 제작)">
+<meta property="og:image" content="https://hossam.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="화이트보드의 그래프를 가리키는 이광호 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#eceeed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../apps/hossam-nav.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<nav class="hossam-nav" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="bar"><div class="wrap">
+  <a class="name" href="../../skills/">Claude 스킬</a>
+  <nav class="links" aria-label="주요 메뉴"><a href="../../apps/">앱</a><a href="../../skills/" aria-current="true">스킬</a></nav>
+</div></header>
+<main id="main">
+<section class="part opening skill"><div class="wrap">
+  <div class="text"><h1>유튜브 받기</h1><p class="sub">youtube-download</p>
+  <p>유튜브 영상과 재생목록을 mp3나 mp4로 받고, 곡 이름과 표지 같은 정보를 채워 정리합니다.</p>
+  <p class="meta"><span>글과 미디어</span><span class="origin own">직접 제작</span></p></div>
+  <div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M5 8h38v24H5z'/><path d='m20 14 10 6-10 6zM24 36v8M19 40l5 4 5-4'/></svg></div>
+</div></section>
+<div class="part detail"><div class="wrap">
+<section><h2>쓰임새</h2><div><p>여러 영상을 받아 이름을 바꾸고, 챕터를 자르고, 앨범으로 묶는 일을 한 번에 처리합니다. 받기는 직접 만든 음악 플레이어 SoriAmp가 맡고, AI는 설정과 결과 점검을 맡습니다.</p><p>본인이 올렸거나 내려받기가 허용된 영상에만 씁니다.</p></div></section>
+<section><h2>쓰는 상황</h2><div><ul><li>내가 올린 영상을 파일로 보관하고 싶은 때</li><li>내려받기가 허용된 긴 음원을 곡별로 나누고 싶은 때</li></ul></div></section>
+<section><h2>주요 기능</h2><div><ul><li>영상마다 형식과 화질 선택</li><li>챕터별 파일 나누기와 하나로 합치기</li><li>여러 곡을 한 앨범으로 묶기</li><li>곡명, 가수, 앨범, 연도, 표지 정보 입력</li><li>여러 항목 동시 처리와 진행률 표시</li></ul></div></section>
+<section><h2>일하는 순서</h2><div><ol><li>영상 정보 확인</li><li>형식과 저장 방식 선택</li><li>받기와 변환</li><li>파일 이름과 곡 정보 점검</li></ol></div></section>
+<section><h2>넣는 것과 나오는 것</h2><div><div class="pair"><div><h3>넣는 것</h3><ul><li>영상이나 재생목록 주소</li></ul></div><div><h3>나오는 것</h3><ul><li>mp3나 mp4 파일</li></ul></div></div></div></section>
+<section><h2>부르는 방법과 환경</h2><div><dl class="facts"><div><dt>커맨드</dt><dd>/tube</dd></div><div><dt>환경</dt><dd>Claude Code, macOS와 Windows</dd></div></dl></div></section>
+<section><h2>함께 쓰는 도구</h2><div><ul class="rows"><li><b><a href="https://hossam.kr/apps/hossam-soriamp/">Hossam SoriAmp</a></b><p>받기를 맡는, 직접 만들어 공개한 음악 플레이어</p></li><li><b><a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a></b><p>SoriAmp가 쓰는 오픈소스 받기 도구</p></li><li><b><a href="https://ffmpeg.org/">FFmpeg</a></b><p>소리와 영상을 바꾸는 오픈소스 도구</p></li></ul></div></section>
+<section><h2>출처</h2><div><dl class="facts"><div><dt>구분</dt><dd>직접 제작</dd></div><div><dt>만든 이</dt><dd>이광호</dd></div></dl></div></section>
+<nav class="around" aria-label="다른 스킬"><a rel="prev" href="../text-to-epub/"><span>이전 스킬</span>전자책 변환</a><a rel="next" href="../hallmark/"><span>다음 스킬</span>새 화면 디자인</a><a class="all" href="../">스킬 목록</a></nav>
+</div></div>
+</main>
+<footer class="foot dark"><div class="wrap">
+  <p class="who">이광호 <span>강사이자 개발자</span></p>
+  <nav aria-label="바깥 채널"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a><a href="https://github.com/leekh4232">GitHub</a><a href="https://www.youtube.com/@hossam-school">유튜브</a></nav>
+</div></footer>
+</body>
+</html>

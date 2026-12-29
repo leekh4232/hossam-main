@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<!-- .github/scripts/build_pages.py가 만든 파일. 직접 고치지 않는다. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slidev 강의 덱 | Claude 스킬</title>
+<meta name="description" content="Markdown 원고를 웹 브라우저에서 여는 강의 슬라이드로 만듭니다. 내용이 넘치면 줄이지 않고 쪽을 나눕니다. (lecture-slidev-deck, 직접 제작)">
+<link rel="canonical" href="https://hossam.kr/skills/lecture-slidev-deck/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="hossam.kr">
+<meta property="og:url" content="https://hossam.kr/skills/lecture-slidev-deck/">
+<meta property="og:title" content="Slidev 강의 덱 | Claude 스킬">
+<meta property="og:description" content="Markdown 원고를 웹 브라우저에서 여는 강의 슬라이드로 만듭니다. 내용이 넘치면 줄이지 않고 쪽을 나눕니다. (lecture-slidev-deck, 직접 제작)">
+<meta property="og:image" content="https://hossam.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="화이트보드의 그래프를 가리키는 이광호 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#eceeed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../apps/hossam-nav.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<nav class="hossam-nav" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="bar"><div class="wrap">
+  <a class="name" href="../../skills/">Claude 스킬</a>
+  <nav class="links" aria-label="주요 메뉴"><a href="../../apps/">앱</a><a href="../../skills/" aria-current="true">스킬</a></nav>
+</div></header>
+<main id="main">
+<section class="part opening skill"><div class="wrap">
+  <div class="text"><h1>Slidev 강의 덱</h1><p class="sub">lecture-slidev-deck</p>
+  <p>Markdown 원고를 웹 브라우저에서 여는 강의 슬라이드로 만듭니다. 내용이 넘치면 줄이지 않고 쪽을 나눕니다.</p>
+  <p class="meta"><span>강의 자료</span><span class="origin own">직접 제작</span></p></div>
+  <div class="art" style="--tint: #c9d8d0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 9h36v24H6zM24 33v7M15 40h18M13 17h12M13 24h8'/><path d='m31 16 6 5-6 5z'/></svg></div>
+</div></section>
+<div class="part detail"><div class="wrap">
+<section><h2>쓰임새</h2><div><p>글로 써 둔 강의 원고를 발표용 슬라이드로 옮기는 일을 맡깁니다. 슬라이드 도구인 Slidev와 직접 만든 테마를 쓰므로 어느 원고로 만들어도 같은 모양의 덱이 나옵니다.</p><p>사람이 슬라이드를 만들 때 가장 번거로운 쪽 나누기와 넘침 확인을 AI가 대신하고, 색이나 구성처럼 취향이 갈리는 것은 먼저 물어봅니다.</p></div></section>
+<section><h2>쓰는 상황</h2><div><ul><li>강의 원고는 있고 슬라이드가 없는 때</li><li>여러 단원의 덱을 같은 모양으로 맞추고 싶은 때</li><li>발표 자료를 웹 주소나 HTML 파일로 나눠 주고 싶은 때</li></ul></div></section>
+<section><h2>주요 기능</h2><div><ul><li>색, 목차, 글자 크기, 쪽 나누기 방식을 고르는 사전 질문</li><li>원고 내용을 빼지 않는 쪽 나누기</li><li>쪽마다 화면 밖으로 나간 길이를 재는 자동 점검</li><li>강사용 설명의 발표자 노트 분리</li><li>HTML과 PDF 내보내기</li></ul></div></section>
+<section><h2>일하는 순서</h2><div><ol><li>원고 확인</li><li>모양과 구성 질문</li><li>테마 준비</li><li>덱 작성과 미리보기</li><li>넘침 점검과 수정</li></ol></div></section>
+<section><h2>넣는 것과 나오는 것</h2><div><div class="pair"><div><h3>넣는 것</h3><ul><li>Markdown 원고</li><li>원고에 쓴 그림</li></ul></div><div><h3>나오는 것</h3><ul><li>Slidev 덱(Markdown)</li><li>요청할 때 HTML이나 PDF 파일</li></ul></div></div></div></section>
+<section><h2>부르는 방법과 환경</h2><div><dl class="facts"><div><dt>커맨드</dt><dd>/deck</dd></div><div><dt>환경</dt><dd>Claude Code</dd></div></dl></div></section>
+<section><h2>함께 쓰는 도구</h2><div><ul class="rows"><li><b><a href="https://sli.dev/">Slidev</a></b><p>Markdown으로 슬라이드를 만드는 오픈소스 도구</p></li><li><b><a href="https://hossam.kr/slidev-themes/">Hossam Slidev 테마</a></b><p>직접 만들어 공개한 테마</p></li><li><b><a href="https://hossam.kr/apps/hossam-open-with-slidev-for-ai/">Hossam Open with Slidev for AI</a></b><p>미리보기와 내보내기를 맡는, 직접 만든 플러그인</p></li></ul></div></section>
+<section><h2>출처</h2><div><dl class="facts"><div><dt>구분</dt><dd>직접 제작</dd></div><div><dt>만든 이</dt><dd>이광호</dd></div></dl></div></section>
+<nav class="around" aria-label="다른 스킬"><a rel="next" href="../lecture-pptx-builder/"><span>다음 스킬</span>교안 PowerPoint</a><a class="all" href="../">스킬 목록</a></nav>
+</div></div>
+</main>
+<footer class="foot dark"><div class="wrap">
+  <p class="who">이광호 <span>강사이자 개발자</span></p>
+  <nav aria-label="바깥 채널"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a><a href="https://github.com/leekh4232">GitHub</a><a href="https://www.youtube.com/@hossam-school">유튜브</a></nav>
+</div></footer>
+</body>
+</html>

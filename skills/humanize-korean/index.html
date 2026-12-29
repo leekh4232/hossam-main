@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<!-- .github/scripts/build_pages.py가 만든 파일. 직접 고치지 않는다. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국어 글 다듬기 | Claude 스킬</title>
+<meta name="description" content="AI가 쓴 한국어 글에서 번역투와 판에 박힌 표현을 찾아, 뜻은 그대로 두고 자연스럽게 다듬습니다. (humanize-korean, 오픈소스)">
+<link rel="canonical" href="https://hossam.kr/skills/humanize-korean/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="hossam.kr">
+<meta property="og:url" content="https://hossam.kr/skills/humanize-korean/">
+<meta property="og:title" content="한국어 글 다듬기 | Claude 스킬">
+<meta property="og:description" content="AI가 쓴 한국어 글에서 번역투와 판에 박힌 표현을 찾아, 뜻은 그대로 두고 자연스럽게 다듬습니다. (humanize-korean, 오픈소스)">
+<meta property="og:image" content="https://hossam.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="화이트보드의 그래프를 가리키는 이광호 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#eceeed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../apps/hossam-nav.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<nav class="hossam-nav" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="bar"><div class="wrap">
+  <a class="name" href="../../skills/">Claude 스킬</a>
+  <nav class="links" aria-label="주요 메뉴"><a href="../../apps/">앱</a><a href="../../skills/" aria-current="true">스킬</a></nav>
+</div></header>
+<main id="main">
+<section class="part opening skill"><div class="wrap">
+  <div class="text"><h1>한국어 글 다듬기</h1><p class="sub">humanize-korean</p>
+  <p>AI가 쓴 한국어 글에서 번역투와 판에 박힌 표현을 찾아, 뜻은 그대로 두고 자연스럽게 다듬습니다.</p>
+  <p class="meta"><span>글과 미디어</span><span class="origin open">오픈소스</span></p></div>
+  <div class="art" style="--tint: #f1e4c8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 11h24M6 19h17M6 27h12'/><path d='M22 38c0-8 6-13 19-14-1 12-7 17-16 16M19 43c4-7 9-11 14-13'/></svg></div>
+</div></section>
+<div class="part detail"><div class="wrap">
+<section><h2>쓰임새</h2><div><p>AI가 쓴 한국어 글은 뜻은 맞아도 영어를 옮긴 듯한 말투나 같은 문장 끝이 되풀이될 때가 많습니다. 이 플러그인은 그런 표현을 종류별로 찾아 고칩니다.</p><p>글 전체를 새로 쓰지 않습니다. 문제가 있는 곳만 손대고 사실, 숫자, 이름, 인용은 지킵니다.</p></div></section>
+<section><h2>쓰는 상황</h2><div><ul><li>AI가 쓴 초안을 공개하기 전에 다듬고 싶은 때</li><li>번역투가 많은 글을 자연스럽게 고치고 싶은 때</li></ul></div></section>
+<section><h2>주요 기능</h2><div><ul><li>번역투, 관용구, 접속사 남발, 단조로운 문장 끝 탐지</li><li>글의 상태에 따라 달라지는 세 단계 처리</li><li>바뀐 비율이 지나치면 알리는 과수정 방지</li><li>원문과 결과의 뜻 비교</li></ul></div></section>
+<section><h2>일하는 순서</h2><div><ol><li>글의 상태 측정</li><li>두드러진 문제 진단</li><li>해당 문장 다듬기</li><li>원문과 대조</li></ol></div></section>
+<section><h2>넣는 것과 나오는 것</h2><div><div class="pair"><div><h3>넣는 것</h3><ul><li>한국어 글</li></ul></div><div><h3>나오는 것</h3><ul><li>다듬은 글</li><li>무엇을 고쳤는지 정리한 요약</li></ul></div></div></div></section>
+<section><h2>부르는 방법과 환경</h2><div><dl class="facts"><div><dt>커맨드</dt><dd>/humanize-korean</dd></div><div><dt>환경</dt><dd>Claude Code 플러그인</dd></div></dl></div></section>
+<section><h2>출처</h2><div><dl class="facts"><div><dt>구분</dt><dd>오픈소스</dd></div><div><dt>만든 이</dt><dd>epoko77-ai와 기여자들</dd></div><div><dt>라이선스</dt><dd>MIT</dd></div><div><dt>원 저장소</dt><dd><a href="https://github.com/epoko77-ai/im-not-ai">epoko77-ai/im-not-ai</a></dd></div></dl><p>원 저장소를 제 계정으로 포크해 설치해 쓰며, 포크본에서 바꾼 내용은 없습니다.</p><h3>관련 자료</h3><ul class="rows"><li><b><a href="https://github.com/leekh4232/im-not-ai">leekh4232/im-not-ai</a></b><p>설치에 쓰는 포크 저장소</p></li></ul></div></section>
+<nav class="around" aria-label="다른 스킬"><a rel="prev" href="../blog-post-publish/"><span>이전 스킬</span>블로그 글</a><a rel="next" href="../eli5/"><span>다음 스킬</span>눈높이 설명</a><a class="all" href="../">스킬 목록</a></nav>
+</div></div>
+</main>
+<footer class="foot dark"><div class="wrap">
+  <p class="who">이광호 <span>강사이자 개발자</span></p>
+  <nav aria-label="바깥 채널"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a><a href="https://github.com/leekh4232">GitHub</a><a href="https://www.youtube.com/@hossam-school">유튜브</a></nav>
+</div></footer>
+</body>
+</html>

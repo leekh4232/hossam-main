@@ -1,7 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hossam.kr/</loc></url>
+  <url><loc>https://hossam.kr/apps/</loc></url>
   <url><loc>https://hossam.kr/skills/</loc></url>
+  <url><loc>https://hossam.kr/skills/lecture-slidev-deck/</loc></url>
+  <url><loc>https://hossam.kr/skills/lecture-pptx-builder/</loc></url>
+  <url><loc>https://hossam.kr/skills/lecture-pptx-master-batch/</loc></url>
+  <url><loc>https://hossam.kr/skills/lecture-genspark-outline/</loc></url>
+  <url><loc>https://hossam.kr/skills/lecture-data-quiz/</loc></url>
+  <url><loc>https://hossam.kr/skills/blog-post-publish/</loc></url>
+  <url><loc>https://hossam.kr/skills/humanize-korean/</loc></url>
+  <url><loc>https://hossam.kr/skills/eli5/</loc></url>
+  <url><loc>https://hossam.kr/skills/text-to-epub/</loc></url>
+  <url><loc>https://hossam.kr/skills/youtube-download/</loc></url>
+  <url><loc>https://hossam.kr/skills/hallmark/</loc></url>
+  <url><loc>https://hossam.kr/skills/impeccable/</loc></url>
+  <url><loc>https://hossam.kr/skills/apple-design/</loc></url>
+  <url><loc>https://hossam.kr/skills/baoyu-infographic/</loc></url>
+  <url><loc>https://hossam.kr/skills/baoyu-image-gen/</loc></url>
+  <url><loc>https://hossam.kr/skills/idea-brief/</loc></url>
+  <url><loc>https://hossam.kr/skills/app-prototype/</loc></url>
+  <url><loc>https://hossam.kr/skills/mcp-builder/</loc></url>
+  <url><loc>https://hossam.kr/skills/karpathy-guidelines/</loc></url>
+  <url><loc>https://hossam.kr/skills/project-home-link/</loc></url>
+  <url><loc>https://hossam.kr/skills/office-day-end/</loc></url>
+  <url><loc>https://hossam.kr/skills/office-resume/</loc></url>
+  <url><loc>https://hossam.kr/skills/temp-cleanup/</loc></url>
+  <url><loc>https://hossam.kr/skills/session-picker/</loc></url>
+  <url><loc>https://hossam.kr/skills/guide-review/</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-pdf-viewer/</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-pdf-viewer/help.html</loc></url>
   <url><loc>https://hossam.kr/apps/hossam-pdf-viewer/install.html</loc></url>

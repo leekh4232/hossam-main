@@ -1,24 +1,28 @@
 # hossam.kr
 
-강사이자 개발자 이광호를 소개하는 한 페이지 사이트와 앱 18개의 소개 페이지, Slidev 테마 매뉴얼임. 빌드 과정이 없는 정적 파일이며, `index.html`을 고치면 그대로 반영됨
+강사이자 개발자 이광호를 소개하는 한 페이지 사이트와 앱·스킬의 카드 목록과 소개 페이지, Slidev 테마 매뉴얼임. 배포할 때 빌드하지 않는 정적 파일이며, `index.html`을 고치면 그대로 반영됨. `skills/`와 `apps/index.html`은 스크립트로 만든 HTML을 함께 커밋함
 
 ## 파일 구성
 
 - `index.html`: 아홉 화면으로 된 본문
 - `404.html`: 없는 주소로 들어왔을 때의 안내
-- `apps.json`: 이 사이트와 블로그가 함께 읽는 앱 목록
+- `apps.json`: 첫 페이지의 앱 화면과 앱 카드 페이지가 함께 읽는 앱 목록
+- `skills.json`: 스킬 목록과 소개 글. 아래 「스킬 소개 페이지」 참고
+- `.github/scripts/build_pages.py`: 앱 카드 페이지의 틀과, `skills.json`으로 `skills/`의 HTML과 `sitemap.xml`의 스킬 주소를 만드는 스크립트
 - `videos.json`: 유튜브 화면에 보이는 최신 영상 4개. 자동으로 갱신하므로 직접 고치지 않음
 - `.github/workflows/videos.yml`, `.github/scripts/update_videos.py`: `videos.json`을 갱신하는 예약 작업
 - `assets/style.css`, `assets/script.js`: 모양과 화면 넘기기
 - `assets/apps.js`: `apps.json`을 읽어 앱 화면과 앱 개수를 채우는 코드
 - `assets/videos.js`: `videos.json`을 읽어 유튜브 화면을 채우는 코드
-- `assets/lists.js`: 위 두 코드가 함께 쓰는 도구. 두 파일보다 먼저 불러야 함
+- `assets/lists.js`: 목록을 그리는 코드들이 함께 쓰는 도구와 앱 정렬 규칙. 그 코드들보다 먼저 불러야 함
+- `assets/app-cards.js`, `assets/skills.js`: 앱 카드 페이지를 그리는 코드와 스킬을 분류별로 가려 보여 주는 코드
+- `assets/pages.css`: 앱 카드 페이지와 스킬 페이지의 배치. 색과 글자는 `assets/style.css`를 함께 씀
 - `assets/photos/`: 화면을 채우는 그림 5장(캐릭터를 실사 배경에 합성함)과 연혁의 배경 사진 2장(`career-`로 시작)
 - `assets/apps/`: 앱마다 한 장인 카드 그림(JPG)과 큰 카드에 쓰는 앱 화면 그림 3장(WebP)
 - `assets/og.jpg`: 링크를 공유할 때 보이는 그림(1200x630). 첫 화면의 캐릭터 그림을 잘라 만듦
 - `apps/`: 앱마다 한 폴더인 소개 페이지와 사용법. 아래 「앱 소개 페이지」 참고
 - `slidev-themes/`: Slidev 테마의 소개 페이지, 테마별 매뉴얼, 컴포넌트 갤러리. 아래 「Slidev Themes」 참고
-- `skills/`: Claude Code 스킬과 커맨드의 소개 페이지(`https://hossam.kr/skills/`). 색과 글자는 `assets/style.css`, 맨 위 메뉴는 `apps/hossam-nav.css`를 함께 씀. 스킬 저장소는 비공개이므로 설치 안내와 저장소 링크는 넣지 않음. 스킬이 늘거나 줄면 글 속 개수도 고침
+- `skills/`: 스킬 카드 페이지와 스킬마다 한 폴더인 소개 페이지. 스크립트가 만들므로 직접 고치지 않음
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: 사이트 아이콘
 - `robots.txt`, `sitemap.xml`: 검색 엔진 안내
 
@@ -33,19 +37,19 @@
 
 ## 앱 추가와 삭제
 
-`apps.json` 한 곳만 고쳐 push하면 hossam.kr의 앱 화면과 [블로그의 앱 목록](https://blog.hossam.kr/apps/)에 함께 반영됨. 본문의 앱 개수도 목록에서 세어 채우므로 `index.html`은 고치지 않음
+`apps.json` 한 곳만 고쳐 push하면 첫 페이지의 앱 화면과 [앱 카드 페이지](https://hossam.kr/apps/)에 함께 반영됨. 본문의 앱 개수도 목록에서 세어 채우므로 `index.html`은 고치지 않음
 
 반영까지는 GitHub Pages 배포에 보통 1~2분, 앞서 저장된 사본이 남아 있으면 최대 10분쯤 더 걸림. 그 뒤 화면을 새로 열면 보임
 
 ### 항목의 필드
 
-두 곳 모두 최신 업데이트순으로 보이고, 화면의 단추로 출시일순과 이름순으로 바꿀 수 있음. 날짜가 없는 앱은 날짜순에서 맨 뒤에 오고, 날짜가 같으면 이름순임. hossam.kr에서는 정렬한 앞의 세 개가 크게 보이고 나머지는 작은 목록에 들어감. 정렬 규칙을 바꿀 때는 `assets/apps.js`와 블로그의 `_layouts/apps.html`을 함께 고침
+두 곳 모두 최신 업데이트순으로 보이고, 화면의 단추로 출시일순과 이름순으로 바꿀 수 있음. 날짜가 없는 앱은 날짜순에서 맨 뒤에 오고, 날짜가 같으면 이름순임. 첫 페이지에서는 정렬한 앞의 세 개가 크게 보이고 나머지는 작은 목록에 들어감. 정렬 규칙은 `assets/lists.js`의 `orders`에 있음
 
 주소는 모두 `https://`로 시작하는 전체 주소로 적음
 
 | 필드 | 필수 | 뜻 |
 | --- | --- | --- |
-| `name` | 예 | 앱 이름. hossam.kr에서는 앞의 「Hossam 」을 빼고 보임 |
+| `name` | 예 | 앱 이름. 첫 페이지에서는 앞의 「Hossam 」을 빼고 보임 |
 | `tagline` | 예 | 이름 아래의 짧은 부제 |
 | `status` | 아니요 | 「준비 중」 같은 상태. 부제 뒤 괄호 안에 보임 |
 | `summary` | 예 | 소개 글. 164자를 넘지 않는 것이 원칙 |
@@ -54,8 +58,8 @@
 | `released`, `updated` | 아니요 | 공개일과 수정일(YYYY-MM-DD). 정렬에 씀 |
 | `url` | 예 | 앱 소개 페이지 주소 |
 | `image` | 예 | 카드 그림 주소 |
-| `screen` | 아니요 | hossam.kr에서 크게 보일 때 쓸 화면 그림 주소. 없으면 `image`를 씀 |
-| `sites` | 아니요 | 보일 사이트의 배열. `"blog"`, `"hossam.kr"` 가운데 적으며, 없으면 두 곳 모두에 보임 |
+| `screen` | 아니요 | 첫 페이지에서 크게 보일 때 쓸 화면 그림 주소. 없으면 `image`를 씀 |
+| `sites` | 아니요 | 첫 페이지의 앱 화면에서 뺄 앱에만 `["blog"]`로 적음. `"hossam.kr"`이 들어 있거나 필드가 없으면 첫 페이지에도 보임. 앱 카드 페이지에는 이 값과 관계없이 모든 앱이 보임 |
 
 ### 앱 그림
 
@@ -67,7 +71,7 @@
 
 `apps/<앱 저장소 이름>/`이 `https://hossam.kr/apps/<앱 저장소 이름>/`으로 공개됨. 2026-12-26에 앱 저장소의 `docs/`(Lecture Studio는 `gh-pages` 가지)에서 옮겨 왔으며, 이제 원본은 이 폴더임. 앱 저장소에는 README의 그림과 개발 문서만 남아 있음
 
-- `apps/index.html`: `https://hossam.kr/apps/`로 들어온 사람을 첫 페이지의 앱 화면으로 보냄
+- `apps/index.html`: 모든 앱의 카드 페이지(`https://hossam.kr/apps/`). 화면을 열 때 `apps.json`을 읽어 그리므로 앱을 더하거나 뺄 때 고치지 않음. 틀과 글은 `.github/scripts/build_pages.py`에서 고치고 실행함
 - `apps/hossam-nav.css`: 모든 페이지 맨 위의 「hossam.kr · 블로그」 메뉴 모양과 앱별 색
 - `sitemap.xml`: 앱 페이지의 주소도 여기에 함께 적음. 앱 폴더에는 `robots.txt`와 `sitemap.xml`을 두지 않음
 
@@ -88,6 +92,37 @@
 ### 옛 주소
 
 `hpv.hossam.kr` 같은 앱별 주소와 `leekh4232.github.io/<저장소 이름>/`은 각 앱 저장소의 `gh-pages` 가지에 있는 넘김 페이지가 새 주소로 보냄. 이미 배포된 앱이 옛 주소를 열므로 이 가지와 도메인을 지우지 않음
+
+## 스킬 소개 페이지
+
+`skills/`가 `https://hossam.kr/skills/`로 공개됨. 글은 `skills.json` 한 곳에 있고, 스크립트가 목록과 개별 페이지를 HTML로 만듦
+
+### 스킬 추가와 삭제
+
+1. `skills.json`의 `skills`에 항목을 더하거나 빼거나 고침
+2. `python3 .github/scripts/build_pages.py` 실행. 뺀 스킬의 폴더와 `sitemap.xml`의 주소도 함께 정리됨
+3. `skills.json`과 바뀐 HTML, `sitemap.xml`을 함께 커밋
+
+개수와 이전·다음 스킬은 스크립트가 채움. 분류의 이름과 카드 색은 `groups`, 목록 아래의 「공개한 도구」는 `tools`에서 고침. 순서는 `groups`의 분류 순서, 그 안에서는 적은 순서임
+
+### 항목의 필드
+
+| 필드 | 필수 | 뜻 |
+| --- | --- | --- |
+| `name`, `title` | 예 | 스킬 이름(폴더와 주소가 됨)과 한국어 이름 |
+| `group` | 예 | `groups`에 있는 분류의 `id` |
+| `icon` | 예 | 48x48 칸에 선으로 그린 SVG 도형 |
+| `summary`, `about` | 예 | 카드의 설명과 「쓰임새」의 문단 배열 |
+| `when`, `features`, `steps`, `input`, `output` | 예 | 쓰는 상황, 주요 기능, 일하는 순서, 넣는 것, 나오는 것의 배열 |
+| `command` | 예 | 부르는 커맨드. 커맨드가 없으면 쓰는 방법 |
+| `env` | 예 | 쓸 수 있는 환경 |
+| `origin` | 예 | 출처. `type`은 `own`(직접 제작), `modified`(오픈소스 수정), `open`(오픈소스). 뒤의 둘은 `author`와 `license`를 적고, 알면 `repo`와 `url`, 고친 것은 `changes`를 적음. `note`와 `refs`는 선택 |
+| `tools` | 아니요 | 함께 쓰는 도구의 이름, 주소, 설명 |
+
+### 공개하지 않는 것
+
+- 스킬의 원문과 일부 인용, 스킬 저장소 링크, 설치 방법, 내부 경로
+- 오픈소스를 가져온 스킬은 원 저장소의 해당 판과 비교한 뒤 `type`과 `changes`를 적음
 
 ## Slidev Themes
 

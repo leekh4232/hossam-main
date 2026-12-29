@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<!-- .github/scripts/build_pages.py가 만든 파일. 직접 고치지 않는다. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP 서버 제작 | Claude 스킬</title>
+<meta name="description" content="AI가 앱과 외부 서비스를 직접 다룰 수 있게 이어 주는 MCP 서버를 설계하고 만듭니다. (mcp-builder, 오픈소스 수정)">
+<link rel="canonical" href="https://hossam.kr/skills/mcp-builder/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="hossam.kr">
+<meta property="og:url" content="https://hossam.kr/skills/mcp-builder/">
+<meta property="og:title" content="MCP 서버 제작 | Claude 스킬">
+<meta property="og:description" content="AI가 앱과 외부 서비스를 직접 다룰 수 있게 이어 주는 MCP 서버를 설계하고 만듭니다. (mcp-builder, 오픈소스 수정)">
+<meta property="og:image" content="https://hossam.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="화이트보드의 그래프를 가리키는 이광호 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#eceeed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../apps/hossam-nav.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<nav class="hossam-nav" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="bar"><div class="wrap">
+  <a class="name" href="../../skills/">Claude 스킬</a>
+  <nav class="links" aria-label="주요 메뉴"><a href="../../apps/">앱</a><a href="../../skills/" aria-current="true">스킬</a></nav>
+</div></header>
+<main id="main">
+<section class="part opening skill"><div class="wrap">
+  <div class="text"><h1>MCP 서버 제작</h1><p class="sub">mcp-builder</p>
+  <p>AI가 앱과 외부 서비스를 직접 다룰 수 있게 이어 주는 MCP 서버를 설계하고 만듭니다.</p>
+  <p class="meta"><span>기획과 앱 개발</span><span class="origin modified">오픈소스 수정</span></p></div>
+  <div class="art" style="--tint: #dfe5cd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M17 17h14v14H17zM24 5v12M24 31v12M5 24h12M31 24h12'/><circle cx='24' cy='5' r='2'/><circle cx='24' cy='43' r='2'/><circle cx='5' cy='24' r='2'/><circle cx='43' cy='24' r='2'/></svg></div>
+</div></section>
+<div class="part detail"><div class="wrap">
+<section><h2>쓰임새</h2><div><p>MCP는 AI와 프로그램을 잇는 공통 연결 방식입니다. MCP 서버를 만들어 두면 「이 사이트를 켜 줘」 같은 말로 AI가 앱을 다룰 수 있습니다.</p><p>이 스킬은 어떤 기능을 어떤 이름으로 열어 줄지, 오류를 어떻게 알려 줄지 정하는 일을 돕습니다. 직접 만든 앱에 MCP 기능을 더하거나 고칠 때 씁니다.</p></div></section>
+<section><h2>쓰는 상황</h2><div><ul><li>직접 만든 앱을 AI와 연결하고 싶은 때</li><li>외부 서비스의 기능을 AI의 도구로 만들고 싶은 때</li></ul></div></section>
+<section><h2>주요 기능</h2><div><ul><li>AI가 알아보기 쉬운 도구 이름과 설명 설계</li><li>TypeScript와 Python 구현 안내</li><li>내 컴퓨터용과 원격용 연결 방식</li><li>실제 질문으로 확인하는 평가 방법</li></ul></div></section>
+<section><h2>일하는 순서</h2><div><ol><li>연결할 서비스 조사</li><li>도구 설계</li><li>서버 구현</li><li>검토와 시험</li><li>평가 질문 작성</li></ol></div></section>
+<section><h2>넣는 것과 나오는 것</h2><div><div class="pair"><div><h3>넣는 것</h3><ul><li>연결할 앱이나 서비스의 기능 설명</li></ul></div><div><h3>나오는 것</h3><ul><li>MCP 서버 코드</li><li>평가 질문</li></ul></div></div></div></section>
+<section><h2>부르는 방법과 환경</h2><div><dl class="facts"><div><dt>커맨드</dt><dd>/mcp-builder</dd></div><div><dt>환경</dt><dd>Claude Code</dd></div></dl></div></section>
+<section><h2>출처</h2><div><dl class="facts"><div><dt>구분</dt><dd>오픈소스 수정</dd></div><div><dt>만든 이</dt><dd>Anthropic</dd></div><div><dt>라이선스</dt><dd>Apache 2.0</dd></div><div><dt>원 저장소</dt><dd><a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder">anthropics/skills</a></dd></div></dl><h3>바꾼 점</h3><ul><li>직접 부를 때만 실행하는 설정 한 줄 추가</li></ul></div></section>
+<nav class="around" aria-label="다른 스킬"><a rel="prev" href="../app-prototype/"><span>이전 스킬</span>앱 시제품</a><a rel="next" href="../karpathy-guidelines/"><span>다음 스킬</span>코딩 원칙</a><a class="all" href="../">스킬 목록</a></nav>
+</div></div>
+</main>
+<footer class="foot dark"><div class="wrap">
+  <p class="who">이광호 <span>강사이자 개발자</span></p>
+  <nav aria-label="바깥 채널"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a><a href="https://github.com/leekh4232">GitHub</a><a href="https://www.youtube.com/@hossam-school">유튜브</a></nav>
+</div></footer>
+</body>
+</html>

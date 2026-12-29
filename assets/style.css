@@ -61,7 +61,7 @@ h2 { font-size: clamp(30px, 3.1vw, 48px); line-height: 1.32; }
 figure { overflow: hidden; }
 
 /* 화면마다 다른 바탕. 짙은 바탕(.dark)에서는 글자와 강조색을 밝게 바꾸고, 위쪽 메뉴도 지금 화면의 색을 따라간다. */
-.screen, .bar { --rule: color-mix(in srgb, var(--ink) 20%, transparent); color: var(--ink); }
+.screen, .bar, .part { --rule: color-mix(in srgb, var(--ink) 20%, transparent); color: var(--ink); }
 .screen { background: var(--bg); }
 #top { --bg: #eceeed; }
 #work { --bg: #c9d8d0; }
@@ -113,6 +113,8 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .apps header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 32px; }
 .apps header p, .apps .lead p { color: var(--mute); }
 .apps header p { margin-right: auto; }
+.apps header a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.apps header a:hover { color: var(--accent); }
 .sort { display: flex; margin-inline: -12px; } /* 단추 안쪽 여백만큼 내밀어 글자를 본문 끝에 맞춘다 */
 .sort[hidden] { display: none; }
 .sort button { min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--mute); font: 500 15px var(--font); white-space: nowrap; cursor: pointer; text-underline-offset: 8px; }
@@ -122,7 +124,7 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .apps .lead a { display: flex; flex-direction: column; }
 .apps .lead img { border-radius: var(--radius); object-fit: cover; object-position: 0 0; }
 .apps .lead h3 { margin-top: 10px; font-size: 20px; }
-.apps .lead a:hover h3, .rest a:hover b, .posts a:hover h3, .clips a:hover h3 { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.apps .lead a:hover h3, .rest a:hover b, .posts a:hover h3, .clips a:hover h3, .card:hover h2, .card:hover h3 { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 .rest { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: clamp(20px, 2.2vw, 32px); margin-top: clamp(12px, 3vh, 32px); }
 .rest a { display: block; height: 100%; padding: clamp(7px, 3vh - 12px, 18px) 0; border-top: 1px solid var(--rule); }
 .rest b { display: block; font-weight: 600; font-size: 17px; line-height: 1.4; letter-spacing: -.02em; }

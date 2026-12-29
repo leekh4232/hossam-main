@@ -1,6 +1,6 @@
-// apps.js와 videos.js가 함께 쓰는 도구. 두 파일은 script.js가 화면 넘기기 효과를 붙일 요소를 찾기 전에 빈 칸부터 만들어,
+// 목록을 그리는 코드(apps.js, videos.js, app-cards.js, skills.js)가 함께 쓰는 도구. apps.js와 videos.js는 script.js가 화면 넘기기 효과를 붙일 요소를 찾기 전에 빈 칸부터 만들어,
 // 목록이 늦게 와도 효과와 화면 높이가 그대로이게 한다. 그래서 index.html에서 이 파일, 두 파일, script.js 순서로 부른다.
-const { make, picture, load } = (() => {
+const { make, picture, load, https, tagline, orders, choose } = (() => {
   const make = (tag, ...kids) => {
     const el = document.createElement(tag);
     el.append(...kids);
@@ -43,5 +43,32 @@ const { make, picture, load } = (() => {
       })
       .finally(() => { section.ariaBusy = null; });
   };
-  return { make, picture, load };
+
+  const https = url => /^https:\/\//i.test(url);
+
+  const tagline = app => app.tagline + (app.status ? ` (${app.status})` : "");
+
+  // 앱의 정렬 규칙. 첫 페이지에서 뗀 「Hossam 」도 이름에 넣어 비교한다.
+  const byName = (a, b) => {
+    const x = a.name.toLowerCase(), y = b.name.toLowerCase();
+    return x < y ? -1 : x > y ? 1 : 0;
+  };
+  // 날짜는 YYYY-MM-DD라 글자 비교가 곧 날짜 비교다. 날짜가 없으면 맨 뒤에 둔다.
+  const byDate = key => (a, b) => {
+    const x = a[key] || "", y = b[key] || "";
+    if (x === y) return byName(a, b);
+    return x < y ? 1 : -1;
+  };
+  const orders = { updated: byDate("updated"), released: byDate("released"), name: byName };
+
+  // 하나만 눌린 상태로 두는 단추 묶음을 보이고, 누르면 그 단추의 값으로 pick을 부른다.
+  const choose = (bar, pick) => {
+    const buttons = bar.querySelectorAll("button");
+    buttons.forEach(button => button.addEventListener("click", () => {
+      buttons.forEach(other => other.setAttribute("aria-pressed", other === button));
+      pick(button.value);
+    }));
+    bar.hidden = false;
+  };
+  return { make, picture, load, https, tagline, orders, choose };
 })();

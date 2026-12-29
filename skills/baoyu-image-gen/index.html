@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<!-- .github/scripts/build_pages.py가 만든 파일. 직접 고치지 않는다. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 그림 생성 | Claude 스킬</title>
+<meta name="description" content="글로 적은 설명을 그림으로 만듭니다. 여러 AI 그림 서비스를 같은 방법으로 부릅니다. (baoyu-image-gen, 오픈소스 수정)">
+<link rel="canonical" href="https://hossam.kr/skills/baoyu-image-gen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="hossam.kr">
+<meta property="og:url" content="https://hossam.kr/skills/baoyu-image-gen/">
+<meta property="og:title" content="AI 그림 생성 | Claude 스킬">
+<meta property="og:description" content="글로 적은 설명을 그림으로 만듭니다. 여러 AI 그림 서비스를 같은 방법으로 부릅니다. (baoyu-image-gen, 오픈소스 수정)">
+<meta property="og:image" content="https://hossam.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="화이트보드의 그래프를 가리키는 이광호 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#eceeed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../apps/hossam-nav.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<nav class="hossam-nav" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="bar"><div class="wrap">
+  <a class="name" href="../../skills/">Claude 스킬</a>
+  <nav class="links" aria-label="주요 메뉴"><a href="../../apps/">앱</a><a href="../../skills/" aria-current="true">스킬</a></nav>
+</div></header>
+<main id="main">
+<section class="part opening skill"><div class="wrap">
+  <div class="text"><h1>AI 그림 생성</h1><p class="sub">baoyu-image-gen</p>
+  <p>글로 적은 설명을 그림으로 만듭니다. 여러 AI 그림 서비스를 같은 방법으로 부릅니다.</p>
+  <p class="meta"><span>디자인</span><span class="origin modified">오픈소스 수정</span></p></div>
+  <div class="art" style="--tint: #d6e0e8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d='M6 11h28v30H6z'/><circle cx='14' cy='20' r='3'/><path d='m6 36 9-9 7 7 4-4 8 7M40 3l1.5 5.5L47 10l-5.5 1.5L40 17l-1.5-5.5L33 10l5.5-1.5z'/></svg></div>
+</div></section>
+<div class="part detail"><div class="wrap">
+<section><h2>쓰임새</h2><div><p>그림을 만드는 AI는 서비스마다 부르는 방법이 다릅니다. 이 스킬은 그 차이를 대신 처리해 설명과 비율만 정하면 되게 합니다.</p><p>저는 주로 개념 정리 그림 스킬이 그림을 그릴 때 함께 씁니다.</p></div></section>
+<section><h2>쓰는 상황</h2><div><ul><li>글에 어울리는 그림이 필요한 때</li><li>같은 인물이나 물건이 나오는 그림을 더 만들고 싶은 때</li><li>그림 여러 장을 한꺼번에 만들고 싶은 때</li></ul></div></section>
+<section><h2>주요 기능</h2><div><ul><li>OpenAI, Google, Replicate를 비롯한 여러 서비스 지원</li><li>참고 그림을 바탕으로 한 생성</li><li>비율, 크기, 품질 지정</li><li>여러 장 동시 생성</li><li>저장해 둔 설명으로 다시 만들기</li></ul></div></section>
+<section><h2>일하는 순서</h2><div><ol><li>서비스와 품질 설정</li><li>그림 설명 준비</li><li>그림 생성</li><li>파일 저장</li></ol></div></section>
+<section><h2>넣는 것과 나오는 것</h2><div><div class="pair"><div><h3>넣는 것</h3><ul><li>그림을 설명하는 글</li><li>원할 때 참고 그림</li></ul></div><div><h3>나오는 것</h3><ul><li>그림 파일</li></ul></div></div></div></section>
+<section><h2>부르는 방법과 환경</h2><div><dl class="facts"><div><dt>커맨드</dt><dd>/baoyu-image-gen</dd></div><div><dt>환경</dt><dd>Claude Code(Bun 또는 Node.js, 그림을 만드는 AI 서비스 필요)</dd></div></dl></div></section>
+<section><h2>출처</h2><div><dl class="facts"><div><dt>구분</dt><dd>오픈소스 수정</dd></div><div><dt>만든 이</dt><dd>Jim Liu</dd></div><div><dt>라이선스</dt><dd>MIT</dd></div><div><dt>원 저장소</dt><dd><a href="https://github.com/JimLiu/baoyu-skills">JimLiu/baoyu-skills</a></dd></div></dl><p>2026년 11월 19일의 원본을 가져왔습니다.</p><h3>바꾼 점</h3><ul><li>직접 부를 때만 실행하는 설정 한 줄 추가</li></ul></div></section>
+<nav class="around" aria-label="다른 스킬"><a rel="prev" href="../baoyu-infographic/"><span>이전 스킬</span>개념 정리 그림</a><a rel="next" href="../idea-brief/"><span>다음 스킬</span>아이디어 기획</a><a class="all" href="../">스킬 목록</a></nav>
+</div></div>
+</main>
+<footer class="foot dark"><div class="wrap">
+  <p class="who">이광호 <span>강사이자 개발자</span></p>
+  <nav aria-label="바깥 채널"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a><a href="https://github.com/leekh4232">GitHub</a><a href="https://www.youtube.com/@hossam-school">유튜브</a></nav>
+</div></footer>
+</body>
+</html>

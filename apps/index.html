@@ -1,14 +1,57 @@
 <!doctype html>
 <html lang="ko">
+<!-- .github/scripts/build_pages.py가 만든 파일. 직접 고치지 않는다. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hossam Apps</title>
-<link rel="canonical" href="https://hossam.kr/">
-<meta http-equiv="refresh" content="0; url=/#apps">
-<script>location.replace("/#apps");</script>
+<title>Hossam Apps | 호쌤이 만든 앱</title>
+<meta name="description" content="강사이자 개발자 이광호가 만든 앱을 한 페이지에 모았습니다. 앱마다 하는 일과 쓸 수 있는 환경, AI 연동 방법을 보고 소개 페이지로 이동할 수 있습니다.">
+<link rel="canonical" href="https://hossam.kr/apps/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="hossam.kr">
+<meta property="og:url" content="https://hossam.kr/apps/">
+<meta property="og:title" content="Hossam Apps | 호쌤이 만든 앱">
+<meta property="og:description" content="강사이자 개발자 이광호가 만든 앱을 한 페이지에 모았습니다. 앱마다 하는 일과 쓸 수 있는 환경, AI 연동 방법을 보고 소개 페이지로 이동할 수 있습니다.">
+<meta property="og:image" content="https://hossam.kr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="화이트보드의 그래프를 가리키는 이광호 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#eceeed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../apps/hossam-nav.css">
+<link rel="stylesheet" href="../assets/pages.css">
 </head>
 <body>
-<p><a href="/#apps">Hossam Apps 보기</a></p>
+<a class="skip" href="#main">본문으로 이동</a>
+<nav class="hossam-nav" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<header class="bar"><div class="wrap">
+  <a class="name" href="../apps/">Hossam Apps</a>
+  <nav class="links" aria-label="주요 메뉴"><a href="../apps/" aria-current="page">앱</a><a href="../skills/">스킬</a></nav>
+</div></header>
+<main id="main">
+<section class="part opening"><div class="wrap">
+  <h1>호쌤이 만든 앱</h1>
+  <p>AI가 도구로 쓸 수 있게 하려고 만든 프로그램입니다. 호쌤이 만든 <span data-count>앱을</span> 한곳에 모았습니다. 카드를 누르면 소개 페이지로 이동합니다.</p>
+</div></section>
+<section class="part list"><div class="wrap">
+  <div class="sort" role="group" aria-label="정렬" hidden><button type="button" value="updated" aria-pressed="true">최신 업데이트순</button><button type="button" value="released" aria-pressed="false">출시일순</button><button type="button" value="name" aria-pressed="false">이름순</button></div>
+  <ul class="cards"></ul>
+  <noscript><p class="missing">앱 목록을 불러오지 못했습니다. 자바스크립트가 켜져 있는지 확인하고 잠시 뒤 다시 열어 주세요. <a class="more" href="https://github.com/leekh4232?tab=repositories">GitHub에서 저장소 보기</a></p></noscript>
+</div></section>
+</main>
+<footer class="foot dark"><div class="wrap">
+  <p class="who">이광호 <span>강사이자 개발자</span></p>
+  <nav aria-label="바깥 채널"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a><a href="https://github.com/leekh4232">GitHub</a><a href="https://www.youtube.com/@hossam-school">유튜브</a></nav>
+</div></footer>
+<script src="../assets/lists.js"></script>
+<script src="../assets/app-cards.js"></script>
 </body>
 </html>
