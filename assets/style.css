@@ -151,6 +151,7 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
 .origin.modified { background: #e3ece7; }
 .dark .card { color: var(--ink); }
 .screen .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.unfold { display: none; }
 .missing { margin-top: clamp(16px, 3vh, 32px); }
 
 .posts { width: 100%; margin: clamp(12px, 2.4vh, 28px) 0 12px; }
@@ -322,6 +323,9 @@ h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1.28; }
   .hero .text > p { margin: 20px 0 28px; }
   .work figure { height: 66vw; }
   .work .wrap, .groups, .screen .cards, .now, .records { grid-template-columns: minmax(0, 1fr); }
+  /* 앞의 네 개만 보인다. 단추를 보일 수 없는 옛 브라우저에서는 가리지도 않게 둘 다 :has()로 고른다. */
+  .folded:has(+ .unfold) > :nth-child(n + 5 of :not([hidden])) { display: none; }
+  .folded:has(> :nth-child(5 of :not([hidden]))) + .unfold { display: block; width: 100%; min-height: 48px; margin-top: 24px; border: 1px solid var(--accent); border-radius: var(--radius); background: none; color: var(--accent); font: 600 16px var(--font); cursor: pointer; }
   .now li { min-height: 180px; }
   .past li { grid-template-columns: minmax(0, 1fr) auto; padding: 16px 0; }
   .past .role { order: 0; }

@@ -5,7 +5,9 @@
     : ["", "열", "스물", "서른", "마흔", "쉰", "예순", "일흔", "여든", "아흔"][Math.floor(n / 10)]
     + ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉"][n % 10];
 
-  listApps(document.querySelector("#apps"), "apps.json", {
+  const section = document.querySelector("#apps");
+  fold(section.querySelector(".cards"));
+  listApps(section, "apps.json", {
     heading: "h3",
     keep: app => !app.sites || app.sites.includes("hossam.kr"),
     drawn: n => document.querySelectorAll("[data-count]").forEach(el => {

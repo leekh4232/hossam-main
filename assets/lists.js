@@ -1,6 +1,6 @@
 // 목록을 그리는 코드(apps.js, videos.js, app-cards.js, skills.js)가 함께 쓰는 도구. videos.js는 script.js가 화면 넘기기 효과를 붙일 요소를 찾기 전에 빈 칸부터 만들어,
 // 목록이 늦게 와도 효과와 화면 높이가 그대로이게 한다. 그래서 index.html에서 이 파일, 목록 파일들, script.js 순서로 부른다.
-const { make, picture, load, choose, listApps } = (() => {
+const { make, picture, load, choose, fold, listApps } = (() => {
   const make = (tag, ...kids) => {
     const el = document.createElement(tag);
     el.append(...kids);
@@ -81,6 +81,20 @@ const { make, picture, load, choose, listApps } = (() => {
     bar.hidden = false;
   };
 
+  // 휴대폰에서 앞의 카드만 보이고 단추로 나머지를 펼친다. 가리는 개수와 너비는 style.css의 .folded에 있다.
+  const fold = grid => {
+    const button = make("button", "더 보기");
+    button.type = "button";
+    button.className = "unfold";
+    button.addEventListener("click", () => {
+      const next = [...grid.children].find(item => !item.hidden && !item.offsetParent);
+      grid.classList.remove("folded");
+      next?.querySelector("a").focus({ preventScroll: true }); // 단추가 사라져도 키보드 위치를 잃지 않게 한다
+    });
+    grid.classList.add("folded");
+    grid.after(button);
+  };
+
   const text = (tag, className, ...kids) => Object.assign(make(tag, ...kids), { className });
   const day = (label, date) => {
     if (!date) return [];
@@ -125,5 +139,5 @@ const { make, picture, load, choose, listApps } = (() => {
     });
     load(section, file, draw, fail);
   };
-  return { make, picture, load, choose, listApps };
+  return { make, picture, load, choose, fold, listApps };
 })();
