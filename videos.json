@@ -1,3 +1,24 @@
 {
-  "videos": []
+  "videos": [
+    {
+      "id": "a3LysQXIXsU",
+      "title": "[아이티윌] 머신러닝 59기 (12/30, 시각화)ㅣ[LAB-06] 15-Sub Plot",
+      "published": "2026-12-30T17:14:03+09:00"
+    },
+    {
+      "id": "YbYNCzorYm0",
+      "title": "[아이티윌] 머신러닝 59기 (12/30, 시각화)ㅣ[LAB-06] 14-Lm・Pair Plot (2)",
+      "published": "2026-12-30T17:12:47+09:00"
+    },
+    {
+      "id": "lUo_gjQRgO8",
+      "title": "[아이티윌] 머신러닝 59기 (12/29, 시각화)ㅣ[LAB-06] 14-Lm・Pair Plot (1)",
+      "published": "2026-12-30T17:10:00+09:00"
+    },
+    {
+      "id": "lW-NXvnp6pQ",
+      "title": "[아이티윌] 머신러닝 59기 (12/29, 시각화)ㅣ[LAB-06] 13. Convex Hull",
+      "published": "2026-12-30T17:08:49+09:00"
+    }
+  ]
 }
