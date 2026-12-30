@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tiles 테마 · Slidev Themes</title>
+<meta name="description" content="독후감 · 도서리뷰용 Slidev 테마 tiles: 원색 도형 타일을 이어 붙인 포스터 모양의 밝은 테마. 무늬와 색을 정하는 숫자 seed, 타일 자리를 고르는 tiles, 책 정보 프런트매터">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://hossam.kr/slidev-themes/tiles.html">
+<meta property="og:title" content="tiles 테마 · Slidev Themes">
+<meta property="og:description" content="독후감 · 도서리뷰용 Slidev 테마 tiles: 원색 도형 타일을 이어 붙인 포스터 모양의 밝은 테마. 무늬와 색을 정하는 숫자 seed, 타일 자리를 고르는 tiles, 책 정보 프런트매터">
+<meta property="og:url" content="https://hossam.kr/slidev-themes/tiles.html">
+<meta property="og:image" content="https://hossam.kr/slidev-themes/img/tiles-cover.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="manual.css">
+<link rel="stylesheet" href="code.css">
+<link rel="stylesheet" href="../apps/hossam-nav.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "tiles 테마 매뉴얼",
+  "description": "미리보기, 설정, 책 정보, 사이드바, 무늬와 타일 자리, 레이아웃, 색과 글꼴, 모든 컴포넌트, 전체 예제.",
+  "url": "https://hossam.kr/slidev-themes/tiles.html",
+  "inLanguage": "ko",
+  "about": {
+    "@type": "SoftwareSourceCode",
+    "name": "Slidev Themes · tiles",
+    "codeRepository": "https://github.com/leekh4232/slidev-themes"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Slidev Themes",
+    "url": "https://hossam.kr/slidev-themes/"
+  }
+}
+</script>
+</head>
+<body>
+<nav class="hossam-nav" data-app="slidev-themes" aria-label="호쌤 사이트"><div><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<aside class="sidebar"><a class="brand" href="./">Slidev Themes</a><nav class="pages" aria-label="문서"><a href="hossam.html">hossam</a><a href="mallang.html">mallang</a><a href="lab.html">lab</a><a href="jussam.html">jussam</a><a href="cupertino.html">cupertino</a><a href="editorial.html">editorial</a><a href="onair.html">onair</a><a href="noel.html">noel</a><a href="mitten.html">mitten</a><a href="seoga.html">seoga</a><a href="bookpals.html">bookpals</a><a href="sticker.html">sticker</a><a href="bookcat.html">bookcat</a><a href="tiles.html" class="current">tiles</a><a href="cutout.html">cutout</a><a href="ridge.html">ridge</a><a href="voyage.html">voyage</a><a href="components.html">컴포넌트 갤러리</a><a href="https://github.com/leekh4232/slidev-themes">GitHub</a></nav><nav class="toc" aria-label="이 페이지의 목차"><a href="#preview">미리보기</a><a href="#start">시작하기</a><a href="#book">책 정보</a><a href="#sidebar">사이드바와 조작</a><a href="#tiles">무늬와 타일 자리</a><a href="#layouts">레이아웃</a><a href="#color">색과 글꼴</a><a href="#all">모든 컴포넌트</a><a href="#example">전체 예제</a></nav></aside>
+<main>
+<div class="hero"><h1>tiles 테마 <span class="badge">독서</span></h1><p>독후감과 도서리뷰를 발표할 때 쓰는 밝은 테마입니다. 파랑, 빨강, 노랑, 초록, 분홍의 도형 타일을 이어 붙여 쪽마다 다른 무늬를 만듭니다. 덱 헤더의 숫자 하나로 무늬와 색이 통째로 바뀌므로 책마다 다른 표지를 얻을 수 있습니다. 쪽이 열릴 때 타일이 돌아가 맞춰집니다. 레이아웃과 컴포넌트는 jussam과 같습니다.</p></div>
+<figure><img src="img/tiles-cover.jpg" alt="tiles 테마의 표지: 메밀꽃 필 무렵 독후감" loading="lazy"><figcaption>표지(cover 레이아웃). 제목 글자는 줄 길이와 줄 수에 맞춰 저절로 커지고 작아집니다.</figcaption></figure>
+<h2 id="preview">미리보기</h2>
+<p>예제 덱 두 개의 쪽을 그대로 찍었습니다. 앞의 열 장은 소설 「메밀꽃 필 무렵」 독후감(<a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/tiles-example.md">tiles-example.md</a>), 뒤의 열 장은 시집 「하늘과 바람과 별과 시」 도서리뷰(<a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/tiles-review-example.md">tiles-review-example.md</a>)이고, 끝의 두 장은 어두운 테마입니다. 읽은 사람과 느낀 점, 별점은 예시입니다. 그림을 누르면 크게 봅니다.</p>
+<div class="gallery">
+<figure><a href="img/tiles-cover.jpg"><img src="img/tiles-cover.jpg" alt="cover: 표지. 책 제목과 지은이, 읽은 기록" loading="lazy"></a><figcaption><b>cover</b> 표지. 책 제목과 지은이, 읽은 기록</figcaption></figure>
+<figure><a href="img/tiles-reason.jpg"><img src="img/tiles-reason.jpg" alt="magazine: 읽게 된 까닭과 읽기 전의 물음" loading="lazy"></a><figcaption><b>magazine</b> 읽게 된 까닭과 읽기 전의 물음</figcaption></figure>
+<figure><a href="img/tiles-section-1.jpg"><img src="img/tiles-section-1.jpg" alt="section: 첫째 간지. 타일은 오른쪽" loading="lazy"></a><figcaption><b>section</b> 첫째 간지. 타일은 오른쪽</figcaption></figure>
+<figure><a href="img/tiles-story.jpg"><img src="img/tiles-story.jpg" alt="Timeline: 줄거리 다섯 단계(tiles: steps 5)" loading="lazy"></a><figcaption><b>Timeline</b> 줄거리 다섯 단계(tiles: steps 5)</figcaption></figure>
+<figure><a href="img/tiles-people.jpg"><img src="img/tiles-people.jpg" alt="NodeMap: 인물 관계도(tiles: flag)" loading="lazy"></a><figcaption><b>NodeMap</b> 인물 관계도(tiles: flag)</figcaption></figure>
+<figure><a href="img/tiles-quote.jpg"><img src="img/tiles-quote.jpg" alt="Quote: 마음에 남은 문장(tiles: floor)" loading="lazy"></a><figcaption><b>Quote</b> 마음에 남은 문장(tiles: floor)</figcaption></figure>
+<figure><a href="img/tiles-section-2.jpg"><img src="img/tiles-section-2.jpg" alt="section: 둘째 간지. 타일은 왼쪽" loading="lazy"></a><figcaption><b>section</b> 둘째 간지. 타일은 왼쪽</figcaption></figure>
+<figure><a href="img/tiles-feelings.jpg"><img src="img/tiles-feelings.jpg" alt="cards: 느낀 점 세 가지" loading="lazy"></a><figcaption><b>cards</b> 느낀 점 세 가지</figcaption></figure>
+<figure><a href="img/tiles-memory.jpg"><img src="img/tiles-memory.jpg" alt="BeforeAfter: 소설 속 장면과 떠오른 기억(tiles: middle)" loading="lazy"></a><figcaption><b>BeforeAfter</b> 소설 속 장면과 떠오른 기억(tiles: middle)</figcaption></figure>
+<figure><a href="img/tiles-finish.jpg"><img src="img/tiles-finish.jpg" alt="Core: 계단처럼 쌓인 타일(class: finish)" loading="lazy"></a><figcaption><b>Core</b> 계단처럼 쌓인 타일(class: finish)</figcaption></figure>
+<figure><a href="img/tiles-review-cover.jpg"><img src="img/tiles-review-cover.jpg" alt="cover: 도서리뷰 표지와 별점" loading="lazy"></a><figcaption><b>cover</b> 도서리뷰 표지와 별점</figcaption></figure>
+<figure><a href="img/tiles-punch.jpg"><img src="img/tiles-punch.jpg" alt="Punch: 한 줄 평(tiles: wall)" loading="lazy"></a><figcaption><b>Punch</b> 한 줄 평(tiles: wall)</figcaption></figure>
+<figure><a href="img/tiles-author.jpg"><img src="img/tiles-author.jpg" alt="Timeline: 책과 지은이(tiles: steps 6)" loading="lazy"></a><figcaption><b>Timeline</b> 책과 지은이(tiles: steps 6)</figcaption></figure>
+<figure><a href="img/tiles-structure.jpg"><img src="img/tiles-structure.jpg" alt="Grid · HBar: 책의 짜임과 막대 차트" loading="lazy"></a><figcaption><b>Grid · HBar</b> 책의 짜임과 막대 차트</figcaption></figure>
+<figure><a href="img/tiles-review-section.jpg"><img src="img/tiles-review-section.jpg" alt="section: 도서리뷰의 간지" loading="lazy"></a><figcaption><b>section</b> 도서리뷰의 간지</figcaption></figure>
+<figure><a href="img/tiles-poem.jpg"><img src="img/tiles-poem.jpg" alt="Quote: 긴 시를 옮긴 인용 쪽" loading="lazy"></a><figcaption><b>Quote</b> 긴 시를 옮긴 인용 쪽</figcaption></figure>
+<figure><a href="img/tiles-pros.jpg"><img src="img/tiles-pros.jpg" alt="cards: 좋은 점과 아쉬운 점" loading="lazy"></a><figcaption><b>cards</b> 좋은 점과 아쉬운 점</figcaption></figure>
+<figure><a href="img/tiles-readers.jpg"><img src="img/tiles-readers.jpg" alt="table: 어울리는 독자를 정리한 표" loading="lazy"></a><figcaption><b>table</b> 어울리는 독자를 정리한 표</figcaption></figure>
+<figure><a href="img/tiles-rating.jpg"><img src="img/tiles-rating.jpg" alt="Stat · Meter: 별점 타일과 항목별 점수(tiles: rating 4.5)" loading="lazy"></a><figcaption><b>Stat · Meter</b> 별점 타일과 항목별 점수(tiles: rating 4.5)</figcaption></figure>
+<figure><a href="img/tiles-review-finish.jpg"><img src="img/tiles-review-finish.jpg" alt="Core: 총평" loading="lazy"></a><figcaption><b>Core</b> 총평</figcaption></figure>
+<figure><a href="img/tiles-dark-cover.jpg"><img src="img/tiles-dark-cover.jpg" alt="어두운 테마: 표지" loading="lazy"></a><figcaption><b>어두운 테마</b> 표지</figcaption></figure>
+<figure><a href="img/tiles-dark-rating.jpg"><img src="img/tiles-dark-rating.jpg" alt="어두운 테마: 별점 쪽" loading="lazy"></a><figcaption><b>어두운 테마</b> 별점 쪽</figcaption></figure>
+</div>
+<h2 id="start">시작하기</h2>
+<p>저장소를 받은 뒤(<code>git clone https://github.com/leekh4232/slidev-themes.git</code>) 프런트매터에 테마 폴더 경로를 md 파일 기준으로 적습니다. 첫 슬라이드의 프런트매터에는 덱 전체 설정과 표지 설정을 함께 적습니다.</p>
+<pre><code class="language-md">---
+theme: ./slidev-themes/tiles
+title: 독후감 · 메밀꽃 필 무렵
+layout: cover
+eyebrow: 독후감
+book: 메밀꽃&lt;br&gt;필 무렵
+writer: 이효석
+published: 1936년 발표
+reader: 홍길동
+readAt: 2026년 12월 20일
+seed: 1936                 # 무늬와 색을 정하는 숫자
+# colorMode: dark          # 어두운 바탕으로 열기. 생략하면 light
+# sidebar: false           # 목차 사이드바 끄기. 생략하면 켬
+---</code></pre>
+<table><thead><tr><th>옵션</th><th>값</th><th>기본</th></tr></thead><tbody><tr><td><code>seed</code></td><td>타일 무늬와 색 차례를 정하는 0 이상의 정수입니다. 책이 나온 해를 적으면 책마다 달라집니다</td><td><code>1</code></td></tr><tr><td><code>colorMode</code></td><td><code>light</code>면 밝은 바탕, <code>dark</code>면 어두운 바탕으로 엽니다. 발표 중에는 d 키로 바꾸고, 다시 열면 이 값으로 돌아옵니다</td><td><code>light</code></td></tr><tr><td><code>sidebar</code></td><td><code>true</code>면 발표 화면 왼쪽에 목차 사이드바, <code>false</code>면 슬라이드만 보입니다</td><td><code>true</code></td></tr><tr><td><code>exportDark</code></td><td><code>true</code>면 PDF · PNG를 어두운 테마로, <code>false</code>면 밝은 테마로 내보냅니다</td><td><code>colorMode</code>를 따름</td></tr><tr><td><code>fontScale</code></td><td>본문 배율(0.6~2)입니다. 덱을 이 배율로 엽니다</td><td>마지막에 고른 배율</td></tr><tr><td><code>manuscript</code></td><td><code>true</code>면 사이드바에 📄 원고 버튼이 생깁니다</td><td><code>true</code></td></tr></tbody></table>
+<h2 id="book">책 정보</h2>
+<p>표지(<code>layout: cover</code>)의 프런트매터에 책과 읽은 기록을 적습니다. 적지 않은 것은 자리를 비웁니다. 독서 테마 여섯 가지(tiles · <a href="bookpals.html">bookpals</a> · <a href="sticker.html">sticker</a> · <a href="bookcat.html">bookcat</a> · <a href="cutout.html">cutout</a> · <a href="ridge.html">ridge</a>)가 같은 이름을 쓰므로, <code>theme</code> 경로만 바꾸면 같은 덱을 다른 모양으로 열 수 있습니다.</p>
+<table><thead><tr><th>프런트매터</th><th>뜻</th><th>예</th></tr></thead><tbody><tr><td><code>eyebrow</code></td><td>제목 위 한 줄</td><td><code>독후감</code></td></tr><tr><td><code>book</code></td><td>책 제목. 줄을 나누려면 <code>&lt;br&gt;</code>을 넣습니다. 적지 않으면 본문의 <code># 제목</code>을 씁니다</td><td><code>메밀꽃&lt;br&gt;필 무렵</code></td></tr><tr><td><code>writer</code></td><td>지은이</td><td><code>이효석</code></td></tr><tr><td><code>published</code></td><td>펴낸 해나 발표한 해</td><td><code>1936년 발표</code></td></tr><tr><td><code>reader</code></td><td>읽은 사람. 적지 않으면 덱 헤더의 <code>author</code>를 씁니다</td><td><code>홍길동</code></td></tr><tr><td><code>readAt</code></td><td>읽은 날</td><td><code>2026년 12월 20일</code></td></tr><tr><td><code>rating</code></td><td>별점 0~5. <code>4.5</code>처럼 소수도 됩니다</td><td><code>4.5</code></td></tr></tbody></table>
+<p>본문 쪽에 출처를 밝힐 때는 쪽 프런트매터 <code>source</code>를 씁니다. 쪽 아래에 작은 글로 놓입니다.</p>
+<h2 id="sidebar">사이드바와 조작</h2>
+<p>왼쪽 위 ☰ 버튼으로 목차 사이드바를 펼칩니다. 처음에는 접힌 채 열립니다. <code>d</code>는 늘 쓸 수 있고, 나머지 단축키는 사이드바를 켠 덱에서만 동작합니다.</p>
+<table><thead><tr><th>키</th><th>동작</th></tr></thead><tbody><tr><td><code>d</code></td><td>밝은/어두운 테마</td></tr><tr><td><code>s</code></td><td>사이드바 접기/펼치기</td></tr><tr><td><code>a</code></td><td>애니메이션 켬/끔</td></tr><tr><td><code>+</code> <code>-</code> <code>0</code></td><td>본문 확대 · 축소 · 기본 배율</td></tr></tbody></table>
+<h2 id="tiles">무늬와 타일 자리</h2>
+<p>타일의 도형과 색은 덱 헤더의 <code>seed</code>와 쪽 번호로 정해집니다. 숫자가 같으면 언제 열어도 같은 무늬가 나오고, 숫자를 바꾸면 모든 쪽의 무늬와 색이 함께 바뀝니다. 독후감 예제는 소설이 발표된 해 <code>1936</code>, 도서리뷰 예제는 초판이 나온 해 <code>1948</code>을 적었습니다. 쪽을 끼워 넣거나 빼면 쪽 번호가 달라지므로 그 뒤쪽의 무늬도 바뀝니다.</p>
+<h3 id="tiles-places">타일 자리</h3>
+<p>본문 쪽은 쪽 프런트매터 <code>tiles</code>에 자리 이름을 적습니다. 글은 타일을 비켜 놓입니다. 적지 않으면 짝수 쪽은 <code>pillar</code>, 홀수 쪽은 <code>hem</code>이 됩니다.</p>
+<table><thead><tr><th>이름</th><th>타일이 놓이는 곳</th><th>어울리는 내용</th></tr></thead><tbody><tr><td><code>pillar</code></td><td>오른쪽 세로 한 줄</td><td>글, 표, 웹진형</td></tr><tr><td><code>hem</code></td><td>아래 얇은 한 줄</td><td>차트, 두 단 글</td></tr><tr><td><code>flag</code></td><td>오른쪽 위 짧은 줄. 제목은 왼쪽에 짧게</td><td><code>NodeMap</code> 관계도</td></tr><tr><td><code>steps 5</code></td><td>제목 아래에 숫자만큼 나눈 타일. 타일마다 아래에 한 단계씩</td><td>같은 개수의 <code>Timeline</code></td></tr><tr><td><code>floor</code></td><td>아래 굵은 한 줄. 바탕은 색 면</td><td><code>Quote</code> 인용</td></tr><tr><td><code>wall</code></td><td>왼쪽 큰 타일 세 개. 바탕은 색 면</td><td><code>Punch</code> 한 줄 평</td></tr><tr><td><code>middle</code></td><td>가운데 세로 한 줄. 왼쪽 반은 색 면</td><td><code>BeforeAfter</code> 비교</td></tr><tr><td><code>rating 4.5</code></td><td>제목 아래 다섯 칸에 별점만큼 채운 동그라미</td><td><code>Stat</code> · <code>Meter</code> 별점</td></tr><tr><td><code>stairs</code></td><td>오른쪽에 계단처럼 쌓인 타일. 바탕은 색 면</td><td>마무리. <code>class: finish</code>를 적으면 저절로</td></tr><tr><td><code>none</code></td><td>타일 없음</td><td>표나 그림이 넓은 쪽</td></tr></tbody></table>
+<p>표지와 간지, 카드형 쪽은 레이아웃에 맞는 자리가 저절로 정해집니다. 간지는 타일이 오른쪽과 왼쪽에 번갈아 놓이고, 카드형은 칸마다 위에 작은 무늬 판이 놓입니다. <code>steps</code>와 <code>rating</code>의 숫자는 본문의 단계 수, 별점과 같게 적습니다.</p>
+<pre><code class="language-md">---
+tiles: steps 5
+---
+
+# 줄거리
+
+&lt;Timeline&gt;
+&lt;li&gt;&lt;b&gt;봉평 장&lt;/b&gt;장사를 접은 저녁&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;나귀 소동&lt;/b&gt;날뛰는 나귀를 알리러 달려온 동이&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;달밤의 산길&lt;/b&gt;다시 꺼내는 옛 인연&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;깊은 개울&lt;/b&gt;허 생원을 업고 건너는 동이&lt;/li&gt;
+&lt;li class="now"&gt;&lt;b&gt;다시 길 위&lt;/b&gt;제천으로 정한 다음 길&lt;/li&gt;
+&lt;/Timeline&gt;</code></pre>
+<h3 id="tiles-quote">인용과 마무리</h3>
+<p>인용 쪽은 <code>tiles: floor</code>에 <code>Quote</code>만 둡니다. 세 줄까지는 그대로 쓰고, 더 긴 시는 <code>--rows</code>에 줄 수를 적으면 글자가 그만큼 작아집니다. 줄은 저절로 바뀌지 않으니 <code>&lt;br&gt;</code>로 나눕니다. 제목이 없는 쪽이므로 목차에 보일 <code>title</code>을 적습니다. 마무리 쪽은 <code>class: finish</code>를 적으며, 글은 왼쪽 800px 안에 놓입니다.</p>
+<pre><code class="language-md">---
+title: 인상 깊은 시구
+tiles: floor
+---
+
+&lt;Quote from="윤동주, 「서시」" style="--rows: 6"&gt;
+죽는 날까지 하늘을 우러러&lt;br&gt;
+한점 부끄럼이 없기를,
+&lt;/Quote&gt;</code></pre>
+<h2 id="layouts">레이아웃</h2>
+<p>모든 테마와 같은 레이아웃 11종을 씁니다.</p>
+<table><thead><tr><th>레이아웃</th><th>이 테마의 모양</th><th>프런트매터</th></tr></thead><tbody><tr><td><code>cover</code></td><td>흰 바탕에 큰 책 제목, 오른쪽에 큰 원이 든 타일</td><td><a href="#book">책 정보</a></td></tr><tr><td><code>section</code></td><td>색 면 바탕에 큰 제목. 타일은 오른쪽과 왼쪽에 번갈아 놓임</td><td>-</td></tr><tr><td><code>default</code></td><td>제목과 본문, 쪽 번호에 따라 바뀌는 타일. <code>class: finish</code>면 마무리 쪽</td><td><code>tiles</code> · <code>eyebrow</code> · <code>part</code> · <code>source</code></td></tr><tr><td><code>cards</code></td><td>상자 없이 칸마다 위에 타일 판</td><td><code>cols</code>(기본 3)</td></tr><tr><td><code>magazine</code></td><td>왼쪽 글, 오른쪽 <code>::right::</code> 칸은 큰 사분원 카드</td><td>-</td></tr><tr><td><code>infographic</code></td><td>제목은 위, 나머지는 가운데 무대</td><td>-</td></tr><tr><td><code>blocks</code></td><td><code>###</code> 소제목마다 칸(<a href="editorial.html#l-blocks">예</a>)</td><td><code>cols</code>(기본 2)</td></tr><tr><td><code>stage</code></td><td>무대 쪽(<a href="hossam.html#l-stage">예</a>)</td><td><code>title</code> · <code>mascot</code> · <code>who</code></td></tr><tr><td><code>place</code></td><td>장소 하나의 개요(<a href="mitten.html#place">예</a>)</td><td><code>no</code> · <code>kind</code> · <code>region</code> · <code>late</code> · <code>image</code> · <code>caption</code> · <code>facts</code> · <code>navi</code> · <code>addr</code> · <code>tel</code></td></tr><tr><td><code>photos</code></td><td>사진 3~6장(<a href="mitten.html#photos">예</a>)</td><td><code>photos</code></td></tr><tr><td><code>video</code></td><td>동영상 한 쪽 가득(<a href="onair.html#l-video">프런트매터 설명</a>)</td><td><code>clip</code> 등</td></tr></tbody></table>
+<h3 id="l-head">상단 바 · 진행자 · 보드</h3>
+<p>모든 테마의 모든 레이아웃이 같은 쪽 프런트매터를 읽고, 그 테마의 색과 글꼴로 그립니다. <code>series</code> · <code>part</code> · <code>label</code> · <code>badge</code>를 하나도 적지 않으면 바를 그리지 않습니다. 진행자와 로봇은 <code>video</code>를 뺀 레이아웃에서, 보드는 <code>default</code>에서 씁니다.</p>
+<table><thead><tr><th>프런트매터</th><th>뜻</th><th>예</th></tr></thead><tbody><tr><td><code>series</code></td><td>바 왼쪽 딱지. 시리즈 · 발표 이름</td><td><code>양말 실종 사건</code></td></tr><tr><td><code>part</code></td><td>파트 번호. 바에 <code>Part 01</code> 꼴로 보입니다. 간지에서 바 없이 번호 머리말만 쓰려면 <code>bar: false</code>를 함께 적습니다</td><td><code>2</code></td></tr><tr><td><code>label</code></td><td>바에 적는 쪽 제목</td><td><code>용의자 셋</code></td></tr><tr><td><code>badge</code></td><td>바 오른쪽 노란 딱지. 기준 · 출처 같은 한마디</td><td><code>가상 사례</code></td></tr><tr><td><code>head</code></td><td>큰 제목. 본문의 <code># 제목</code> 대신 씁니다. 글 하나 또는 단계별 배열이고, <code>**초록**</code> · <code>*빨강*</code>으로 강조합니다. 배열이면 <code>clicks</code>에 단계 수를 적습니다</td><td><code>['또 *한 짝*이 없다', '**집 안**에 있다']</code></td></tr><tr><td><code>bar</code></td><td><code>false</code>면 <code>series</code> 등을 적어도 상단 바를 그리지 않습니다. 덱 머리말 <code>defaults</code>에 두면 덱 전체에 적용됩니다</td><td><code>false</code></td></tr><tr><td><code>host</code></td><td>진행자 칸을 붙입니다. <code>right</code> · <code>left</code>. 본문은 그 자리만큼 비켜납니다. <code>hostSrc</code>(그림 · 영상 경로) · <code>hostName</code>(이름표) · <code>talk</code>(들썩임) · <code>hostCamera</code>(<a href="onair.html#camera">웹캠</a>)를 함께 씁니다</td><td><code>right</code></td></tr><tr><td><code>bot</code></td><td>픽셀 로봇을 왼쪽 아래에 세웁니다(<code>host: left</code>면 오른쪽 아래). <code>mood</code>(표정, 단계별 배열) · <code>botTag</code>(이름표)를 함께 씁니다</td><td><code>true</code></td></tr><tr><td><code>board</code></td><td><code>default</code> 쪽의 본문을 가운데 보드(1000 × 500)에 그립니다. 안의 좌표는 보드 기준 px. <code>false</code>면 같은 자리에 판 없이 그립니다</td><td><code>true</code></td></tr><tr><td><code>camera</code></td><td>보드 안 화면 확대. <code>배율 가로위치 세로위치</code>를 단계별로 적습니다. 적으면 <code>board</code>가 없어도 보드 쪽이 됩니다</td><td><code>['1', '1.3 30% 50%']</code></td></tr></tbody></table>
+<h3 id="l-classes">배치 · 글자 클래스</h3>
+<p>모든 테마에서 같은 이름으로 씁니다. <code>class="in"</code>을 주면 쪽이 열릴 때 아래에서 떠오르고, <code>d1</code> ~ <code>d5</code>를 함께 주면 나타나는 순서가 늦춰집니다.</p>
+<table><thead><tr><th>클래스</th><th>뜻</th></tr></thead><tbody><tr><td><code>.row</code> · <code>.col</code></td><td>안의 칸을 같은 폭으로 나란히 · 세로로 쌓기</td></tr><tr><td><code>.g2</code> · <code>.g3</code> · <code>.g4</code></td><td>두 · 세 · 네 칸 격자. <code>default</code> 쪽에 바로 두면 남은 높이를 채웁니다</td></tr><tr><td><code>.fill</code></td><td>남은 높이 채우기</td></tr><tr><td><code>.center</code> · <code>.pad</code></td><td>보드 한가운데에 세로로 모으기 · 보드 안쪽 여백(26px 30px)</td></tr><tr><td><code>.grn</code>(<code>.g</code>) · <code>.amb</code> · <code>.blu</code> · <code>.red</code>(<code>.r</code>) · <code>.mute</code></td><td>글자 색. 색은 이 테마의 강조색</td></tr><tr><td><code>.mono</code> · <code>.sm</code> · <code>.big</code></td><td>고정폭 글꼴 · 작은 글(17px) · 큰 숫자(56px)</td></tr><tr><td><code>v-click</code></td><td>그 단계에 조금 떠오르며 나타남</td></tr></tbody></table>
+<h2 id="color">색과 글꼴</h2>
+<table><thead><tr><th>쓰임</th><th>밝은 테마(기본)</th><th>어두운 테마</th></tr></thead><tbody><tr><td>바탕 · 글자</td><td><code>#ffffff</code> · <code>#14142b</code></td><td><code>#14142b</code> · <code>#ffffff</code></td></tr><tr><td>강조색(<code>py</code>)</td><td><code>#2a3cff</code></td><td><code>#ffc91f</code></td></tr><tr><td>타일 다섯 색</td><td><code>#2a3cff</code> · <code>#ff4b2b</code> · <code>#ffc91f</code> · <code>#00a878</code> · <code>#ffb1d0</code></td><td>밝은 테마와 같음</td></tr></tbody></table>
+<table><thead><tr><th>글꼴</th><th>쓰는 곳</th></tr></thead><tbody><tr><td>Pretendard</td><td>제목 · 본문 · 표 · 차트</td></tr><tr><td>JetBrains Mono</td><td>코드</td></tr></tbody></table>
+<p>글꼴은 인터넷에서 불러옵니다. 색과 모서리는 <code>tiles/styles/shared.css</code>의 변수로 바꿉니다. 타일 무늬와 자리는 <code>tiles/art/tiles.ts</code>에 있습니다.</p>
+<h2 id="all">모든 컴포넌트</h2>
+<p>모든 테마가 같은 컴포넌트 80종을 씁니다. 다른 테마 매뉴얼에 실린 컴포넌트도 이 덱에 프롭 그대로 쓰면 tiles의 색과 글꼴, 모서리로 그려집니다. 덱 머리말에 따로 적을 것은 없습니다. 프롭과 예는 아래 표의 매뉴얼에 있고, 테마마다 그린 모양은 <a href="components.html">컴포넌트 갤러리</a>에서 비교할 수 있습니다.</p>
+<table><thead><tr><th>처음 만든 테마</th><th>쓰임</th><th>컴포넌트</th><th>프롭 설명</th></tr></thead><tbody><tr><td>hossam</td><td>기본 상자 · 개념 · 그림</td><td><code>Grid</code> · <code>Callout</code> · <code>Prompt</code> · <code>Output</code> · <code>Steps</code> · <code>Flow</code> · <code>Timeline</code> · <code>Stat</code> · <code>Tile</code> · <code>Core</code> · <code>Chip</code> · <code>YoutubeCard</code> · <code>Punch</code> · <code>Strike</code> · <code>Versus</code> · <code>Quote</code> · <code>DoDont</code> · <code>Pick</code> · <code>Mascot</code> · <code>Glyph</code> · <code>AgentLoop</code></td><td><a href="hossam.html#components">hossam 매뉴얼</a></td></tr><tr><td>onair</td><td>카드 · 보드 · 영상</td><td><code>Card</code> · <code>Metric</code> · <code>Bars</code> · <code>Clip</code> · <code>Host</code> · <code>Pill</code> · <code>NodeFlow</code> · <code>Cursor</code> · <code>Chat</code> · <code>Gantt</code> · <code>Win</code> · <code>Stamp</code> · <code>Bot</code> · <code>SeriesBar</code> · <code>StepHead</code></td><td><a href="onair.html#components">onair 매뉴얼</a></td></tr><tr><td>jussam</td><td>발표 · 차트</td><td><code>Panel</code> · <code>Kicker</code> · <code>Note</code> · <code>Hero</code> · <code>Agenda</code> · <code>NumList</code> · <code>Item</code> · <code>BeforeAfter</code> · <code>Side</code> · <code>Gauge</code> · <code>Slope</code> · <code>Funnel</code> · <code>Branch</code> · <code>HBar</code> · <code>Meter</code> · <code>ColBars</code> · <code>Mul</code> · <code>Formula</code> · <code>Figure</code> · <code>Roadmap</code> · <code>NodeMap</code> · <code>Eras</code> · <code>Spacer</code></td><td><a href="jussam.html#components">jussam 매뉴얼</a></td></tr><tr><td>editorial</td><td>보고서 인포그래픽</td><td><code>Review</code> · <code>Trend</code> · <code>Dumbbell</code> · <code>Lanes</code> · <code>VarGrid</code> · <code>Hypo</code> · <code>HypoGrid</code> · <code>Stats</code> · <code>Checklist</code> · <code>StepTrack</code> · <code>Donut</code> · <code>Waffle</code> · <code>CanCannot</code></td><td><a href="editorial.html#components">editorial 매뉴얼</a></td></tr><tr><td>lab</td><td>실습 문제</td><td><code>Problem</code></td><td><a href="lab.html#components">lab 매뉴얼</a></td></tr><tr><td>seoga</td><td>책 쪽</td><td><code>Reading</code> · <code>Shelf</code> · <code>Night</code> · <code>Moves</code></td><td><a href="seoga.html#book">seoga 매뉴얼</a></td></tr><tr><td>voyage</td><td>항해 지도 · 캐릭터</td><td><code>SeaMap</code> · <code>MapLabel</code> · <code>Standee</code></td><td><a href="voyage.html#scene">voyage 매뉴얼</a></td></tr></tbody></table>
+<h3 id="all-pick">이름 하나, 모양 여럿</h3>
+<p>아래 다섯 이름은 받은 프롭을 보고 그릴 모양을 고릅니다. 모양을 가를 프롭이 하나도 없을 때만 테마에 따라 기본 모양이 다릅니다.</p>
+<table><thead><tr><th>이름</th><th>프롭 → 모양</th><th>가를 프롭이 없을 때</th></tr></thead><tbody><tr><td><code>Card</code></td><td><code>label</code> · <code>title</code> · <code>num</code> · <code>kind</code> · <code>glow</code> → onair 카드 / <code>k</code> · <code>t</code> · <code>acc</code> · <code>sm</code> · <code>lg</code> · <code>dim</code> → Panel</td><td>jussam · cupertino · noel · mitten · seoga · voyage와 독서 테마는 Panel, 그 밖은 onair 카드</td></tr><tr><td><code>Bars</code></td><td><code>rows</code> → onair 가로 막대 / <code>labels</code> · <code>groups</code> → ColBars / <code>items</code> → editorial 비율 막대</td><td>onair 가로 막대</td></tr><tr><td><code>Flow</code></td><td><code>&lt;li&gt;</code> 슬롯 → Steps 흐름도 / <code>nodes</code> · <code>edges</code> → NodeFlow / <code>steps</code> → editorial 단계 카드</td><td>Steps 흐름도</td></tr><tr><td><code>Stat</code></td><td><code>value</code> · <code>unit</code> · <code>label</code> → 큰 숫자 타일 / <code>n</code> · <code>fill</code> → 눈금 막대 카드 / <code>v</code> · <code>top</code> · <code>sub</code> → Metric</td><td>onair는 Metric, 그 밖은 큰 숫자 타일</td></tr><tr><td><code>Chip</code></td><td><code>color</code>, <code>kind</code>=fill · outline · dashed → hossam 칩 / <code>kind</code>=grn · amb · blu · red · gray, <code>dot</code> → Pill</td><td>onair는 Pill, 그 밖은 hossam 칩</td></tr></tbody></table>
+<h2 id="example">전체 예제</h2>
+<p>독후감 예제 덱입니다. 그대로 저장해 책과 내용을 바꿔 쓰면 됩니다. 도서리뷰 형식은 <a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/tiles-review-example.md">tiles-review-example.md</a>를 봅니다.</p>
+<pre><code class="language-md">---
+theme: ./slidev-themes/tiles
+seed: 1936
+title: 독후감 · 메밀꽃 필 무렵
+layout: cover
+eyebrow: 독후감
+book: 메밀꽃&lt;br&gt;필 무렵
+writer: 이효석
+published: 1936년 발표
+reader: 홍길동
+readAt: 2026년 12월 20일
+---
+
+&lt;!--
+tiles 테마 예제 덱: 독후감.
+seed 는 타일 무늬와 색 짝을 정하는 숫자다. 여기서는 소설이 발표된 해를 적었다. 타일 자리는 쪽마다 프런트매터 tiles 로 고른다(이름은 tiles/art/tiles.ts 의 PLACES).
+표지의 책 정보는 이 쪽의 프런트매터(book · writer · published · reader · readAt · rating)로 적는다. 적지 않은 것은 자리를 비운다(이 덱은 별점을 적지 않았다).
+읽은 사람 · 읽은 날 · 느낀 점 · 경험은 모두 예시다. 실제 발표에서는 자기 것으로 바꾼다.
+소설의 내용과 인용은 위키문헌에 실린 글로 확인했다: https://ko.wikisource.org/wiki/메밀꽃_필_무렵
+--&gt;
+
+---
+layout: magazine
+tiles: pillar
+---
+
+# 읽게 된 까닭
+
+제목은 오래 알았지만 끝까지 읽은 적은 없는 소설이었다.
+
+달밤의 메밀밭을 그린 대목이 아름답다는 말을 자주 들었다. 그 장면이 이야기의 어디쯤에 놓이는지, 왜 하필 메밀밭이어야 했는지 궁금해서 책을 폈다.
+
+::right::
+
+&lt;Card t="읽기 전에 품은 물음"&gt;
+
+- 달밤 장면이 놓인 자리
+- 장터를 떠도는 사람의 하루
+- 짧은 소설이 끝나는 방식
+
+&lt;/Card&gt;
+
+&lt;!--
+예시로 쓴 까닭이다. 자기가 책을 고른 까닭과 읽기 전에 궁금했던 점으로 바꾼다.
+--&gt;
+
+---
+layout: section
+---
+
+# 이야기 속으로
+
+봉평 장에서 대화로 가는 하룻밤의 길
+
+---
+tiles: steps 5
+---
+
+# 줄거리
+
+&lt;Timeline&gt;
+&lt;li&gt;&lt;b&gt;봉평 장&lt;/b&gt;장사를 접은 저녁, 충주집에서 젊은 동이를 나무라는 허&amp;nbsp;생원&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;나귀 소동&lt;/b&gt;날뛰는 나귀를 알리러 달려온 동이와 풀리는 마음&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;달밤의 산길&lt;/b&gt;메밀밭을 지나며 다시 꺼내는 물방앗간의 옛 인연&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;깊은 개울&lt;/b&gt;물에 빠진 허 생원과 그를 업고 건너는 동이&lt;/li&gt;
+&lt;li class="now"&gt;&lt;b&gt;다시 길 위&lt;/b&gt;동이의 왼손에 들린 채찍, 제천으로 정한 다음 길&lt;/li&gt;
+&lt;/Timeline&gt;
+
+하룻밤 걸은 길이 그대로 줄거리다. 큰 사건 없이 말과 풍경만으로 두 사람이 가까워진다.
+
+&lt;!--
+봉평 장이 끝난 저녁부터 달이 기울 때까지의 이야기다. 허 생원은 옛 인연을 이야기하고, 동이는 어머니 이야기를 한다.
+--&gt;
+
+---
+tiles: flag
+nodemap:
+  w: 1136
+  h: 440
+  height: 440
+  size: 24
+  nodes:
+    - { label: '&lt;span&gt;&lt;b&gt;성 서방네 처녀&lt;/b&gt;&lt;br&gt;물방앗간에서 만난 인연&lt;/span&gt;', x: 403, y: 0, w: 330, h: 108 }
+    - { label: '&lt;span&gt;&lt;b&gt;동이의 어머니&lt;/b&gt;&lt;br&gt;봉평이 친정, 지금은 제천&lt;/span&gt;', x: 806, y: 0, w: 330, h: 108 }
+    - { label: '&lt;span&gt;&lt;b&gt;조 선달&lt;/b&gt;&lt;br&gt;장터를 함께 도는 동업&lt;/span&gt;', x: 0, y: 160, w: 330, h: 120 }
+    - { label: '&lt;span&gt;&lt;b&gt;허 생원&lt;/b&gt;&lt;br&gt;왼손잡이 드팀전 장돌뱅이&lt;/span&gt;', x: 403, y: 160, w: 330, h: 120, kind: term }
+    - { label: '&lt;span&gt;&lt;b&gt;동이&lt;/b&gt;&lt;br&gt;왼손에 채찍을 든 젊은이&lt;/span&gt;', x: 806, y: 160, w: 330, h: 120, kind: io }
+    - { label: '&lt;span&gt;&lt;b&gt;나귀&lt;/b&gt;&lt;br&gt;반평생을 함께한 짐승&lt;/span&gt;', x: 403, y: 332, w: 330, h: 108 }
+  edges:
+    - 'M403,220 L330,220'
+    - 'M733,220 L806,220'
+    - 'M568,160 L568,108'
+    - 'M971,108 L971,160'
+    - 'M568,280 L568,332'
+---
+
+# 인물 관계
+
+&lt;NodeMap v-bind="$frontmatter.nodemap" /&gt;
+
+허 생원과 동이가 아버지와 아들인지 소설은 끝까지 말하지 않는다. 봉평, 제천, 왼손이라는 실마리만 남긴다.
+
+&lt;!--
+가운데 허 생원에서 굵은 선을 따라 읽는다. 처녀와 동이의 어머니 사이에는 일부러 선을 긋지 않았다. 소설이 밝히지 않은 관계이기 때문이다.
+--&gt;
+
+---
+title: 마음에 남은 문장
+tiles: floor
+source: 위키문헌 「메밀꽃 필 무렵」
+---
+
+&lt;Quote from="이효석, 「메밀꽃 필 무렵」"&gt;
+산허리는 온통 메밀 밭이어서&lt;br&gt;
+피기 시작한 꽃이 소금을 뿌린 듯이&lt;br&gt;
+흐붓한 달빛에 숨이 막힐 지경이다.
+&lt;/Quote&gt;
+
+&lt;!--
+원문은 한 문장이고 줄은 화면에 맞춰 나눴다. 「흐붓한」은 원문 표기 그대로다.
+원문 주소: https://ko.wikisource.org/wiki/메밀꽃_필_무렵
+--&gt;
+
+---
+layout: section
+---
+
+# 이야기 밖으로
+
+책을 덮은 뒤에 남은 생각
+
+---
+layout: cards
+cols: 3
+---
+
+# 느낀 점
+
+&lt;div&gt;
+
+#### 풍경이 대신하는 말
+
+허 생원은 그립다고 말하지 않는다. 달빛과 메밀꽃이 그 마음을 먼저 보여 준다.
+
+- 하얀 꽃과 옛 기억의 겹침
+- 설명보다 오래 남는 장면
+
+&lt;/div&gt;
+&lt;div&gt;
+
+#### 열어 둔 결말
+
+동이가 아들인지 묻지 않은 채 이야기가 멈춘다. 답이 없어서 앞 장면을 다시 찾아 읽었다.
+
+- 왼손이라는 작은 단서
+- 읽는 사람에게 남긴 판단
+
+&lt;/div&gt;
+&lt;div&gt;
+
+#### 길 위의 삶
+
+집 없이 떠도는 삶이 쓸쓸하기만 하지는 않다. 함께 걷는 사람과 짐승이 곁에 있다.
+
+- 고향이 되어 준 길
+- 나귀와 닮아 간 주인
+
+&lt;/div&gt;
+
+&lt;!--
+느낀 점은 예시다. 자기 생각으로 바꾸고, 생각마다 근거가 된 장면을 하나씩 붙인다.
+--&gt;
+
+---
+tiles: middle
+---
+
+# 내 경험과 잇기
+
+&lt;BeforeAfter&gt;
+&lt;Side from k="소설 속 장면" v="동이의 등에 업힌 허 생원"&gt;
+
+- 차가운 개울과 따뜻한 등
+- 더 업혀 있고 싶은 마음
+
+&lt;/Side&gt;
+&lt;Side to k="떠오른 기억" v="할머니와 걸은 눈길"&gt;
+
+- 꼭 잡은 손과 느린 걸음
+- 집이 더 멀었으면 하던 마음
+
+&lt;/Side&gt;
+&lt;/BeforeAfter&gt;
+
+누군가에게 기댄 순간은 짧아도 오래 남는다. 허&amp;nbsp;생원이 왜 서글퍼졌는지 그 눈길을 떠올리고서야 알았다.
+
+&lt;!--
+내 경험은 지어낸 예시다. 소설의 한 장면과 자기 기억을 하나씩 짝지어 바꾼다.
+--&gt;
+
+---
+class: finish
+---
+
+# 마무리
+
+&lt;Core&gt;길에서 잃은 인연을 길에서 다시 만날지도 모르는 이야기&lt;/Core&gt;
+
+처음 품은 물음에 답을 얻었다. 달밤의 메밀밭은 이야기의 한가운데에 있고, 옛 기억과 지금의 만남이 거기서 이어진다.
+
+### 더 해 보고 싶은 일
+
+- 달밤 대목 소리 내어 읽기
+- 낯선 옛말 찾아 뜻 적어 보기
+- 동이의 눈으로 같은 밤 다시 써 보기
+
+&lt;!--
+한 문장 정리와 더 해 보고 싶은 일도 예시다.
+--&gt;</code></pre>
+</main>
+<footer>Slidev Themes · MIT · <a href="https://github.com/leekh4232/slidev-themes">GitHub</a> · VS Code에서 바로 쓰려면 <a href="https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/">Open with Slidev</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" data-manual></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-yaml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+<script>Prism.highlightAll();</script>
+<script src="lightbox.js"></script>
+</body>
+</html>
