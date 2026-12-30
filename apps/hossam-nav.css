@@ -37,6 +37,7 @@
 [data-app="hossam-repo-sync"] { --nav-ink: var(--color-ink-2); --nav-line: var(--color-rule); }
 [data-app="hossam-orcaboard"] { --nav-ink: var(--soft); --nav-line: var(--line); }
 [data-app="hossam-orcaboard"] > div { padding-inline: 24px; }
+[data-app="hossam-hwp-studio"] { --nav-bg: var(--desk); --nav-ink: var(--ink-2); --nav-line: var(--line); }
 [data-app="hossam-site-manager"] { --nav-ink: var(--color-muted); --nav-line: var(--color-rule); }
 [data-app="hossam-soriamp"] { --nav-ink: var(--dim); --nav-line: var(--line); }
 [data-app="hossam-text2epub"] { --nav-ink: var(--ink-2); --nav-line: var(--hair); }
