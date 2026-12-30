@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>voyage 테마 · Slidev Themes</title>
+<meta name="description" content="이야기가 있는 강의용 Slidev 테마 voyage: 종이 해도 위의 붉은 항로선이 모든 쪽을 잇고, 클릭할 때마다 장면이 그려지고, 강사 캐릭터가 함께 서는 밝은 테마. 컴포넌트 SeaMap · MapLabel · Standee">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://hossam.kr/slidev-themes/voyage.html">
+<meta property="og:title" content="voyage 테마 · Slidev Themes">
+<meta property="og:description" content="이야기가 있는 강의용 Slidev 테마 voyage: 종이 해도 위의 붉은 항로선이 모든 쪽을 잇고, 클릭할 때마다 장면이 그려지고, 강사 캐릭터가 함께 서는 밝은 테마. 컴포넌트 SeaMap · MapLabel · Standee">
+<meta property="og:url" content="https://hossam.kr/slidev-themes/voyage.html">
+<meta property="og:image" content="https://hossam.kr/slidev-themes/img/voyage-cover.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="manual.css">
+<link rel="stylesheet" href="code.css">
+<link rel="stylesheet" href="../apps/hossam-nav.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "voyage 테마 매뉴얼",
+  "description": "미리보기, 설정, 사이드바, 항로선, 덱의 장면, 캐릭터, 종이 쪽, 레이아웃, 색과 글꼴, 모든 컴포넌트, 전체 예제.",
+  "url": "https://hossam.kr/slidev-themes/voyage.html",
+  "inLanguage": "ko",
+  "about": {
+    "@type": "SoftwareSourceCode",
+    "name": "Slidev Themes · voyage",
+    "codeRepository": "https://github.com/leekh4232/slidev-themes"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Slidev Themes",
+    "url": "https://hossam.kr/slidev-themes/"
+  }
+}
+</script>
+</head>
+<body>
+<nav class="hossam-nav" data-app="slidev-themes" aria-label="호쌤 사이트"><div><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
+<aside class="sidebar"><a class="brand" href="./">Slidev Themes</a><nav class="pages" aria-label="문서"><a href="hossam.html">hossam</a><a href="mallang.html">mallang</a><a href="lab.html">lab</a><a href="jussam.html">jussam</a><a href="cupertino.html">cupertino</a><a href="editorial.html">editorial</a><a href="onair.html">onair</a><a href="noel.html">noel</a><a href="mitten.html">mitten</a><a href="seoga.html">seoga</a><a href="bookpals.html">bookpals</a><a href="sticker.html">sticker</a><a href="bookcat.html">bookcat</a><a href="voyage.html" class="current">voyage</a><a href="components.html">컴포넌트 갤러리</a><a href="https://github.com/leekh4232/slidev-themes">GitHub</a></nav><nav class="toc" aria-label="이 페이지의 목차"><a href="#preview">미리보기</a><a href="#start">시작하기</a><a href="#sidebar">사이드바와 조작</a><a href="#route">항로선</a><a href="#scene">덱의 장면</a><a href="#cast">캐릭터</a><a href="#paper">종이 쪽</a><a href="#layouts">레이아웃</a><a href="#color">색과 글꼴</a><a href="#all">모든 컴포넌트</a><a href="#example">전체 예제</a></nav></aside>
+<main>
+<div class="hero"><h1>voyage 테마 <span class="badge">강의</span></h1><p>인문·교양처럼 이야기가 있는 강의를 항해 지도 위에 펼치는 밝은 테마입니다. 붉은 항로선이 모든 쪽을 가로질러 이어지고, 클릭할 때마다 지도에 장면이 하나씩 그려집니다. 쪽마다 강사 캐릭터를 세울 수 있습니다. 레이아웃과 컴포넌트는 jussam과 같습니다.</p></div>
+<figure><img src="img/voyage-cover.jpg" alt="voyage 테마의 표지: 처음 만나는 지도 읽기" loading="lazy"><figcaption>표지(cover 레이아웃). 섬과 항로는 테마가 그리고, 캐릭터는 <code>pose</code>를 적으면 섭니다.</figcaption></figure>
+<h2 id="preview">미리보기</h2>
+<p>예제 덱 「처음 만나는 지도 읽기」(<a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/voyage/voyage-example.md">voyage-example.md</a>)의 쪽을 그대로 찍었습니다. 끝의 두 장은 어두운 테마입니다. 그림을 누르면 크게 봅니다.</p>
+<div class="gallery">
+<figure><a href="img/voyage-cover.jpg"><img src="img/voyage-cover.jpg" alt="cover: 표지. 섬과 항로, 서 있는 쭈쌤" loading="lazy"></a><figcaption><b>cover</b> 표지. 섬과 항로, 서 있는 쭈쌤</figcaption></figure>
+<figure><a href="img/voyage-section-1.jpg"><img src="img/voyage-section-1.jpg" alt="section: 첫째 간지" loading="lazy"></a><figcaption><b>section</b> 첫째 간지</figcaption></figure>
+<figure><a href="img/voyage-step-1.jpg"><img src="img/voyage-step-1.jpg" alt="scene: 지도 쪽의 첫 단계" loading="lazy"></a><figcaption><b>scene</b> 지도 쪽의 첫 단계</figcaption></figure>
+<figure><a href="img/voyage-promises.jpg"><img src="img/voyage-promises.jpg" alt="scene: 단계가 모두 나온 지도 쪽" loading="lazy"></a><figcaption><b>scene</b> 단계가 모두 나온 지도 쪽</figcaption></figure>
+<figure><a href="img/voyage-contour.jpg"><img src="img/voyage-contour.jpg" alt="scene: 캐릭터가 없는 지도 쪽" loading="lazy"></a><figcaption><b>scene</b> 캐릭터가 없는 지도 쪽</figcaption></figure>
+<figure><a href="img/voyage-timeline.jpg"><img src="img/voyage-timeline.jpg" alt="Timeline: 항로 위의 정거장이 되는 타임라인" loading="lazy"></a><figcaption><b>Timeline</b> 항로 위의 정거장이 되는 타임라인</figcaption></figure>
+<figure><a href="img/voyage-cards.jpg"><img src="img/voyage-cards.jpg" alt="cards: 색 면 세 칸" loading="lazy"></a><figcaption><b>cards</b> 색 면 세 칸</figcaption></figure>
+<figure><a href="img/voyage-section-2.jpg"><img src="img/voyage-section-2.jpg" alt="section: 호쌤이 선 간지" loading="lazy"></a><figcaption><b>section</b> 호쌤이 선 간지</figcaption></figure>
+<figure><a href="img/voyage-scale.jpg"><img src="img/voyage-scale.jpg" alt="scene: 바탕이 어두운 장면(bg: ink)" loading="lazy"></a><figcaption><b>scene</b> 바탕이 어두운 장면(bg: ink)</figcaption></figure>
+<figure><a href="img/voyage-chart.jpg"><img src="img/voyage-chart.jpg" alt="HBar · Core: 막대 차트와 핵심 한 줄" loading="lazy"></a><figcaption><b>HBar · Core</b> 막대 차트와 핵심 한 줄</figcaption></figure>
+<figure><a href="img/voyage-paper.jpg"><img src="img/voyage-paper.jpg" alt="paper: 손그림을 겹쳐 띄우는 종이 쪽" loading="lazy"></a><figcaption><b>paper</b> 손그림을 겹쳐 띄우는 종이 쪽</figcaption></figure>
+<figure><a href="img/voyage-finish.jpg"><img src="img/voyage-finish.jpg" alt="cover: 두 사람이 선 마무리(scene: end)" loading="lazy"></a><figcaption><b>cover</b> 두 사람이 선 마무리(scene: end)</figcaption></figure>
+<figure><a href="img/voyage-dark-timeline.jpg"><img src="img/voyage-dark-timeline.jpg" alt="어두운 테마: 본문의 타임라인" loading="lazy"></a><figcaption><b>어두운 테마</b> 본문의 타임라인</figcaption></figure>
+<figure><a href="img/voyage-dark-cards.jpg"><img src="img/voyage-dark-cards.jpg" alt="어두운 테마: 본문의 카드" loading="lazy"></a><figcaption><b>어두운 테마</b> 본문의 카드</figcaption></figure>
+</div>
+<h2 id="start">시작하기</h2>
+<p>저장소를 받은 뒤(<code>git clone https://github.com/leekh4232/slidev-themes.git</code>) 프런트매터에 테마 폴더 경로를 md 파일 기준으로 적습니다. 첫 슬라이드의 프런트매터에는 덱 전체 설정과 표지 설정을 함께 적습니다. 테마 폴더는 <code>_core/</code>와 같은 부모 폴더에 두고, 호쌤을 쓰려면 <code>_kit/</code>도 함께 둡니다.</p>
+<pre><code class="language-md">---
+theme: ./slidev-themes/voyage
+title: 처음 만나는 지도 읽기
+layout: cover
+who: 쭈쌤                 # 이 덱의 기본 캐릭터. 쭈쌤 | 호쌤
+pose: wave                # 표지에 선 캐릭터의 동작. 적지 않으면 서지 않음
+# colorMode: dark         # 어두운 바탕으로 열기. 생략하면 light
+# sidebar: false          # 목차 사이드바 끄기. 생략하면 켬
+---
+
+# 처음 만나는&lt;br&gt;지도 읽기
+
+종이 한 장으로 길을 찾는 법</code></pre>
+<table><thead><tr><th>옵션</th><th>값</th><th>기본</th></tr></thead><tbody><tr><td><code>colorMode</code></td><td><code>light</code>면 밝은 바탕, <code>dark</code>면 어두운 바탕으로 엽니다. 발표 중에는 d 키로 바꾸고, 다시 열면 이 값으로 돌아옵니다</td><td><code>light</code></td></tr><tr><td><code>sidebar</code></td><td><code>true</code>면 발표 화면 왼쪽에 목차 사이드바, <code>false</code>면 슬라이드만 보입니다</td><td><code>true</code></td></tr><tr><td><code>exportDark</code></td><td><code>true</code>면 PDF · PNG를 어두운 테마로, <code>false</code>면 밝은 테마로 내보냅니다</td><td><code>colorMode</code>를 따름</td></tr><tr><td><code>fontScale</code></td><td>본문 배율(0.6~2)입니다. 덱을 이 배율로 엽니다</td><td>마지막에 고른 배율</td></tr><tr><td><code>manuscript</code></td><td><code>true</code>면 사이드바에 📄 원고 버튼이 생깁니다</td><td><code>true</code></td></tr></tbody></table>
+<p>어두운 테마는 일반 본문에만 적용됩니다. 표지, 간지, 지도 쪽, 종이 쪽은 그림이 밝은 종이에 맞춰져 있어 언제나 밝게 보입니다.</p>
+<h2 id="sidebar">사이드바와 조작</h2>
+<p>왼쪽 위 ☰ 버튼으로 목차 사이드바를 펼칩니다. 처음에는 접힌 채 열립니다. <code>d</code>는 늘 쓸 수 있고, 나머지 단축키는 사이드바를 켠 덱에서만 동작합니다.</p>
+<table><thead><tr><th>키</th><th>동작</th></tr></thead><tbody><tr><td><code>d</code></td><td>밝은/어두운 테마</td></tr><tr><td><code>s</code></td><td>사이드바 접기/펼치기</td></tr><tr><td><code>a</code></td><td>애니메이션 켬/끔</td></tr><tr><td><code>+</code> <code>-</code> <code>0</code></td><td>본문 확대 · 축소 · 기본 배율</td></tr></tbody></table>
+<h2 id="route">항로선</h2>
+<p>항로선은 이 테마의 모든 쪽을 잇는 붉은 선입니다. 어느 쪽에서나 왼쪽 끝 <code>(0, 640)</code>으로 들어와 오른쪽 끝 <code>(1280, 640)</code>으로 나갑니다. 그래서 쪽이 옆으로 밀릴 때 선이 끊기지 않습니다. 좌표는 1280×720 쪽 기준 px입니다.</p>
+<p>표지와 간지, 일반 본문의 항로선은 테마가 그립니다. 장면을 직접 만들 때만 아래 규칙을 지킵니다.</p>
+<ul><li>시작점 <code>M-20 640</code>, 끝점 <code>H1560</code></li><li>곧은 항로선은 미리 만들어 둔 <code>FLAT</code></li><li>굽은 항로선은 끝을 <code>OUT</code>(<code>1300 640H1560</code>)으로 마무리</li><li>마지막 쪽은 도착점에서 끝나는 선</li></ul>
+<p>1280을 넘겨 1560까지 긋는 까닭은 캐릭터 때문입니다. 본문 지도 쪽에 캐릭터가 서면 그림판이 <code>(0, 640)</code>을 기준으로 0.86배가 되어 오른쪽에 설 자리를 냅니다. 선이 1280에서 끝나면 그만큼 모자라 다음 쪽과 이어지지 않습니다.</p>
+<h2 id="scene">덱의 장면</h2>
+<p>장면은 지도 위에 그리는 그림 한 장이고, 클릭 단계마다 나타나는 조각으로 이루어집니다. 덱의 장면은 덱 폴더의 두 파일에 두고, 쪽에서는 이름만 적습니다. 테마가 가진 장면은 <code>cover</code>, <code>section-1</code> ~ <code>section-4</code>, <code>end</code>이고, 덱이 같은 이름으로 넘기면 덱의 것을 씁니다.</p>
+<p>먼저 <code>art/scenes.ts</code>에서 장면을 만듭니다. import 경로는 이 파일에서 <code>_core</code> 폴더까지의 상대 경로입니다.</p>
+<pre><code class="language-ts">// art/scenes.ts
+import { FLAT, S2, box, p, route, ship, stop, g, type Scene } from '../slidev-themes/_core/sea'
+
+export const scenes: Record&lt;string, Scene&gt; = {
+  // bg: chart 종이 해도 · blue 바다 · ink 어두운 바탕
+  harbor: { bg: 'chart', art: [
+    route(FLAT, 0, 0.3),                              // 처음부터: 항로선
+    p('pop', stop(300, 640), 1),                      // 1단계: 정거장
+    p('rise', box(150, 320, 300, 180, S2), 1, 0.2),   // 1단계에서 0.2초 뒤: 색 면
+    p('left', g(820, 600, ship, { s: 1.5, c: 'bob' }), 2),  // 2단계: 흔들리는 배
+  ] },
+}</code></pre>
+<p>다음으로 <code>setup/main.ts</code>에서 장면을 덱에 넘깁니다. 같은 폴더의 모든 덱에 함께 적용됩니다.</p>
+<pre><code class="language-ts">// setup/main.ts
+import { seaSetup } from '../slidev-themes/_core/sea'
+import { scenes } from '../art/scenes'
+
+export default seaSetup({ scenes })</code></pre>
+<p>쪽 프런트매터에 <code>scene</code>을 적으면 그 쪽이 지도 쪽이 됩니다. 단계가 있으면 <code>clicks</code>에 단계 수를 적습니다. Slidev가 장면 안의 단계를 세지 못하기 때문에 빠뜨리면 조각이 나오지 않습니다.</p>
+<pre><code class="language-md">---
+scene: harbor
+pose: guide
+clicks: 2
+---
+
+## 1. 배가 떠나는 항구
+
+항구는 길이 시작되는 곳이다.
+
+&lt;MapLabel x="300" y="380" at="1" size="32"&gt;출발하는 항구&lt;/MapLabel&gt;</code></pre>
+<h3 id="scene-parts">조각</h3>
+<p><code>p(움직임, 그림, 단계, 기다리는 초, 걸리는 초, 사라지는 단계)</code>가 조각 하나입니다. 그림은 SVG 글이고, 아래 함수로 만들거나 직접 적습니다.</p>
+<table><thead><tr><th>이름</th><th>그리는 것</th></tr></thead><tbody><tr><td><code>route(길, 단계, 기다리는 초, 걸리는 초)</code></td><td>그어지는 항로선. 결과가 조각이라 바로 넣음</td></tr><tr><td><code>rider(길, 한 번 도는 초)</code></td><td>항로 위를 가는 점. 바로 넣음</td></tr><tr><td><code>island(x, y, 크기, 씨앗, 옵션)</code></td><td>섬과 둘레의 얕은 바다. 조각 여러 개라 <code>...</code>로 펼쳐 넣음. 바다 바탕에서는 <code>{ on: 'blue' }</code></td></tr><tr><td><code>blue(조각 목록, …)</code></td><td>바다 바탕의 장면 하나(표지 · 간지용)</td></tr><tr><td><code>stop(x, y)</code></td><td>항로 위의 정거장</td></tr><tr><td><code>ship</code> · <code>man</code> · <code>compass</code> · <code>wave</code></td><td>배 · 사람 · 나침반 · 물결</td></tr><tr><td><code>box</code> · <code>dot</code> · <code>line</code> · <code>dash</code> · <code>fill</code> · <code>g</code></td><td>네모 · 원 · 선 · 점선 · 색 면 · 옮기고 키우는 묶음</td></tr><tr><td><code>INK</code> · <code>WHITE</code> · <code>SEA</code> · <code>ROUTE</code> · <code>S1</code> · <code>S2</code> · <code>S3</code> · <code>LAND</code> · <code>LAND2</code> · <code>TAN</code></td><td>색 이름. 테마의 색을 따라감</td></tr></tbody></table>
+<table><thead><tr><th>움직임</th><th>모습</th></tr></thead><tbody><tr><td><code>draw</code></td><td>선이 그어짐</td></tr><tr><td><code>pop</code></td><td>작게 시작해 커짐</td></tr><tr><td><code>rise</code> · <code>drop</code> · <code>left</code> · <code>right</code></td><td>아래 · 위 · 왼쪽 · 오른쪽에서 들어옴</td></tr><tr><td><code>fade</code></td><td>서서히 나타남</td></tr><tr><td><code>still</code></td><td>움직임 없음</td></tr></tbody></table>
+<h3 id="scene-label">지도 위의 글</h3>
+<p>그림 위의 글은 <code>MapLabel</code>로 놓습니다. 좌표가 그림과 같아서 캐릭터가 서서 그림판이 줄어도 함께 움직입니다.</p>
+<table><thead><tr><th>프롭</th><th>뜻</th><th>기본</th></tr></thead><tbody><tr><td><code>x</code> · <code>y</code></td><td>글 상자의 가운데 위 자리</td><td>-</td></tr><tr><td><code>w</code></td><td>글 상자의 폭</td><td><code>300</code></td></tr><tr><td><code>at</code> · <code>until</code></td><td>나타나는 단계 · 사라지는 단계</td><td><code>0</code> · 없음</td></tr><tr><td><code>d</code></td><td>그 단계에서 기다리는 초</td><td><code>0</code></td></tr><tr><td><code>size</code></td><td>글자 크기(px)</td><td><code>26</code></td></tr><tr><td><code>tone</code></td><td>글자 색. <code>ink</code> · <code>white</code> · <code>route</code> · <code>sea</code> · <code>muted</code></td><td><code>ink</code></td></tr><tr><td><code>chip</code></td><td>색 면 위의 글. 면의 색이 <code>tone</code></td><td>끔</td></tr><tr><td><code>side</code></td><td>왼쪽 정렬. <code>x</code>가 왼쪽 끝</td><td>끔</td></tr></tbody></table>
+<h3 id="scene-any">다른 테마에서 쓰는 지도</h3>
+<p><code>SeaMap</code>은 어느 테마에서나 그 테마의 색으로 그려집니다. <code>w</code>로 폭을 정하고, 안에 <code>MapLabel</code>과 <code>Standee</code>를 같은 좌표로 얹습니다.</p>
+<pre><code class="language-md">&lt;SeaMap scene="harbor" w="900"&gt;
+&lt;MapLabel x="300" y="380" at="1" size="32"&gt;출발하는 항구&lt;/MapLabel&gt;
+&lt;Standee who="쭈쌤" pose="guide" x="1050" h="460" /&gt;
+&lt;/SeaMap&gt;</code></pre>
+<h2 id="cast">캐릭터</h2>
+<p>강사 캐릭터 쭈쌤과 강사 캐릭터 호쌤이 들어 있습니다. 쪽 프런트매터에 <code>pose</code>만 적으면 그 쪽에 섭니다. 인물은 덱 헤더의 <code>who</code>로 한 번 정하고, 다른 인물이 나오는 쪽에만 <code>who</code>를 다시 적습니다. 두 인물은 키와 발 위치가 맞춰져 있습니다.</p>
+<pre><code class="language-md">---
+scene: harbor
+who: 호쌤       # 생략하면 덱 헤더의 who. 거기에도 없으면 쭈쌤
+pose: up
+---</code></pre>
+<table><thead><tr><th>프런트매터</th><th>뜻</th><th>기본</th></tr></thead><tbody><tr><td><code>pose</code></td><td>동작 이름. 그림 주소(<code>/me.png</code>)도 됨. 적지 않으면 서지 않음</td><td>없음</td></tr><tr><td><code>who</code></td><td>인물. <code>쭈쌤</code> · <code>호쌤</code> 또는 <code>jju</code> · <code>ho</code></td><td>덱 헤더의 값</td></tr><tr><td><code>poseX</code></td><td>가운데 자리(px)</td><td>본문은 오른쪽 끝</td></tr><tr><td><code>poseY</code></td><td>쪽 바닥에서 발까지(px)</td><td><code>78</code>, 표지는 <code>32</code></td></tr><tr><td><code>poseH</code></td><td>쭈쌤의 키(px). 호쌤은 어울리는 키로 줄어듦</td><td><code>396</code>, 표지는 <code>370</code></td></tr></tbody></table>
+<h3 id="cast-names">동작 이름</h3>
+<p>없는 이름을 적으면 쭈쌤은 <code>explain</code>, 호쌤은 <code>open</code>으로 서고, 브라우저 콘솔에 쓸 수 있는 이름이 나옵니다.</p>
+<table><thead><tr><th>쭈쌤 동작</th><th>모습</th><th>쭈쌤 동작</th><th>모습</th></tr></thead><tbody><tr><td><code>wave</code></td><td>손 인사</td><td><code>guide</code></td><td>손바닥으로 옆 안내</td></tr><tr><td><code>explain</code></td><td>두 손 벌려 설명</td><td><code>point</code></td><td>옆 가리키기</td></tr><tr><td><code>key</code></td><td>손가락 하나 세워 강조</td><td><code>three</code></td><td>손가락 셋</td></tr><tr><td><code>compare</code></td><td>양손에 올려 견주기</td><td><code>think</code></td><td>턱에 손</td></tr><tr><td><code>wonder</code></td><td>두 손 들고 갸웃</td><td><code>book</code></td><td>책 펼쳐 읽기</td></tr><tr><td><code>heart</code></td><td>가슴에 손</td><td><code>fold</code></td><td>팔짱</td></tr></tbody></table>
+<table><thead><tr><th>호쌤 동작</th><th>모습</th><th>호쌤 동작</th><th>모습</th></tr></thead><tbody><tr><td><code>wave</code></td><td>손 인사</td><td><code>good</code></td><td>엄지 척</td></tr><tr><td><code>point</code></td><td>옆 가리키기</td><td><code>ok</code></td><td>손가락 동그라미</td></tr><tr><td><code>up</code></td><td>위 가리키기</td><td><code>three</code></td><td>손가락 셋</td></tr><tr><td><code>click</code></td><td>앞으로 콕 누르기</td><td><code>cross</code></td><td>두 팔로 X</td></tr><tr><td><code>type</code></td><td>자판 치는 손짓</td><td><code>stop</code></td><td>손바닥 내밀기</td></tr><tr><td><code>open</code></td><td>두 손 벌려 설명</td><td><code>tiny</code></td><td>작다는 손짓</td></tr><tr><td><code>think</code></td><td>턱에 손</td><td><code>go</code></td><td>주먹 쥐고 힘내기</td></tr><tr><td><code>oops</code></td><td>머리 감싸고 당황</td><td><code>cheer</code></td><td>만세</td></tr></tbody></table>
+<h3 id="cast-own">자기 그림</h3>
+<p>바탕이 투명한 온몸 그림을 씁니다. 발끝이 그림의 아래 끝에 닿게 자르고, 모든 동작의 높이를 같게 맞추면 키가 흔들리지 않습니다. 한 장이면 <code>pose</code>에 주소를 적으면 됩니다. 여러 장이면 <code>setup/main.ts</code>에서 폴더째 넘기고 파일 이름을 동작 이름으로 씁니다. 넘긴 그림은 덱 헤더와 쪽에 <code>who</code>를 적지 않았을 때 나옵니다.</p>
+<pre><code class="language-ts">// setup/main.ts
+import { seaSetup } from '../slidev-themes/_core/sea'
+import { scenes } from '../art/scenes'
+
+export default seaSetup({
+  scenes,
+  // img/pose/hello.webp 는 pose: hello
+  poses: import.meta.glob('../img/pose/*.webp', { eager: true, import: 'default' }),
+})</code></pre>
+<h3 id="cast-standee">한 쪽에 둘 이상</h3>
+<p>한 사람은 <code>pose</code>로 세우고, 더 필요한 사람은 본문에 <code>Standee</code>로 놓습니다. <code>Standee</code>는 다른 테마에서도 같은 프롭으로 씁니다.</p>
+<pre><code class="language-md">&lt;Standee who="호쌤" pose="wave" x="900" y="32" h="370" shadow /&gt;</code></pre>
+<table><thead><tr><th>프롭</th><th>뜻</th><th>기본</th></tr></thead><tbody><tr><td><code>who</code> · <code>pose</code></td><td>인물과 동작 이름</td><td>프런트매터와 같음</td></tr><tr><td><code>src</code></td><td>그림 주소</td><td>-</td></tr><tr><td><code>x</code></td><td>가운데 자리(px)</td><td>오른쪽 끝에서 40</td></tr><tr><td><code>y</code> · <code>h</code></td><td>바닥에서 발까지 · 쭈쌤의 키(px)</td><td><code>78</code> · <code>396</code></td></tr><tr><td><code>mirror</code></td><td>좌우 뒤집기</td><td>끔</td></tr><tr><td><code>shadow</code></td><td>발밑 그림자</td><td>끔</td></tr></tbody></table>
+<h2 id="paper">종이 쪽</h2>
+<p>손그림을 조각마다 띄우는 쪽입니다. 쪽 프런트매터에 <code>paper: true</code>를 적으면 항로선 없는 종이 바탕이 됩니다. 크기가 같은 투명 그림 여러 장에 조각을 하나씩 그려 두면 같은 자리에 겹쳐 놓입니다. 그림 비율은 970×455가 알맞습니다.</p>
+<pre><code class="language-md">---
+paper: true
+who: 호쌤
+pose: good
+clicks: 2
+---
+
+## 3. 가방에 넣을 세 가지
+
+&lt;img src="./img/pack-1.svg" alt="지도, 나침반, 등산화 손그림"&gt;
+&lt;img v-click src="./img/pack-2.svg" alt=""&gt;
+&lt;img v-click src="./img/pack-3.svg" alt=""&gt;</code></pre>
+<h2 id="layouts">레이아웃</h2>
+<p>모든 테마와 같은 레이아웃 11종을 씁니다.</p>
+<table><thead><tr><th>레이아웃</th><th>이 테마의 모양</th><th>프런트매터</th></tr></thead><tbody><tr><td><code>cover</code></td><td>바다 위의 섬과 항로선, 왼쪽에 제목. 마무리는 <code>scene: end</code></td><td><code>eyebrow</code> · <code>scene</code> · <code>pose</code> · <code>who</code></td></tr><tr><td><code>section</code></td><td>간지 차례대로 네 가지 장면이 돌아가며 나옴</td><td><code>eyebrow</code> · <code>scene</code> · <code>pose</code> · <code>who</code></td></tr><tr><td><code>default</code></td><td>옅은 해도와 항로선 위의 본문. <code>scene</code>을 적으면 지도 쪽, <code>paper: true</code>면 종이 쪽</td><td><code>eyebrow</code> · <code>part</code> · <code>source</code> · <code>scene</code> · <code>paper</code> · <code>pose</code> · <code>who</code></td></tr><tr><td><code>cards</code></td><td>선이 없는 바다 · 모래색 칸</td><td><code>cols</code>(기본 3)</td></tr><tr><td><code>magazine</code></td><td>왼쪽 글, 오른쪽 <code>::right::</code> 칸</td><td>-</td></tr><tr><td><code>infographic</code></td><td>제목은 위, 나머지는 가운데 무대</td><td>-</td></tr><tr><td><code>blocks</code></td><td><code>###</code> 소제목마다 칸(<a href="editorial.html#l-blocks">예</a>)</td><td><code>cols</code>(기본 2)</td></tr><tr><td><code>stage</code></td><td>무대 쪽(<a href="hossam.html#l-stage">예</a>)</td><td><code>title</code> · <code>mascot</code> · <code>who</code></td></tr><tr><td><code>place</code></td><td>장소 하나의 개요(<a href="mitten.html#place">예</a>)</td><td><code>no</code> · <code>kind</code> · <code>region</code> · <code>late</code> · <code>image</code> · <code>caption</code> · <code>facts</code> · <code>navi</code> · <code>addr</code> · <code>tel</code></td></tr><tr><td><code>photos</code></td><td>사진 3~6장(<a href="mitten.html#photos">예</a>)</td><td><code>photos</code></td></tr><tr><td><code>video</code></td><td>동영상 한 쪽 가득(<a href="onair.html#l-video">프런트매터 설명</a>)</td><td><code>clip</code> 등</td></tr></tbody></table>
+<h3 id="l-head">상단 바 · 진행자 · 보드</h3>
+<p>모든 테마의 모든 레이아웃이 같은 쪽 프런트매터를 읽고, 그 테마의 색과 글꼴로 그립니다. <code>series</code> · <code>part</code> · <code>label</code> · <code>badge</code>를 하나도 적지 않으면 바를 그리지 않습니다. 진행자와 로봇은 <code>video</code>를 뺀 레이아웃에서, 보드는 <code>default</code>에서 씁니다.</p>
+<table><thead><tr><th>프런트매터</th><th>뜻</th><th>예</th></tr></thead><tbody><tr><td><code>series</code></td><td>바 왼쪽 딱지. 시리즈 · 발표 이름</td><td><code>양말 실종 사건</code></td></tr><tr><td><code>part</code></td><td>파트 번호. 바에 <code>Part 01</code> 꼴로 보입니다. 간지에서 바 없이 번호 머리말만 쓰려면 <code>bar: false</code>를 함께 적습니다</td><td><code>2</code></td></tr><tr><td><code>label</code></td><td>바에 적는 쪽 제목</td><td><code>용의자 셋</code></td></tr><tr><td><code>badge</code></td><td>바 오른쪽 노란 딱지. 기준 · 출처 같은 한마디</td><td><code>가상 사례</code></td></tr><tr><td><code>head</code></td><td>큰 제목. 본문의 <code># 제목</code> 대신 씁니다. 글 하나 또는 단계별 배열이고, <code>**초록**</code> · <code>*빨강*</code>으로 강조합니다. 배열이면 <code>clicks</code>에 단계 수를 적습니다</td><td><code>['또 *한 짝*이 없다', '**집 안**에 있다']</code></td></tr><tr><td><code>bar</code></td><td><code>false</code>면 <code>series</code> 등을 적어도 상단 바를 그리지 않습니다. 덱 머리말 <code>defaults</code>에 두면 덱 전체에 적용됩니다</td><td><code>false</code></td></tr><tr><td><code>host</code></td><td>진행자 칸을 붙입니다. <code>right</code> · <code>left</code>. 본문은 그 자리만큼 비켜납니다. <code>hostSrc</code>(그림 · 영상 경로) · <code>hostName</code>(이름표) · <code>talk</code>(들썩임) · <code>hostCamera</code>(<a href="onair.html#camera">웹캠</a>)를 함께 씁니다</td><td><code>right</code></td></tr><tr><td><code>bot</code></td><td>픽셀 로봇을 왼쪽 아래에 세웁니다(<code>host: left</code>면 오른쪽 아래). <code>mood</code>(표정, 단계별 배열) · <code>botTag</code>(이름표)를 함께 씁니다</td><td><code>true</code></td></tr><tr><td><code>board</code></td><td><code>default</code> 쪽의 본문을 가운데 보드(1000 × 500)에 그립니다. 안의 좌표는 보드 기준 px. <code>false</code>면 같은 자리에 판 없이 그립니다</td><td><code>true</code></td></tr><tr><td><code>camera</code></td><td>보드 안 화면 확대. <code>배율 가로위치 세로위치</code>를 단계별로 적습니다. 적으면 <code>board</code>가 없어도 보드 쪽이 됩니다</td><td><code>['1', '1.3 30% 50%']</code></td></tr></tbody></table>
+<h3 id="l-classes">배치 · 글자 클래스</h3>
+<p>모든 테마에서 같은 이름으로 씁니다. <code>class="in"</code>을 주면 쪽이 열릴 때 아래에서 떠오르고, <code>d1</code> ~ <code>d5</code>를 함께 주면 나타나는 순서가 늦춰집니다.</p>
+<table><thead><tr><th>클래스</th><th>뜻</th></tr></thead><tbody><tr><td><code>.row</code> · <code>.col</code></td><td>안의 칸을 같은 폭으로 나란히 · 세로로 쌓기</td></tr><tr><td><code>.g2</code> · <code>.g3</code> · <code>.g4</code></td><td>두 · 세 · 네 칸 격자. <code>default</code> 쪽에 바로 두면 남은 높이를 채웁니다</td></tr><tr><td><code>.fill</code></td><td>남은 높이 채우기</td></tr><tr><td><code>.center</code> · <code>.pad</code></td><td>보드 한가운데에 세로로 모으기 · 보드 안쪽 여백(26px 30px)</td></tr><tr><td><code>.grn</code>(<code>.g</code>) · <code>.amb</code> · <code>.blu</code> · <code>.red</code>(<code>.r</code>) · <code>.mute</code></td><td>글자 색. 색은 이 테마의 강조색</td></tr><tr><td><code>.mono</code> · <code>.sm</code> · <code>.big</code></td><td>고정폭 글꼴 · 작은 글(17px) · 큰 숫자(56px)</td></tr><tr><td><code>v-click</code></td><td>그 단계에 조금 떠오르며 나타남</td></tr></tbody></table>
+<h2 id="color">색과 글꼴</h2>
+<table><thead><tr><th>쓰임</th><th>밝은 테마(기본)</th><th>어두운 테마의 본문</th></tr></thead><tbody><tr><td>바탕 · 카드</td><td><code>#faf7ed</code> · <code>#e3f0f5</code></td><td><code>#101d26</code> · <code>#1b303d</code></td></tr><tr><td>본문 · 보조 글</td><td><code>#14222b</code> · <code>#4b606b</code></td><td><code>#f1f6f8</code> · <code>#a9bfc9</code></td></tr><tr><td>항로선(<code>py</code>)</td><td><code>#c9155e</code></td><td><code>#ff7fae</code></td></tr><tr><td>바다 · 땅</td><td><code>#9cc8da</code> · <code>#f4e2a2</code></td><td><code>#2f5465</code> · <code>#4d431d</code></td></tr></tbody></table>
+<table><thead><tr><th>글꼴</th><th>쓰는 곳</th></tr></thead><tbody><tr><td>Pretendard</td><td>제목 · 본문 · 표 · 차트</td></tr><tr><td>JetBrains Mono</td><td>코드</td></tr></tbody></table>
+<p>글꼴은 인터넷에서 불러옵니다. 색은 <code>voyage/styles/shared.css</code>의 변수로 바꿉니다. <code>--sea-</code>로 시작하는 변수가 지도 그림의 색입니다.</p>
+<h2 id="all">모든 컴포넌트</h2>
+<p>모든 테마가 같은 컴포넌트 80종을 씁니다. 다른 테마 매뉴얼에 실린 컴포넌트도 이 덱에 프롭 그대로 쓰면 voyage의 색과 글꼴, 모서리로 그려집니다. 덱 머리말에 따로 적을 것은 없습니다. 프롭과 예는 아래 표의 매뉴얼에 있고, 테마마다 그린 모양은 <a href="components.html">컴포넌트 갤러리</a>에서 비교할 수 있습니다.</p>
+<table><thead><tr><th>처음 만든 테마</th><th>쓰임</th><th>컴포넌트</th><th>프롭 설명</th></tr></thead><tbody><tr><td>hossam</td><td>기본 상자 · 개념 · 그림</td><td><code>Grid</code> · <code>Callout</code> · <code>Prompt</code> · <code>Output</code> · <code>Steps</code> · <code>Flow</code> · <code>Timeline</code> · <code>Stat</code> · <code>Tile</code> · <code>Core</code> · <code>Chip</code> · <code>YoutubeCard</code> · <code>Punch</code> · <code>Strike</code> · <code>Versus</code> · <code>Quote</code> · <code>DoDont</code> · <code>Pick</code> · <code>Mascot</code> · <code>Glyph</code> · <code>AgentLoop</code></td><td><a href="hossam.html#components">hossam 매뉴얼</a></td></tr><tr><td>onair</td><td>카드 · 보드 · 영상</td><td><code>Card</code> · <code>Metric</code> · <code>Bars</code> · <code>Clip</code> · <code>Host</code> · <code>Pill</code> · <code>NodeFlow</code> · <code>Cursor</code> · <code>Chat</code> · <code>Gantt</code> · <code>Win</code> · <code>Stamp</code> · <code>Bot</code> · <code>SeriesBar</code> · <code>StepHead</code></td><td><a href="onair.html#components">onair 매뉴얼</a></td></tr><tr><td>jussam</td><td>발표 · 차트</td><td><code>Panel</code> · <code>Kicker</code> · <code>Note</code> · <code>Hero</code> · <code>Agenda</code> · <code>NumList</code> · <code>Item</code> · <code>BeforeAfter</code> · <code>Side</code> · <code>Gauge</code> · <code>Slope</code> · <code>Funnel</code> · <code>Branch</code> · <code>HBar</code> · <code>Meter</code> · <code>ColBars</code> · <code>Mul</code> · <code>Formula</code> · <code>Figure</code> · <code>Roadmap</code> · <code>NodeMap</code> · <code>Eras</code> · <code>Spacer</code></td><td><a href="jussam.html#components">jussam 매뉴얼</a></td></tr><tr><td>editorial</td><td>보고서 인포그래픽</td><td><code>Review</code> · <code>Trend</code> · <code>Dumbbell</code> · <code>Lanes</code> · <code>VarGrid</code> · <code>Hypo</code> · <code>HypoGrid</code> · <code>Stats</code> · <code>Checklist</code> · <code>StepTrack</code> · <code>Donut</code> · <code>Waffle</code> · <code>CanCannot</code></td><td><a href="editorial.html#components">editorial 매뉴얼</a></td></tr><tr><td>lab</td><td>실습 문제</td><td><code>Problem</code></td><td><a href="lab.html#components">lab 매뉴얼</a></td></tr><tr><td>seoga</td><td>책 쪽</td><td><code>Reading</code> · <code>Shelf</code> · <code>Night</code> · <code>Moves</code></td><td><a href="seoga.html#book">seoga 매뉴얼</a></td></tr><tr><td>voyage</td><td>항해 지도 · 캐릭터</td><td><code>SeaMap</code> · <code>MapLabel</code> · <code>Standee</code></td><td><a href="voyage.html#scene">voyage 매뉴얼</a></td></tr></tbody></table>
+<h3 id="all-pick">이름 하나, 모양 여럿</h3>
+<p>아래 다섯 이름은 받은 프롭을 보고 그릴 모양을 고릅니다. 모양을 가를 프롭이 하나도 없을 때만 테마에 따라 기본 모양이 다릅니다.</p>
+<table><thead><tr><th>이름</th><th>프롭 → 모양</th><th>가를 프롭이 없을 때</th></tr></thead><tbody><tr><td><code>Card</code></td><td><code>label</code> · <code>title</code> · <code>num</code> · <code>kind</code> · <code>glow</code> → onair 카드 / <code>k</code> · <code>t</code> · <code>acc</code> · <code>sm</code> · <code>lg</code> · <code>dim</code> → Panel</td><td>jussam · cupertino · noel · mitten · seoga · voyage와 독서 테마는 Panel, 그 밖은 onair 카드</td></tr><tr><td><code>Bars</code></td><td><code>rows</code> → onair 가로 막대 / <code>labels</code> · <code>groups</code> → ColBars / <code>items</code> → editorial 비율 막대</td><td>onair 가로 막대</td></tr><tr><td><code>Flow</code></td><td><code>&lt;li&gt;</code> 슬롯 → Steps 흐름도 / <code>nodes</code> · <code>edges</code> → NodeFlow / <code>steps</code> → editorial 단계 카드</td><td>Steps 흐름도</td></tr><tr><td><code>Stat</code></td><td><code>value</code> · <code>unit</code> · <code>label</code> → 큰 숫자 타일 / <code>n</code> · <code>fill</code> → 눈금 막대 카드 / <code>v</code> · <code>top</code> · <code>sub</code> → Metric</td><td>onair는 Metric, 그 밖은 큰 숫자 타일</td></tr><tr><td><code>Chip</code></td><td><code>color</code>, <code>kind</code>=fill · outline · dashed → hossam 칩 / <code>kind</code>=grn · amb · blu · red · gray, <code>dot</code> → Pill</td><td>onair는 Pill, 그 밖은 hossam 칩</td></tr></tbody></table>
+<h2 id="example">전체 예제</h2>
+<p>그대로 저장해 내용을 바꿔 쓰면 됩니다. 이 덱이 쓰는 장면은 <a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/voyage/art/scenes.ts">art/scenes.ts</a>에, 장면을 넘기는 설정은 <a href="https://github.com/leekh4232/slidev-themes/blob/main/docs/examples/voyage/setup/main.ts">setup/main.ts</a>에 있습니다. 두 파일과 <code>img/</code> 폴더를 함께 받아야 그대로 열립니다.</p>
+<pre><code class="language-md">---
+theme: ./slidev-themes/voyage
+title: 처음 만나는 지도 읽기
+layout: cover
+who: 쭈쌤
+pose: wave
+---
+
+# 처음 만나는&lt;br&gt;지도 읽기
+
+종이 한 장으로 길을 찾는 법
+
+&lt;!--
+voyage 테마 예제 덱. 덱 헤더의 who 가 이 덱의 기본 강사 캐릭터이고, 쪽마다 pose(동작)만 적으면 선다.
+장면은 art/scenes.ts 에서 만들어 setup/main.ts 로 넘긴다. 표지와 간지는 장면을 적지 않아도 테마가 그린다.
+--&gt;
+
+---
+layout: section
+---
+
+# #01&lt;br&gt;지도의 약속
+
+---
+scene: promises
+pose: three
+clicks: 3
+---
+
+## 1. 누구나 같은 뜻으로 읽는 약속
+
+지도는 땅을 그대로 옮긴 그림이 아니다. 세 가지 약속을 알면 처음 보는 곳의 지도도 읽힌다.
+
+&lt;MapLabel x="222" y="446" at="1" d="0.4" size="32"&gt;방위&lt;/MapLabel&gt;
+&lt;MapLabel x="582" y="446" at="2" d="0.4" size="32"&gt;축척&lt;/MapLabel&gt;
+&lt;MapLabel x="942" y="446" at="3" d="0.4" size="32"&gt;기호&lt;/MapLabel&gt;
+
+&lt;!--
+세 가지 약속이 있습니다. [click] 어느 쪽이 북쪽인지 알려 주는 방위, [click] 얼마나 줄였는지 알려 주는 축척, [click] 산과 건물을 대신하는 기호입니다.
+--&gt;
+
+---
+scene: contour
+clicks: 3
+---
+
+## 2. 높이를 그리는 등고선
+
+등고선은 높이가 같은 곳을 이은 선이다.
+
+&lt;p v-click="1"&gt;옆에서 본 산과 견주면 선의 간격이 무엇을 뜻하는지 드러난다.&lt;/p&gt;
+
+&lt;MapLabel x="340" y="250" size="24" tone="muted"&gt;위에서 본 산&lt;/MapLabel&gt;
+&lt;MapLabel x="860" y="250" size="24" tone="muted" at="1"&gt;옆에서 본 산&lt;/MapLabel&gt;
+&lt;MapLabel x="590" y="400" w="200" at="2" tone="sea"&gt;간격이 넓으면&lt;br&gt;완만한 길&lt;/MapLabel&gt;
+&lt;MapLabel x="1130" y="400" w="230" at="3" tone="route"&gt;간격이 좁으면&lt;br&gt;가파른 길&lt;/MapLabel&gt;
+
+&lt;!--
+위에서 내려다본 산입니다. [click] 같은 산을 옆에서 보면 이렇습니다. [click] 선의 간격이 넓은 왼쪽은 완만하고, [click] 촘촘한 오른쪽은 가파릅니다.
+--&gt;
+
+---
+
+# 3. 길을 찾는 순서
+
+&lt;Timeline&gt;
+&lt;li&gt;&lt;b&gt;지도 돌리기&lt;/b&gt;나침반의 북쪽과 지도의 북쪽 맞추기&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;지금 자리&lt;/b&gt;눈에 띄는 건물이나 봉우리 두 곳 찾기&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;거리 재기&lt;/b&gt;축척으로 남은 거리 가늠하기&lt;/li&gt;
+&lt;li class="now"&gt;&lt;b&gt;걷기&lt;/b&gt;갈림길마다 지도와 풍경 견주기&lt;/li&gt;
+&lt;/Timeline&gt;
+
+&lt;Callout kind="eli5"&gt;길을 잃었다면 마지막으로 자리를 확인한 곳까지 되돌아간다&lt;/Callout&gt;
+
+---
+layout: cards
+cols: 3
+---
+
+# 4. 쓰임에 따라 고르는 지도
+
+&lt;div&gt;
+
+#### 지형도
+
+산과 강, 땅의 높낮이를 자세히 담는다.
+
+- 등산과 답사
+- 등고선과 기호
+
+&lt;/div&gt;
+&lt;div&gt;
+
+#### 노선도
+
+거리와 방향을 버리고 이어진 순서만 남긴다.
+
+- 지하철과 버스
+- 갈아타는 곳
+
+&lt;/div&gt;
+&lt;div&gt;
+
+#### 해도
+
+뱃길에 필요한 물의 깊이와 등대를 담는다.
+
+- 항해와 낚시
+- 수심과 암초
+
+&lt;/div&gt;
+
+---
+layout: section
+who: 호쌤
+pose: open
+---
+
+# #02&lt;br&gt;지도 들고&lt;br&gt;나가기
+
+---
+scene: scale
+who: 호쌤
+pose: up
+clicks: 2
+---
+
+## 1. 같은 1cm에 담기는 거리
+
+축척의 숫자가 커질수록 더 넓은 땅이 담기고, 하나하나는 작아진다.
+
+&lt;MapLabel x="202" y="548" size="28" tone="white"&gt;1:5,000&lt;/MapLabel&gt;
+&lt;MapLabel x="202" y="586" size="22" tone="white"&gt;1cm가 50m&lt;/MapLabel&gt;
+&lt;MapLabel x="542" y="548" size="28" tone="white" at="1"&gt;1:25,000&lt;/MapLabel&gt;
+&lt;MapLabel x="542" y="586" size="22" tone="white" at="1"&gt;1cm가 250m&lt;/MapLabel&gt;
+&lt;MapLabel x="882" y="548" size="28" tone="white" at="2"&gt;1:50,000&lt;/MapLabel&gt;
+&lt;MapLabel x="882" y="586" size="22" tone="white" at="2"&gt;1cm가 500m&lt;/MapLabel&gt;
+
+&lt;!--
+1 대 5,000 지도에서는 1cm가 50m입니다. [click] 1 대 25,000 지도에서는 250m, [click] 1 대 50,000 지도에서는 500m입니다.
+--&gt;
+
+---
+
+# 2. 지도에서 4cm, 걸으면 얼마나
+
+&lt;HBar title="지도 위 4cm의 실제 거리 · 단위 m" :rows="[['1:5,000', 200], ['1:25,000', 1000], ['1:50,000', 2000, true]]" :max="2200" /&gt;
+
+&lt;Core&gt;축척을 보지 않고 잰 길이는 거리가 아니다&lt;/Core&gt;
+
+---
+paper: true
+who: 호쌤
+pose: good
+clicks: 2
+---
+
+## 3. 가방에 넣을 세 가지
+
+&lt;img src="./img/pack-1.svg" alt="길을 표시한 종이 지도, 나침반, 등산화 손그림"&gt;
+&lt;img v-click src="./img/pack-2.svg" alt=""&gt;
+&lt;img v-click src="./img/pack-3.svg" alt=""&gt;
+
+&lt;!--
+길을 미리 그려 둔 종이 지도, [click] 나침반, [click] 발에 익은 신발입니다.
+--&gt;
+
+---
+layout: cover
+scene: end
+pose: heart
+poseX: 1110
+---
+
+# 이제 지도를&lt;br&gt;펼쳐 보세요
+
+가까운 산책길부터 시작하는 지도 읽기
+
+&lt;Standee who="호쌤" pose="wave" x="900" y="32" h="370" shadow /&gt;</code></pre>
+</main>
+<footer>Slidev Themes · MIT · <a href="https://github.com/leekh4232/slidev-themes">GitHub</a> · VS Code에서 바로 쓰려면 <a href="https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/">Open with Slidev</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" data-manual></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-yaml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-typescript.min.js"></script>
+<script>Prism.highlightAll();</script>
+<script src="lightbox.js"></script>
+</body>
+</html>

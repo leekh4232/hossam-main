@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="manual.css">
 <link rel="stylesheet" href="gallery.css">
 <link rel="stylesheet" href="../apps/hossam-nav.css">
-<style>#t-hossam:checked ~ #p-hossam, #t-mallang:checked ~ #p-mallang, #t-onair:checked ~ #p-onair, #t-jussam:checked ~ #p-jussam, #t-cupertino:checked ~ #p-cupertino, #t-noel:checked ~ #p-noel, #t-mitten:checked ~ #p-mitten, #t-seoga:checked ~ #p-seoga, #t-bookpals:checked ~ #p-bookpals, #t-sticker:checked ~ #p-sticker, #t-bookcat:checked ~ #p-bookcat, #t-lab:checked ~ #p-lab, #t-editorial:checked ~ #p-editorial { display: block; }
+<style>#t-hossam:checked ~ #p-hossam, #t-mallang:checked ~ #p-mallang, #t-onair:checked ~ #p-onair, #t-jussam:checked ~ #p-jussam, #t-cupertino:checked ~ #p-cupertino, #t-noel:checked ~ #p-noel, #t-mitten:checked ~ #p-mitten, #t-seoga:checked ~ #p-seoga, #t-bookpals:checked ~ #p-bookpals, #t-sticker:checked ~ #p-sticker, #t-bookcat:checked ~ #p-bookcat, #t-voyage:checked ~ #p-voyage, #t-lab:checked ~ #p-lab, #t-editorial:checked ~ #p-editorial { display: block; }
 #f-layout:checked ~ .panel article:not(.k-layout) { display: none; }
 #f-text:checked ~ .panel article:not(.k-text) { display: none; }
 #f-card:checked ~ .panel article:not(.k-card) { display: none; }
@@ -35,6 +35,7 @@
 <input type="radio" name="theme" id="t-bookpals"><label for="t-bookpals">bookpals</label>
 <input type="radio" name="theme" id="t-sticker"><label for="t-sticker">sticker</label>
 <input type="radio" name="theme" id="t-bookcat"><label for="t-bookcat">bookcat</label>
+<input type="radio" name="theme" id="t-voyage"><label for="t-voyage">voyage</label>
 <input type="radio" name="theme" id="t-lab"><label for="t-lab">lab</label>
 <input type="radio" name="theme" id="t-editorial"><label for="t-editorial">editorial</label>
 <div class="fbar">유형</div>
@@ -45,7 +46,7 @@
 <input type="radio" name="kind" id="f-chart"><label class="f" for="f-chart">숫자 · 차트</label>
 <input type="radio" name="kind" id="f-flow"><label class="f" for="f-flow">흐름 · 도식</label>
 <input type="radio" name="kind" id="f-media"><label class="f" for="f-media">미디어 · 캐릭터</label>
-<section class="panel" id="p-hossam"><p class="lead"><a href="hossam.html">hossam 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/hossam-cover.jpg" alt="hossam의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+<section class="panel" id="p-hossam"><p class="lead"><a href="hossam.html">hossam 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/hossam-cover.jpg" alt="hossam의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 파이썬 기초 · 3. 변수와 자료형
 author: 홍길동 강사
 layout: cover
@@ -361,8 +362,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-mallang"><p class="lead"><a href="mallang.html">mallang 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/mallang-cover.jpg" alt="mallang의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/hossam-SeaMap.jpg" alt="hossam의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/hossam-MapLabel.jpg" alt="hossam의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/hossam-Standee.jpg" alt="hossam의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-mallang"><p class="lead"><a href="mallang.html">mallang 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/mallang-cover.jpg" alt="mallang의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 addons:
   - &#x27;@/../../_kit&#x27;
 title: 말랑말랑 코딩 · 붕어빵 가게 계산기
@@ -684,8 +712,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-onair"><p class="lead"><a href="onair.html">onair 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/onair-cover.jpg" alt="onair의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/mallang-SeaMap.jpg" alt="mallang의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/mallang-MapLabel.jpg" alt="mallang의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/mallang-Standee.jpg" alt="mallang의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-onair"><p class="lead"><a href="onair.html">onair 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/onair-cover.jpg" alt="onair의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 양말 실종 사건
 layout: cover
 series: 양말 실종 사건
@@ -1008,8 +1063,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-jussam"><p class="lead"><a href="jussam.html">jussam 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/jussam-cover.jpg" alt="jussam의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/onair-SeaMap.jpg" alt="onair의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/onair-MapLabel.jpg" alt="onair의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/onair-Standee.jpg" alt="onair의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-jussam"><p class="lead"><a href="jussam.html">jussam 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/jussam-cover.jpg" alt="jussam의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 엔지니어링 리뷰 · 분기 개발 생산성
 author: 플랫폼팀
 layout: cover
@@ -1328,8 +1410,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-cupertino"><p class="lead"><a href="cupertino.html">cupertino 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/cupertino-cover.jpg" alt="cupertino의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/jussam-SeaMap.jpg" alt="jussam의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/jussam-MapLabel.jpg" alt="jussam의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/jussam-Standee.jpg" alt="jussam의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-cupertino"><p class="lead"><a href="cupertino.html">cupertino 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/cupertino-cover.jpg" alt="cupertino의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 산들 · 새 버전 발표
 author: 산들 팀
 layout: cover
@@ -1646,8 +1755,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-noel"><p class="lead"><a href="noel.html">noel 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/noel-cover.jpg" alt="noel의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/cupertino-SeaMap.jpg" alt="cupertino의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/cupertino-MapLabel.jpg" alt="cupertino의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/cupertino-Standee.jpg" alt="cupertino의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-noel"><p class="lead"><a href="noel.html">noel 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/noel-cover.jpg" alt="noel의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 겨울 여행 · 강릉 연말 2박 3일
 author: 여행 준비팀
 layout: cover
@@ -1966,8 +2102,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-mitten"><p class="lead"><a href="mitten.html">mitten 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/mitten-cover.jpg" alt="mitten의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/noel-SeaMap.jpg" alt="noel의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/noel-MapLabel.jpg" alt="noel의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/noel-Standee.jpg" alt="noel의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-mitten"><p class="lead"><a href="mitten.html">mitten 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/mitten-cover.jpg" alt="mitten의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 겨울 나들이 · 눈 오는 토요일 실내 코스
 author: 동네 산책 모임
 layout: cover
@@ -2286,8 +2449,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-seoga"><p class="lead"><a href="seoga.html">seoga 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/seoga-cover.jpg" alt="seoga의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/mitten-SeaMap.jpg" alt="mitten의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/mitten-MapLabel.jpg" alt="mitten의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/mitten-Standee.jpg" alt="mitten의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-seoga"><p class="lead"><a href="seoga.html">seoga 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/seoga-cover.jpg" alt="seoga의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 겨울밤 이야기 · 언덕 위 헌책방
 layout: cover
 eyebrow: 겨울밤 이야기
@@ -2606,8 +2796,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-bookpals"><p class="lead"><a href="bookpals.html">bookpals 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/bookpals-cover.jpg" alt="bookpals의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/seoga-SeaMap.jpg" alt="seoga의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/seoga-MapLabel.jpg" alt="seoga의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/seoga-Standee.jpg" alt="seoga의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-bookpals"><p class="lead"><a href="bookpals.html">bookpals 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/bookpals-cover.jpg" alt="bookpals의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 독후감 · 메밀꽃 필 무렵
 layout: cover
 eyebrow: 독후감
@@ -2924,8 +3141,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-sticker"><p class="lead"><a href="sticker.html">sticker 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/sticker-cover.jpg" alt="sticker의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/bookpals-SeaMap.jpg" alt="bookpals의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/bookpals-MapLabel.jpg" alt="bookpals의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/bookpals-Standee.jpg" alt="bookpals의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-sticker"><p class="lead"><a href="sticker.html">sticker 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/sticker-cover.jpg" alt="sticker의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 독후감 · 메밀꽃 필 무렵
 layout: cover
 eyebrow: 독후감
@@ -3244,8 +3488,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-bookcat"><p class="lead"><a href="bookcat.html">bookcat 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/bookcat-cover.jpg" alt="bookcat의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/sticker-SeaMap.jpg" alt="sticker의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/sticker-MapLabel.jpg" alt="sticker의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/sticker-Standee.jpg" alt="sticker의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-bookcat"><p class="lead"><a href="bookcat.html">bookcat 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/bookcat-cover.jpg" alt="bookcat의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 독후감 · 메밀꽃 필 무렵
 layout: cover
 eyebrow: 독후감
@@ -3562,8 +3833,376 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-lab"><p class="lead"><a href="lab.html">lab 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/lab-cover.jpg" alt="lab의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/bookcat-SeaMap.jpg" alt="bookcat의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/bookcat-MapLabel.jpg" alt="bookcat의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/bookcat-Standee.jpg" alt="bookcat의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-voyage"><p class="lead"><a href="voyage.html">voyage 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/voyage-cover.jpg" alt="voyage의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+title: 처음 만나는 지도 읽기
+layout: cover
+who: 쭈쌤
+pose: wave
+---
+
+# 처음 만나는&lt;br&gt;지도 읽기
+
+종이 한 장으로 길을 찾는 법</code></pre></article><article class="k-layout"><img src="img/gallery/voyage-section.jpg" alt="voyage의 section" width="640" height="360" loading="lazy" decoding="async"><h2>section</h2><p>간지 레이아웃</p><pre><code>---
+layout: section
+---
+
+# #01&lt;br&gt;지도의 약속</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Grid.jpg" alt="voyage의 Grid" width="640" height="360" loading="lazy" decoding="async"><h2>Grid</h2><p>칸을 나눠 놓는 격자</p><pre><code>&lt;Grid cols=&quot;2&quot;&gt;
+&lt;Callout kind=&quot;eli5&quot;&gt;왼쪽 칸&lt;/Callout&gt;
+&lt;Callout kind=&quot;warn&quot; title=&quot;오른쪽 칸&quot;&gt;칸 수와 간격은 cols · gap&lt;/Callout&gt;
+&lt;/Grid&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Callout.jpg" alt="voyage의 Callout" width="640" height="360" loading="lazy" decoding="async"><h2>Callout</h2><p>이름표가 붙은 상자</p><pre><code>&lt;Callout kind=&quot;eli5&quot;&gt;상자에 이름표를 붙여 두면 이름만으로 찾을 수 있다&lt;/Callout&gt;
+
+&lt;Callout kind=&quot;warn&quot; title=&quot;자주 틀리는 것&quot;&gt;글자와 숫자는 더할 수 없다&lt;/Callout&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Prompt.jpg" alt="voyage의 Prompt" width="640" height="360" loading="lazy" decoding="async"><h2>Prompt</h2><p>AI에게 보내는 프롬프트 상자</p><pre><code>&lt;Prompt&gt;
+
+````text
+변수 이름을 지을 때 지켜야 할 규칙 3가지를
+초등학생도 이해할 수 있게 설명해 줘.
+````
+
+&lt;/Prompt&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Output.jpg" alt="voyage의 Output" width="640" height="360" loading="lazy" decoding="async"><h2>Output</h2><p>실행 결과 · 오류 상자</p><pre><code>&lt;Output&gt;
+하늘님은 20살
+&lt;/Output&gt;
+
+&lt;Output label=&quot;오류&quot;&gt;
+TypeError: can only concatenate str (not &quot;int&quot;) to str
+&lt;/Output&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Steps.jpg" alt="voyage의 Steps" width="640" height="360" loading="lazy" decoding="async"><h2>Steps</h2><p>번호 목록</p><pre><code>&lt;Steps color=&quot;py&quot;&gt;
+&lt;li&gt;이름과 나이를 변수에 넣는다&lt;/li&gt;
+&lt;li&gt;f-문자열로 한 줄을 만든다&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;print()&lt;/code&gt; 로 출력한다&lt;/li&gt;
+&lt;/Steps&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Flow.jpg" alt="voyage의 Flow" width="640" height="360" loading="lazy" decoding="async"><h2>Flow</h2><p>가로 흐름도(li 슬롯)</p><pre><code>&lt;Flow color=&quot;ok&quot;&gt;
+&lt;li&gt;📥&lt;b&gt;수집&lt;/b&gt;관찰 · 설문 · 실험&lt;/li&gt;
+&lt;li&gt;🧮&lt;b&gt;요약&lt;/b&gt;표 · 그래프 · 통계량&lt;/li&gt;
+&lt;li&gt;🔍&lt;b&gt;분석&lt;/b&gt;추론 · 예측&lt;/li&gt;
+&lt;/Flow&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Flow-steps.jpg" alt="voyage의 Flow" width="640" height="360" loading="lazy" decoding="async"><h2>Flow</h2><p>단계 카드 흐름도(steps)</p><pre><code>&lt;Flow :steps=&quot;[
+  {kicker:&#x27;출발점&#x27;, title:&#x27;따로 그린 날씨와 생활인구&#x27;, text:&#x27;둘을 함께 맞춘 관계에는 아직 답하지 않았습니다.&#x27;},
+  {kicker:&#x27;필요한 결론&#x27;, title:&#x27;다른 조건을 맞춘 관계&#x27;, text:&#x27;대여소 수가 같을 때, 기온이 높은 달에 대여가 더 많은가&#x27;},
+  {kicker:&#x27;필요한 분석&#x27;, title:&#x27;선형회귀&#x27;, text:&#x27;여러 요인을 한 모델에 함께 넣습니다.&#x27;}
+]&quot; /&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Flow-nodes.jpg" alt="voyage의 Flow" width="640" height="360" loading="lazy" decoding="async"><h2>Flow</h2><p>좌표로 놓는 흐름도(nodes · edges, NodeFlow 모양)</p><pre><code>---
+clicks: 2
+---
+&lt;Flow
+  :nodes=&quot;[
+    { id: &#x27;boss&#x27;, x: 500, y: 100, label: &#x27;양말 반장&#x27;, sub: &#x27;짝 맞추기 확인&#x27;, tag: &#x27;매주 교대&#x27;, icon: &#x27;bot&#x27; },
+    { id: &#x27;a&#x27;, x: 330, y: 340, label: &#x27;침실&#x27;, at: 1, icon: &#x27;bot&#x27; },
+    { id: &#x27;b&#x27;, x: 670, y: 340, label: &#x27;세탁실&#x27;, at: 2, icon: &#x27;bot&#x27; },
+  ]&quot;
+  :edges=&quot;[[&#x27;boss&#x27;, &#x27;a&#x27;, &#x27;v&#x27;], [&#x27;boss&#x27;, &#x27;b&#x27;, &#x27;v&#x27;]]&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Timeline.jpg" alt="voyage의 Timeline" width="640" height="360" loading="lazy" decoding="async"><h2>Timeline</h2><p>시간 순서 목록(li 슬롯)</p><pre><code>&lt;Timeline&gt;
+&lt;li&gt;&lt;b&gt;1991&lt;/b&gt;귀도 반 로섬이 첫 버전을 공개&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;2008&lt;/b&gt;파이썬 3.0&lt;/li&gt;
+&lt;li class=&quot;now&quot;&gt;&lt;b&gt;오늘&lt;/b&gt;3강 변수와 자료형&lt;/li&gt;
+&lt;/Timeline&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Timeline-events.jpg" alt="voyage의 Timeline" width="640" height="360" loading="lazy" decoding="async"><h2>Timeline</h2><p>날짜 축 타임라인(events)</p><pre><code>---
+timeline:
+  start: 2026-07-01
+  end: 2026-10-01
+  events:
+    - { date: 2026.07.14, name: CI 캐시 도입, org: platform, desc: 빌드 시간 14분 → 6분 }
+    - { date: 2026.09.22, name: 카나리 배포, org: platform · sre, desc: 5% 트래픽으로 먼저 검증, hl: true }
+---
+&lt;Timeline v-bind=&quot;$frontmatter.timeline&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Stat.jpg" alt="voyage의 Stat" width="640" height="360" loading="lazy" decoding="async"><h2>Stat</h2><p>큰 숫자 타일(value · unit)</p><pre><code>&lt;Grid cols=&quot;2&quot;&gt;
+&lt;Stat value=&quot;1,024&quot; unit=&quot;TB&quot; label=&quot;= 1 페타바이트&quot; /&gt;
+&lt;Stat value=&quot;4&quot; unit=&quot;PB&quot; label=&quot;페이스북이 하루에 만드는 데이터&quot; color=&quot;ai&quot;&gt;2021년 기준&lt;/Stat&gt;
+&lt;/Grid&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Stat-n.jpg" alt="voyage의 Stat" width="640" height="360" loading="lazy" decoding="async"><h2>Stat</h2><p>큰 숫자 카드(n · fill 눈금 막대)</p><pre><code>&lt;Grid cols=&quot;3&quot;&gt;
+&lt;Stat n=&quot;42&quot; unit=&quot;회&quot; label=&quot;9월 배포 횟수&quot; :fill=&quot;84&quot; :mark=&quot;50&quot; scale=&quot;50회&quot; /&gt;
+&lt;Stat n=&quot;2.1&quot; unit=&quot;%&quot; label=&quot;배포 실패율&quot; :fill=&quot;21&quot; scale=&quot;10%&quot; /&gt;
+&lt;Stat n=&quot;40&quot; unit=&quot;분&quot; label=&quot;핫픽스 리드타임&quot; :fill=&quot;33&quot; scale=&quot;2시간&quot; /&gt;
+&lt;/Grid&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Stat-v.jpg" alt="voyage의 Stat" width="640" height="360" loading="lazy" decoding="async"><h2>Stat</h2><p>큰 숫자 칸(v · top · sub, Metric 모양)</p><pre><code>&lt;Stat glow big top=&quot;한 달 동안 사라진 양말&quot; v=&quot;14 → 3짝&quot; sub=&quot;찾지 못한 양말은 0짝&quot; /&gt;
+&lt;Stat top=&quot;확인 횟수&quot; v=&quot;3번&quot; sub=&quot;돌리기 전 · 널 때 · 갤 때&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Tile.jpg" alt="voyage의 Tile" width="640" height="360" loading="lazy" decoding="async"><h2>Tile</h2><p>머리표 · 제목 · 값이 있는 타일</p><pre><code>&lt;Grid cols=&quot;3&quot; gap=&quot;12&quot;&gt;
+&lt;Tile tag=&quot;입력&quot; title=&quot;값 하나&quot; kind=&quot;soft&quot;&gt;age = 20 처럼 = 로 넣는다&lt;/Tile&gt;
+&lt;Tile tag=&quot;변환&quot; title=&quot;이름표 붙이기&quot; kind=&quot;fill&quot; color=&quot;ai&quot;&gt;변수 이름으로 값을 꺼낸다&lt;/Tile&gt;
+&lt;Tile tag=&quot;결과&quot; value=&quot;4&quot; color=&quot;ok&quot;&gt;기본 자료형의 수&lt;/Tile&gt;
+&lt;/Grid&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Core.jpg" alt="voyage의 Core" width="640" height="360" loading="lazy" decoding="async"><h2>Core</h2><p>핵심 한 줄</p><pre><code>&lt;Core&gt;값에 이름표를 붙이면, 이름만으로 값을 꺼내 쓴다&lt;/Core&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Chip.jpg" alt="voyage의 Chip" width="640" height="360" loading="lazy" decoding="async"><h2>Chip</h2><p>글 사이의 작은 칩(color · kind)</p><pre><code>&lt;p&gt;&lt;Chip color=&quot;ai&quot;&gt;자료형&lt;/Chip&gt; int · float · str · &lt;Chip kind=&quot;fill&quot;&gt;함수&lt;/Chip&gt; type()&lt;/p&gt;
+
+&lt;p&gt;&lt;Chip kind=&quot;outline&quot; color=&quot;ink&quot;&gt;필수&lt;/Chip&gt; &lt;Chip kind=&quot;dashed&quot; color=&quot;muted&quot;&gt;선택&lt;/Chip&gt;&lt;/p&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Chip-dot.jpg" alt="voyage의 Chip" width="640" height="360" loading="lazy" decoding="async"><h2>Chip</h2><p>점이 붙는 작은 딱지(kind=grn · blu … · dot, Pill 모양)</p><pre><code>&lt;p&gt;&lt;Chip kind=&quot;grn&quot; dot&gt;3분 생활 수사&lt;/Chip&gt; &lt;Chip kind=&quot;blu&quot;&gt;2편&lt;/Chip&gt;&lt;/p&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-YoutubeCard.jpg" alt="voyage의 YoutubeCard" width="640" height="360" loading="lazy" decoding="async"><h2>YoutubeCard</h2><p>누르면 재생되는 유튜브 썸네일</p><pre><code>&lt;YoutubeCard id=&quot;3VG2OgkRJK0&quot; width=&quot;100%&quot; height=&quot;360&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Punch.jpg" alt="voyage의 Punch" width="640" height="360" loading="lazy" decoding="async"><h2>Punch</h2><p>한 줄을 크게 띄우는 강조</p><pre><code>&lt;Punch lead=&quot;이번 단원의 한 줄&quot;&gt;AI가 &lt;mark&gt;직접 일한다&lt;/mark&gt;&lt;/Punch&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Strike.jpg" alt="voyage의 Strike" width="640" height="360" loading="lazy" decoding="async"><h2>Strike</h2><p>틀린 말을 긋고 바른 말로 고치기</p><pre><code>&lt;Strike lead=&quot;에이전트는&quot; wrong=&quot;더 똑똑한 챗봇&quot; right=&quot;도구로 일을 끝내는 AI&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Versus.jpg" alt="voyage의 Versus" width="640" height="360" loading="lazy" decoding="async"><h2>Versus</h2><p>두 값을 막대로 견주기</p><pre><code>&lt;Versus title=&quot;만드는 데 걸리는 시간&quot; :rows=&quot;[
+  { label: &#x27;예전&#x27;, value: 100, text: &#x27;몇 달&#x27;, color: &#x27;muted&#x27; },
+  { label: &#x27;지금&#x27;, value: 8, text: &#x27;몇 시간&#x27;, color: &#x27;ok&#x27; },
+]&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Quote.jpg" alt="voyage의 Quote" width="640" height="360" loading="lazy" decoding="async"><h2>Quote</h2><p>출처가 붙은 인용</p><pre><code>&lt;Quote from=&quot;개발자의 글&quot;&gt;&quot;코드를 &lt;b&gt;읽는 시간&lt;/b&gt;이 더 길어졌다&quot;&lt;/Quote&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-DoDont.jpg" alt="voyage의 DoDont" width="640" height="360" loading="lazy" decoding="async"><h2>DoDont</h2><p>하지 말 것과 할 것</p><pre><code>&lt;DoDont lead=&quot;비밀번호는&quot; bad=&quot;프롬프트에 붙여 넣기&quot; good=&quot;환경 변수로 넘기기&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Pick.jpg" alt="voyage의 Pick" width="640" height="360" loading="lazy" decoding="async"><h2>Pick</h2><p>여럿 중 하나 고르기</p><pre><code>&lt;Pick lead=&quot;어느 테마를 쓸까&quot; items=&quot;default, seriph, hossam&quot; pick=&quot;hossam&quot; note=&quot;직각 상자가 코드와 잘 맞는다&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Mascot.jpg" alt="voyage의 Mascot" width="640" height="360" loading="lazy" decoding="async"><h2>Mascot</h2><p>말하는 캐릭터</p><pre><code>&lt;Mascot pose=&quot;wave&quot; :size=&quot;260&quot; name=&quot;Claude Code&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Glyph.jpg" alt="voyage의 Glyph" width="640" height="360" loading="lazy" decoding="async"><h2>Glyph</h2><p>파일 · 폴더 같은 그림 글자</p><pre><code>&lt;p&gt;&lt;Glyph name=&quot;folder&quot; /&gt; → &lt;Glyph name=&quot;file&quot; :size=&quot;120&quot; /&gt;&lt;/p&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-AgentLoop.jpg" alt="voyage의 AgentLoop" width="640" height="360" loading="lazy" decoding="async"><h2>AgentLoop</h2><p>에이전트가 도는 고리 그림</p><pre><code>&lt;AgentLoop /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Card.jpg" alt="voyage의 Card" width="640" height="360" loading="lazy" decoding="async"><h2>Card</h2><p>카드(label · title · num · kind)</p><pre><code>&lt;div class=&quot;g3&quot;&gt;
+&lt;Card label=&quot;침실&quot; title=&quot;침대 밑&quot;&gt;
+
+- 벗어 던진 양말이 굴러 들어감
+- 손이 닿지 않아 아무도 안 봄
+
+&lt;/Card&gt;
+&lt;Card label=&quot;옷장&quot; title=&quot;바지 속&quot; kind=&quot;blu&quot;&gt;
+
+&gt; &quot;저는 그냥 따라 들어갔을 뿐인데요&quot;
+
+&lt;/Card&gt;
+&lt;/div&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Card-kt.jpg" alt="voyage의 Card" width="640" height="360" loading="lazy" decoding="async"><h2>Card</h2><p>머리표 · 제목 카드(k · t, Panel 모양)</p><pre><code>&lt;Grid cols=&quot;2&quot; gap=&quot;18&quot;&gt;
+&lt;Card acc k=&quot;web&quot; t=&quot;리뷰어 쏠림&quot;&gt;리뷰의 70%가 두 사람에게 몰린다&lt;/Card&gt;
+&lt;Card acc k=&quot;mobile&quot; t=&quot;큰 PR&quot;&gt;PR 평균 900줄, 리뷰 대기 2.5일&lt;/Card&gt;
+&lt;/Grid&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Metric.jpg" alt="voyage의 Metric" width="640" height="360" loading="lazy" decoding="async"><h2>Metric<span class="alias">다른 이름 OnairStat</span></h2><p>큰 숫자 칸</p><pre><code>&lt;Metric glow big top=&quot;한 달 동안 사라진 양말&quot; v=&quot;14 → 3짝&quot; sub=&quot;찾지 못한 양말은 0짝&quot; /&gt;
+&lt;Metric top=&quot;확인 횟수&quot; v=&quot;3번&quot; sub=&quot;돌리기 전 · 널 때 · 갤 때&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Bars.jpg" alt="voyage의 Bars" width="640" height="360" loading="lazy" decoding="async"><h2>Bars</h2><p>쪽이 열리면 차오르는 가로 막대(rows)</p><pre><code>&lt;Bars :max=&quot;6&quot; :rows=&quot;[
+  [&#x27;침대 밑&#x27;, 5, &#x27;5짝&#x27;, &#x27;on&#x27;, &#x27;침실&#x27;],
+  [&#x27;세탁기 문 틈&#x27;, 4, &#x27;4짝&#x27;, &#x27;blu&#x27;, &#x27;세탁실&#x27;],
+  [&#x27;소파 틈&#x27;, 2, &#x27;2짝&#x27;, &#x27;gray&#x27;, &#x27;거실&#x27;],
+]&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Bars-items.jpg" alt="voyage의 Bars" width="640" height="360" loading="lazy" decoding="async"><h2>Bars</h2><p>비율 가로 막대(items)</p><pre><code>&lt;Bars title=&quot;맑은 날 대여 비율&quot; :items=&quot;[{label:&#x27;도심권&#x27;,value:71.2},{label:&#x27;동남권&#x27;,value:82.9}]&quot; note=&quot;최종 보고서 p.12&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Bars-groups.jpg" alt="voyage의 Bars" width="640" height="360" loading="lazy" decoding="async"><h2>Bars</h2><p>묶음 세로 막대(labels · groups, ColBars 모양)</p><pre><code>---
+bars:
+  labels: [&#x27;7월&#x27;, &#x27;8월&#x27;, &#x27;9월&#x27;]
+  max: 60
+  unit: 시간
+  groups:
+    - { name: web, legend: web 리뷰 대기, values: [52, 31, 18] }
+    - { name: mobile, legend: mobile 리뷰 대기, values: [null, 58, 49] }
+---
+&lt;Bars v-bind=&quot;$frontmatter.bars&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Clip.jpg" alt="voyage의 Clip" width="640" height="360" loading="lazy" decoding="async"><h2>Clip</h2><p>쪽에 들어서면 재생되는 동영상</p><pre><code>&lt;Clip src=&quot;/clips/onair-demo.mp4&quot; :start=&quot;2&quot; :end=&quot;7&quot; title=&quot;짝 맞추기&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Host.jpg" alt="voyage의 Host" width="640" height="360" loading="lazy" decoding="async"><h2>Host</h2><p>진행자 캐릭터(감싸는 칸의 크기를 채움)</p><pre><code>&lt;div class=&quot;h-[380px] w-[340px] mx-auto&quot;&gt;
+&lt;Host talk name=&quot;진행자&quot; class=&quot;h-full&quot; /&gt;
+&lt;/div&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Pill.jpg" alt="voyage의 Pill" width="640" height="360" loading="lazy" decoding="async"><h2>Pill<span class="alias">다른 이름 OnairChip</span></h2><p>점이 붙는 작은 딱지</p><pre><code>&lt;p&gt;&lt;Pill kind=&quot;grn&quot; dot&gt;3분 생활 수사&lt;/Pill&gt; &lt;Pill kind=&quot;blu&quot;&gt;2편&lt;/Pill&gt;&lt;/p&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-NodeFlow.jpg" alt="voyage의 NodeFlow" width="640" height="360" loading="lazy" decoding="async"><h2>NodeFlow<span class="alias">다른 이름 OnairFlow</span></h2><p>좌표로 놓는 흐름도 · 조직도</p><pre><code>---
+clicks: 2
+---
+&lt;NodeFlow
+  :nodes=&quot;[
+    { id: &#x27;boss&#x27;, x: 500, y: 100, label: &#x27;양말 반장&#x27;, sub: &#x27;짝 맞추기 확인&#x27;, tag: &#x27;매주 교대&#x27;, icon: &#x27;bot&#x27; },
+    { id: &#x27;a&#x27;, x: 330, y: 340, label: &#x27;침실&#x27;, at: 1, icon: &#x27;bot&#x27; },
+    { id: &#x27;b&#x27;, x: 670, y: 340, label: &#x27;세탁실&#x27;, at: 2, icon: &#x27;bot&#x27; },
+  ]&quot;
+  :edges=&quot;[[&#x27;boss&#x27;, &#x27;a&#x27;, &#x27;v&#x27;], [&#x27;boss&#x27;, &#x27;b&#x27;, &#x27;v&#x27;]]&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Cursor.jpg" alt="voyage의 Cursor" width="640" height="360" loading="lazy" decoding="async"><h2>Cursor</h2><p>단계마다 움직이는 마우스 커서</p><pre><code>---
+clicks: 2
+---
+&lt;Win title=&quot;설정&quot; :x=&quot;80&quot; :y=&quot;60&quot; :w=&quot;320&quot;&gt;알림 켜기&lt;/Win&gt;
+&lt;Cursor :path=&quot;[[700, 380], [240, 150, true], [600, 300]]&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Chat.jpg" alt="voyage의 Chat" width="640" height="360" loading="lazy" decoding="async"><h2>Chat</h2><p>말풍선이 하나씩 오르는 채팅 창</p><pre><code>---
+clicks: 2
+---
+&lt;Chat title=&quot;우리 가족&quot; right=&quot;실종 14짝&quot; :bar=&quot;[20, 45, 80]&quot; :msgs=&quot;[
+  [&#x27;me&#x27;, &#x27;내 빨간 양말 본 사람?&#x27;, 0],
+  [&#x27;ai&#x27;, &#x27;나는 아니야. 세탁기한테 물어봐&#x27;, 1],
+  [&#x27;me&#x27;, &#x27;세탁기는 말을 못 하잖아&#x27;, 2],
+]&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Gantt.jpg" alt="voyage의 Gantt" width="640" height="360" loading="lazy" decoding="async"><h2>Gantt</h2><p>왼쪽부터 자라는 일정 막대</p><pre><code>---
+clicks: 2
+---
+&lt;Gantt title=&quot;토요일 오전&quot; :now=&quot;[18, 45, 72]&quot; :rows=&quot;[
+  [&#x27;세탁기&#x27;, [[0, 28, &#x27;모으기&#x27;, &#x27;soft&#x27;, 0], [30, 98, &#x27;돌리기&#x27;, &#x27;grn&#x27;, 1]]],
+  [&#x27;양말 확인&#x27;, [[30, 70, &#x27;양말 확인&#x27;, &#x27;red&#x27;, 2]]],
+]&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Win.jpg" alt="voyage의 Win" width="640" height="360" loading="lazy" decoding="async"><h2>Win</h2><p>제목줄이 있는 작은 창</p><pre><code>&lt;Win title=&quot;실종 목록&quot; sub=&quot;이번 주&quot; dot :x=&quot;60&quot; :y=&quot;70&quot; :w=&quot;420&quot;&gt;&lt;div class=&quot;big r&quot;&gt;14짝&lt;/div&gt;&lt;/Win&gt;
+&lt;Win title=&quot;규칙 후&quot; dark :x=&quot;520&quot; :y=&quot;70&quot; :w=&quot;420&quot;&gt;&lt;div class=&quot;big g&quot;&gt;3짝&lt;/div&gt;&lt;/Win&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Stamp.jpg" alt="voyage의 Stamp" width="640" height="360" loading="lazy" decoding="async"><h2>Stamp</h2><p>찍히듯 나타나는 도장</p><pre><code>---
+clicks: 1
+---
+&lt;Win title=&quot;규칙 후&quot; :x=&quot;300&quot; :y=&quot;70&quot; :w=&quot;420&quot;&gt;&lt;div class=&quot;big g&quot;&gt;3짝&lt;/div&gt;&lt;/Win&gt;
+&lt;Stamp :at=&quot;1&quot; :x=&quot;460&quot; :y=&quot;300&quot; :rot=&quot;-4&quot;&gt;사건 해결&lt;/Stamp&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Bot.jpg" alt="voyage의 Bot" width="640" height="360" loading="lazy" decoding="async"><h2>Bot</h2><p>표정이 바뀌는 픽셀 로봇</p><pre><code>&lt;p&gt;&lt;Bot mood=&quot;happy&quot; tag=&quot;신입&quot; /&gt; &lt;Bot mood=&quot;sweat&quot; tag=&quot;선배&quot; /&gt;&lt;/p&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Problem.jpg" alt="voyage의 Problem" width="640" height="360" loading="lazy" decoding="async"><h2>Problem</h2><p>코딩 문제 상자(난이도 · 번호 · 시간)</p><pre><code>&lt;Problem tier=&quot;맛보기&quot; level=&quot;0&quot; id=&quot;120806&quot; time=&quot;15&quot;&gt;
+
+정수 `num1`과 `num2`가 주어질 때, `num1`을 `num2`로 나눈 값에 1,000을 곱한 뒤 정수 부분을 return 하세요.
+
+&lt;/Problem&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Panel.jpg" alt="voyage의 Panel" width="640" height="360" loading="lazy" decoding="async"><h2>Panel</h2><p>머리표 · 제목이 있는 카드</p><pre><code>&lt;Panel lg acc k=&quot;why it matters&quot; t=&quot;리뷰가 빨라진 이유&quot;&gt;
+
+테스트가 있으면 리뷰어가 직접 돌려 보지 않아도 된다
+
+&lt;/Panel&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Kicker.jpg" alt="voyage의 Kicker" width="640" height="360" loading="lazy" decoding="async"><h2>Kicker</h2><p>쪽 끝 맺음말</p><pre><code>&lt;Kicker&gt;알림 확인이 배포 작업의 세 배&lt;/Kicker&gt;
+
+&lt;Kicker muted&gt;규칙보다 먼저, 기다리는 시간이 보이게 만든다&lt;/Kicker&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Note.jpg" alt="voyage의 Note" width="640" height="360" loading="lazy" decoding="async"><h2>Note</h2><p>작은 주석</p><pre><code>&lt;Note&gt;참고 · 설문 응답 31명, 주 단위 자기 보고 기준&lt;br&gt;회의 시간은 캘린더 집계와 10% 안팎 차이&lt;/Note&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Hero.jpg" alt="voyage의 Hero" width="640" height="360" loading="lazy" decoding="async"><h2>Hero</h2><p>표지의 큰 숫자 한 개</p><pre><code>---
+layout: cover
+mesh: soft
+---
+&lt;Hero n=&quot;42&quot; unit=&quot;회&quot; caption=&quot;7월 11회 → 9월 42회&quot;&gt;
+
+## 한 달 배포 횟수, 세 달 만에 네 배
+
+&lt;/Hero&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Agenda.jpg" alt="voyage의 Agenda" width="640" height="360" loading="lazy" decoding="async"><h2>Agenda</h2><p>파트 번호가 붙은 목차</p><pre><code>&lt;Agenda&gt;
+&lt;Item part=&quot;1&quot; title=&quot;배포 파이프라인&quot;&gt;자동화 전후, 배포 주기와 실패율&lt;/Item&gt;
+&lt;Item part=&quot;2&quot; title=&quot;코드 리뷰&quot;&gt;리뷰 대기 시간과 리뷰어 분포&lt;/Item&gt;
+&lt;/Agenda&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-NumList.jpg" alt="voyage의 NumList" width="640" height="360" loading="lazy" decoding="async"><h2>NumList</h2><p>번호 목록</p><pre><code>&lt;NumList&gt;
+&lt;Item title=&quot;PR은 400줄 이하&quot;&gt;넘으면 자동으로 분할 요청 코멘트&lt;/Item&gt;
+&lt;Item title=&quot;리뷰어 자동 배정&quot;&gt;최근 2주 리뷰 수가 적은 사람부터&lt;/Item&gt;
+&lt;/NumList&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Item.jpg" alt="voyage의 Item" width="640" height="360" loading="lazy" decoding="async"><h2>Item</h2><p>Agenda · NumList 의 한 줄</p><pre><code>&lt;NumList&gt;
+&lt;Item title=&quot;PR은 400줄 이하&quot;&gt;넘으면 자동으로 분할 요청 코멘트&lt;/Item&gt;
+&lt;/NumList&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-BeforeAfter.jpg" alt="voyage의 BeforeAfter" width="640" height="360" loading="lazy" decoding="async"><h2>BeforeAfter</h2><p>전후 비교</p><pre><code>&lt;BeforeAfter&gt;
+&lt;Side from k=&quot;before&quot; v=&quot;빨리 끄기&quot;&gt;복구 시간만 재고 끝&lt;br&gt;같은 장애가 다음 달에 또 난다&lt;/Side&gt;
+&lt;Side to k=&quot;after&quot; v=&quot;다시 안 나게&quot;&gt;포스트모템 액션 아이템을 추적&lt;br&gt;재발 건수를 지표로 본다&lt;/Side&gt;
+&lt;/BeforeAfter&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Side.jpg" alt="voyage의 Side" width="640" height="360" loading="lazy" decoding="async"><h2>Side</h2><p>BeforeAfter 의 한쪽</p><pre><code>&lt;BeforeAfter&gt;
+&lt;Side from k=&quot;before&quot; v=&quot;빨리 끄기&quot;&gt;복구 시간만 재고 끝&lt;/Side&gt;
+&lt;Side to k=&quot;after&quot; v=&quot;다시 안 나게&quot;&gt;재발 건수를 지표로 본다&lt;/Side&gt;
+&lt;/BeforeAfter&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Gauge.jpg" alt="voyage의 Gauge" width="640" height="360" loading="lazy" decoding="async"><h2>Gauge</h2><p>반원 게이지</p><pre><code>&lt;Gauge :value=&quot;91&quot; label=&quot;자동 배포 비율&quot; note=&quot;수동 배포는 핫픽스뿐&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Slope.jpg" alt="voyage의 Slope" width="640" height="360" loading="lazy" decoding="async"><h2>Slope</h2><p>두 시점을 잇는 기울기</p><pre><code>&lt;Slope k=&quot;deploy frequency&quot; t=&quot;주당 배포 횟수&quot; :from=&quot;[&#x27;7월&#x27;, 3]&quot; :to=&quot;[&#x27;9월&#x27;, 11]&quot; :max=&quot;12&quot; unit=&quot;회&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Funnel.jpg" alt="voyage의 Funnel" width="640" height="360" loading="lazy" decoding="async"><h2>Funnel</h2><p>단계마다 좁아지는 퍼널</p><pre><code>&lt;Funnel title=&quot;분기 장애 처리 단계 · 건수&quot; :rows=&quot;[[&#x27;알림 발생&#x27;, &#x27;184&#x27;, 100], [&#x27;사람이 확인&#x27;, &#x27;61&#x27;, 72], [&#x27;장애로 분류&#x27;, &#x27;12&#x27;, 46], [&#x27;포스트모템&#x27;, &#x27;5&#x27;, 30]]&quot; /&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Branch.jpg" alt="voyage의 Branch" width="640" height="360" loading="lazy" decoding="async"><h2>Branch</h2><p>하나에서 갈라지는 분기</p><pre><code>&lt;Branch src=&quot;알림 184건&quot;&gt;
+&lt;Card k=&quot;01&quot; t=&quot;자동 복구 가능&quot;&gt;재시도로 해결&lt;/Card&gt;
+&lt;Card k=&quot;02&quot; t=&quot;정보성&quot;&gt;일일 요약으로 묶는다&lt;/Card&gt;
+&lt;Card k=&quot;03&quot; t=&quot;즉시 대응&quot;&gt;온콜에게만 보낸다&lt;/Card&gt;
+&lt;/Branch&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-HBar.jpg" alt="voyage의 HBar" width="640" height="360" loading="lazy" decoding="async"><h2>HBar</h2><p>가로 막대(강조 한 줄)</p><pre><code>&lt;HBar title=&quot;운영 시간 중 비중 · 단위 %&quot; :rows=&quot;[[&#x27;알림 확인&#x27;, 18.5, true], [&#x27;배포 작업&#x27;, 6.2], [&#x27;장애 대응&#x27;, 11.8]]&quot; :max=&quot;25&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Meter.jpg" alt="voyage의 Meter" width="640" height="360" loading="lazy" decoding="async"><h2>Meter</h2><p>눈금이 있는 미터</p><pre><code>&lt;Meter label=&quot;서비스 저장소&quot; value=&quot;64%&quot; :fill=&quot;64&quot; scale=&quot;전체 100%&quot; foot=&quot;분기 초 41%&quot; /&gt;
+&lt;Meter label=&quot;라이브러리 저장소&quot; value=&quot;83%&quot; :fill=&quot;83&quot; scale=&quot;전체 100%&quot; foot=&quot;분기 초 70%&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-ColBars.jpg" alt="voyage의 ColBars" width="640" height="360" loading="lazy" decoding="async"><h2>ColBars</h2><p>묶음 세로 막대</p><pre><code>---
+bars:
+  labels: [&#x27;7월&#x27;, &#x27;8월&#x27;, &#x27;9월&#x27;]
+  max: 60
+  unit: 시간
+  groups:
+    - { name: web, legend: web 리뷰 대기, values: [52, 31, 18] }
+    - { name: mobile, legend: mobile 리뷰 대기, values: [null, 58, 49] }
+---
+&lt;ColBars v-bind=&quot;$frontmatter.bars&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Mul.jpg" alt="voyage의 Mul" width="640" height="360" loading="lazy" decoding="async"><h2>Mul</h2><p>곱으로 묶는 카드 줄</p><pre><code>&lt;Mul&gt;
+&lt;Card lg acc k=&quot;axis 01&quot; t=&quot;자동화&quot;&gt;사람이 반복하는 일을 없앤다&lt;/Card&gt;
+&lt;Card lg acc k=&quot;axis 02&quot; t=&quot;가시성&quot;&gt;보이지 않으면 고칠 수 없다&lt;/Card&gt;
+&lt;Card lg acc k=&quot;axis 03&quot; t=&quot;규칙&quot;&gt;PR 크기 · 리뷰 배정&lt;/Card&gt;
+&lt;/Mul&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Formula.jpg" alt="voyage의 Formula" width="640" height="360" loading="lazy" decoding="async"><h2>Formula</h2><p>낱말로 쓰는 식</p><pre><code>&lt;Formula :tokens=&quot;[&#x27;자동화&#x27;, &#x27;×&#x27;, &#x27;가시성&#x27;, &#x27;×&#x27;, &#x27;0&#x27;, &#x27;=&#x27;, &#x27;0&#x27;]&quot; note=&quot;하나라도 0이면 결과도 0&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Figure.jpg" alt="voyage의 Figure" width="640" height="360" loading="lazy" decoding="async"><h2>Figure</h2><p>그림 한 장(캡션 · 높이)</p><pre><code>&lt;Figure h=&quot;380&quot; caption=&quot;표지 그림&quot;&gt;
+&lt;img src=&quot;./img/jussam-cover.jpg&quot; alt=&quot;표지 그림&quot; /&gt;
+&lt;/Figure&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Roadmap.jpg" alt="voyage의 Roadmap" width="640" height="360" loading="lazy" decoding="async"><h2>Roadmap</h2><p>단계 띠와 작업 막대 로드맵</p><pre><code>---
+roadmap:
+  stages: [&#x27;계획&#x27;, &#x27;개발&#x27;, &#x27;리뷰&#x27;, &#x27;배포&#x27;]
+  bands:
+    - { label: 개발팀, from: 0, to: 2.4, row: 1 }
+    - { label: 플랫폼팀, from: 2.4, to: 4, row: 1 }
+  rows:
+    - { label: 설계 문서, from: 0, to: 1 }
+    - { label: 자동 테스트, from: 1, to: 4 }
+---
+&lt;Roadmap v-bind=&quot;$frontmatter.roadmap&quot; /&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-NodeMap.jpg" alt="voyage의 NodeMap" width="640" height="360" loading="lazy" decoding="async"><h2>NodeMap</h2><p>좌표로 놓는 흐름도</p><pre><code>---
+nodemap:
+  w: 600
+  h: 200
+  height: 300
+  nodes:
+    - { label: 알림, x: 0, y: 70, w: 120, h: 60, kind: term }
+    - { label: 분류, x: 240, y: 70, w: 120, h: 60 }
+    - { label: 대응, x: 480, y: 70, w: 120, h: 60, kind: io }
+  edges: [&#x27;M120,100 L240,100&#x27;, &#x27;M360,100 L480,100&#x27;]
+---
+&lt;NodeMap v-bind=&quot;$frontmatter.nodemap&quot; /&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Eras.jpg" alt="voyage의 Eras" width="640" height="360" loading="lazy" decoding="async"><h2>Eras</h2><p>시대마다 쌓이는 영역도</p><pre><code>---
+eras:
+  ticks: [&quot;1950&#x27;s&quot;, &quot;1960&#x27;s&quot;, &quot;1970&#x27;s&quot;, &quot;1980&#x27;s&quot;, &quot;1990&#x27;s&quot;, &quot;2000&#x27;s&quot;, &quot;2010&#x27;s&quot;, &quot;2020&#x27;s&quot;]
+  height: 320
+  step: 56
+  layers:
+    - { title: Artificial&lt;br&gt;Intelligence, from: 0, items: [Rule-Based Systems, Computer Vision] }
+    - { title: Machine&lt;br&gt;Learning, from: 3, items: [Supervised Learning, Unsupervised Learning] }
+    - { title: Deep&lt;br&gt;Learning, from: 6, items: [&#x27;ANN, CNN, RNN&#x27;] }
+---
+&lt;Eras v-bind=&quot;$frontmatter.eras&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Review.jpg" alt="voyage의 Review" width="640" height="360" loading="lazy" decoding="async"><h2>Review</h2><p>잘한 점과 한계를 맞대는 총평판</p><pre><code>&lt;Review :good=&quot;[
+  &#x27;세 자료를 날짜와 자치구로 맞춰 한 표로 묶었습니다.&#x27;,
+  &#x27;그래프마다 자치구별 표와 기술통계를 함께 실었습니다.&#x27;
+]&quot; :limits=&quot;[
+  {text:&#x27;날씨와 생활인구를 따로 보여 주었습니다.&#x27;},
+  {text:&#x27;어느 쪽이 대여를 늘렸는지 가를 수 없습니다.&#x27;}
+]&quot; foot=&quot;이 한계는 그래프를 더 그려서는 풀리지 않습니다.&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Trend.jpg" alt="voyage의 Trend" width="640" height="360" loading="lazy" decoding="async"><h2>Trend</h2><p>꺾은선 추세와 사실 칸</p><pre><code>&lt;Trend title=&quot;월별 대여 건수(만 건)&quot; :points=&quot;[
+  {label:&#x27;25.01&#x27;,value:82},{label:&#x27;25.02&#x27;,value:88},{label:&#x27;25.03&#x27;,value:121},{label:&#x27;25.04&#x27;,value:168}
+]&quot; :marks=&quot;[{at:2,text:&#x27;대여소 증설&#x27;}]&quot; :min=&quot;50&quot; :max=&quot;250&quot; unit=&quot;만 건&quot;
+  factsTitle=&quot;월평균 기온과의 상관계수&quot; :facts=&quot;[{value:&#x27;0.62&#x27;,label:&#x27;2025년&#x27;}]&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Dumbbell.jpg" alt="voyage의 Dumbbell" width="640" height="360" loading="lazy" decoding="async"><h2>Dumbbell</h2><p>두 값을 잇는 덤벨 비교</p><pre><code>&lt;Dumbbell title=&quot;요인과 월 대여 건수의 상관계수&quot; aLabel=&quot;25개 자치구&quot; bLabel=&quot;1위 구 제외&quot; :rows=&quot;[
+  {label:&#x27;대여소 수&#x27;,a:0.78,b:0.52},{label:&#x27;생활인구&#x27;,a:0.61,b:0.34}
+]&quot; /&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-Lanes.jpg" alt="voyage의 Lanes" width="640" height="360" loading="lazy" decoding="async"><h2>Lanes</h2><p>질문별 흐름 띠</p><pre><code>&lt;Lanes :heads=&quot;[&#x27;출발점&#x27;,&#x27;필요한 결론&#x27;,&#x27;필요한 분석&#x27;]&quot; :lanes=&quot;[
+  {tag:&#x27;Q1&#x27;, title:&#x27;날씨&#x27;, steps:[
+    {kicker:&#x27;맑은 날 비율 비교&#x27;, text:&#x27;기온과 강수가 함께 움직입니다.&#x27;},
+    {kicker:&#x27;다른 조건을 맞춘 관계&#x27;, text:&#x27;기온이 같을 때 강수일이 많은 달에 대여가 적은가&#x27;},
+    {kicker:&#x27;선형회귀&#x27;, text:&#x27;기온과 강수일을 함께 넣습니다.&#x27;}
+  ]}
+]&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-VarGrid.jpg" alt="voyage의 VarGrid" width="640" height="360" loading="lazy" decoding="async"><h2>VarGrid</h2><p>변수 카드판(종속 · 독립)</p><pre><code>&lt;VarGrid :target=&quot;{name:&#x27;1천 명당 월 대여 건수&#x27;, type:&#x27;연속형&#x27;, src:&#x27;새로 만듦&#x27;, text:&#x27;월 대여 건수를 생활인구로 나눔.&#x27;}&quot; :items=&quot;[
+  {name:&#x27;월평균 기온&#x27;, type:&#x27;연속형&#x27;, src:&#x27;원본&#x27;, text:&#x27;기상청 서울 관측소 값임.&#x27;},
+  {name:&#x27;자전거도로 길이&#x27;, type:&#x27;연속형&#x27;, src:&#x27;새로 가져옴&#x27;, text:&#x27;서울 열린데이터광장 자료임.&#x27;}
+]&quot; :cols=&quot;2&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Hypo.jpg" alt="voyage의 Hypo" width="640" height="360" loading="lazy" decoding="async"><h2>Hypo</h2><p>귀무 · 대립가설 비교표</p><pre><code>&lt;Hypo :items=&quot;[
+  {label:&#x27;월평균 기온&#x27;, tag:&#x27;Q1&#x27;, h0:&#x27;다른 조건이 같으면 기온이 높아도 대여 건수는 같다.&#x27;, h1:&#x27;다른 조건이 같아도 기온에 따라 대여 건수가 다르다.&#x27;},
+  {label:&#x27;생활인구&#x27;, tag:&#x27;Q2&#x27;, h0:&#x27;생활인구가 달라도 대여 건수는 같다.&#x27;, h1:&#x27;생활인구에 따라 대여 건수가 다르다.&#x27;}
+]&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-HypoGrid.jpg" alt="voyage의 HypoGrid" width="640" height="360" loading="lazy" decoding="async"><h2>HypoGrid</h2><p>가설 카드</p><pre><code>&lt;HypoGrid :items=&quot;[
+  {label:&#x27;월평균 기온&#x27;, tag:&#x27;Q1 · 예상 ①&#x27;, h0:&#x27;기온과 대여 건수는 관계가 없다.&#x27;, h1:&#x27;기온이 높을수록 대여가 많다.&#x27;},
+  {label:&#x27;강수일 수&#x27;, tag:&#x27;Q1&#x27;, h0:&#x27;강수일과 대여 건수는 관계가 없다.&#x27;, h1:&#x27;강수일이 많을수록 대여가 적다.&#x27;}
+]&quot; :cols=&quot;2&quot; /&gt;</code></pre></article><article class="k-card"><img src="img/gallery/voyage-Stats.jpg" alt="voyage의 Stats" width="640" height="360" loading="lazy" decoding="async"><h2>Stats</h2><p>큰 숫자 칸</p><pre><code>&lt;Stats :items=&quot;[
+  {label:&#x27;분석 단위&#x27;, value:&#x27;600&#x27;, unit:&#x27;행&#x27;, text:&#x27;25개 구 × 24개월입니다.&#x27;},
+  {label:&#x27;데이터 보완&#x27;, value:&#x27;+2&#x27;, unit:&#x27;변수&#x27;, text:&#x27;면적과 자전거도로 길이를 새로 가져옵니다.&#x27;}
+]&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-Checklist.jpg" alt="voyage의 Checklist" width="640" height="360" loading="lazy" decoding="async"><h2>Checklist</h2><p>값이 붙은 점검 목록</p><pre><code>&lt;Checklist :rows=&quot;[
+  {label:&#x27;관측값 수&#x27;, value:&#x27;600&#x27;, unit:&#x27;행&#x27;, text:&#x27;독립변수는 4~5개까지 넣을 수 있습니다.&#x27;},
+  {label:&#x27;겹치는 요인&#x27;, value:&#x27;0.71&#x27;, unit:&#x27;상관계수&#x27;, text:&#x27;VIF로 겹침 정도를 확인하세요.&#x27;}
+]&quot; /&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-StepTrack.jpg" alt="voyage의 StepTrack" width="640" height="360" loading="lazy" decoding="async"><h2>StepTrack</h2><p>판정이 붙은 진행 단계</p><pre><code>&lt;StepTrack :steps=&quot;[
+  {name:&#x27;계획서&#x27;, state:&#x27;done&#x27;, verdict:&#x27;✅ 승인&#x27;, date:&#x27;2026-12-02&#x27;, text:&#x27;지적 6건 모두 반영&#x27;},
+  {name:&#x27;데이터 점검 · EDA&#x27;, state:&#x27;now&#x27;, verdict:&#x27;⛔ 재제출&#x27;, date:&#x27;2026-12-06&#x27;, text:&#x27;다음 제출: EDA(2차)&#x27;},
+  {name:&#x27;모델링&#x27;, state:&#x27;todo&#x27;, text:&#x27;회귀 적합과 가정 검정&#x27;}
+]&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Donut.jpg" alt="voyage의 Donut" width="640" height="360" loading="lazy" decoding="async"><h2>Donut</h2><p>비율 도넛</p><pre><code>&lt;Donut title=&quot;원본 600행의 행방&quot; :items=&quot;[
+  {label:&#x27;분석 표본&#x27;, value:80}, {label:&#x27;결측 제외&#x27;, value:15}, {label:&#x27;이상치 제외&#x27;, value:5}
+]&quot; center=&quot;480&quot; centerLabel=&quot;분석에 쓴 행&quot; /&gt;</code></pre></article><article class="k-chart"><img src="img/gallery/voyage-Waffle.jpg" alt="voyage의 Waffle" width="640" height="360" loading="lazy" decoding="async"><h2>Waffle</h2><p>10 × 10 칸 비율</p><pre><code>&lt;Waffle title=&quot;100개 구-월로 줄여 보면&quot; :items=&quot;[
+  {label:&#x27;강수일 10일 이상&#x27;, value:12.5, text:&#x27;600행 중 75행&#x27;},
+  {label:&#x27;대여소 증설 달&#x27;, value:38, text:&#x27;228행&#x27;}
+]&quot; /&gt;</code></pre></article><article class="k-text"><img src="img/gallery/voyage-CanCannot.jpg" alt="voyage의 CanCannot" width="640" height="360" loading="lazy" decoding="async"><h2>CanCannot</h2><p>말할 수 있는 것과 없는 것</p><pre><code>&lt;CanCannot :can=&quot;[&#x27;기온이 높은 달에 대여 건수가 많은 경향이 있다.&#x27;]&quot; :cannot=&quot;[&#x27;날이 따뜻해지면 사람들이 자전거를 더 많이 탄다.&#x27;]&quot; :notes=&quot;[
+  &#x27;자치구 · 월 합계라서 한 사람의 선택으로 옮겨 말할 수 없습니다.&#x27;
+]&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Reading.jpg" alt="voyage의 Reading" width="640" height="360" loading="lazy" decoding="async"><h2>Reading</h2><p>책 한 권을 읽는 쪽. 클릭 0~5에 이야기 · 원문 · 소식 · 주의 · 행운 물건 · 마지막 문장(그림은 마지막 문장)</p><pre><code>---
+clicks: 5
+---
+
+&lt;script setup&gt;
+import library from &#x27;./img/seoga/page/library.webp&#x27;
+import bookmark from &#x27;./img/seoga/item/bookmark.svg&#x27;
+&lt;/script&gt;
+
+&lt;Reading
+  volume=&quot;第一卷&quot; title=&quot;오래된 책장&quot; :art=&quot;library&quot;
+  verse=&quot;다 읽은 줄 알았던 책에서 / 처음 보는 문장이 나옵니다&quot;
+  source=&quot;『논어』 「위정」에서 온 말&quot; hanja=&quot;溫故知新&quot; sounds=&quot;온고지신&quot;
+  news=&quot;접어 둔 계획을 / 다시 꺼낼 기회&quot;
+  caution=&quot;지난 방식만 / 고집하지 않기&quot;
+  :item=&quot;bookmark&quot; item-name=&quot;붉은 책갈피&quot;
+  last=&quot;“다시 읽는 / 사람에게는 / 새 책입니다.”&quot;
+  :moves=&quot;[{ kind: &#x27;dust&#x27;, inside: &#x27;170 45, 615 45, 622 600, 105 605&#x27; }]&quot;
+/&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Shelf.jpg" alt="voyage의 Shelf" width="640" height="360" loading="lazy" decoding="async"><h2>Shelf</h2><p>책 다섯 권의 표지 그림 고르기. 클릭하면 번호가 나타남</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import library from &#x27;./img/seoga/cover/library.webp&#x27;
+import greenhouse from &#x27;./img/seoga/cover/greenhouse.webp&#x27;
+import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
+import cafe from &#x27;./img/seoga/cover/cafe.webp&#x27;
+import gallery from &#x27;./img/seoga/cover/gallery.webp&#x27;
+
+const books = [[library, &#x27;오래된 책장&#x27;, 50], [greenhouse, &#x27;유리 온실&#x27;, 50], [yard, &#x27;눈사람&#x27;, 40], [cafe, &#x27;따뜻한 잔&#x27;, 45], [gallery, &#x27;작은 액자&#x27;, 50]]
+&lt;/script&gt;
+
+&lt;Shelf words=&quot;오늘 밤 펼칠 책을 골라 주세요&quot; :books=&quot;books&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Night.jpg" alt="voyage의 Night" width="640" height="360" loading="lazy" decoding="async"><h2>Night</h2><p>책 이야기의 여는 쪽 · 닫는 쪽. art는 study · closed · 그림 주소</p><pre><code>&lt;Night art=&quot;study&quot; :top=&quot;128&quot; :moves=&quot;[{ kind: &#x27;glow&#x27;, at: [1172, 392, 150] }]&quot;&gt;
+&lt;div class=&quot;u-night-name&quot;&gt;열두 번째 밤&lt;/div&gt;
+&lt;div class=&quot;u-brand&quot;&gt;헌책방&lt;/div&gt;
+&lt;div class=&quot;u-date&quot;&gt;눈 오는 저녁 여덟 시&lt;/div&gt;
+&lt;div class=&quot;u-subtitle&quot;&gt;&lt;div&gt;주인이 자리를 비운 사이&lt;/div&gt;&lt;div&gt;책장이 먼저 말을 걸었습니다&lt;/div&gt;&lt;/div&gt;
+&lt;/Night&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Moves.jpg" alt="voyage의 Moves" width="640" height="360" loading="lazy" decoding="async"><h2>Moves</h2><p>그림 위의 작은 움직임(눈 · 먼지 · 안개 · 등불 · 물결)</p><pre><code>&lt;script setup&gt;
+import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
+&lt;/script&gt;
+
+&lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
+&lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
+&lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/voyage-SeaMap.jpg" alt="voyage의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-MapLabel.jpg" alt="voyage의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/voyage-Standee.jpg" alt="voyage의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-lab"><p class="lead"><a href="lab.html">lab 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/lab-cover.jpg" alt="lab의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: LAB-02 · AI 활용 학습 활동
 author: ITWILL · 홍길동 강사
 layout: cover
@@ -3882,8 +4521,35 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
-<section class="panel" id="p-editorial"><p class="lead"><a href="editorial.html">editorial 매뉴얼</a> · 표지 · 간지와 컴포넌트 77종, 그림 85칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/editorial-cover.jpg" alt="editorial의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/lab-SeaMap.jpg" alt="lab의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/lab-MapLabel.jpg" alt="lab의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/lab-Standee.jpg" alt="lab의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+<section class="panel" id="p-editorial"><p class="lead"><a href="editorial.html">editorial 매뉴얼</a> · 표지 · 간지와 컴포넌트 80종, 그림 88칸</p><div class="grid"><article class="k-layout"><img src="img/gallery/editorial-cover.jpg" alt="editorial의 cover" width="640" height="360" loading="lazy" decoding="async"><h2>cover</h2><p>표지 레이아웃</p><pre><code>---
 title: 프로젝트 평가 및 후속 분석 가이드
 author: 데이터 분석 과정 강사
 layout: cover
@@ -4205,7 +4871,34 @@ import yard from &#x27;./img/seoga/cover/yard.webp&#x27;
 &lt;div style=&quot;position:relative; width:380px; height:437px; margin:0 auto; overflow:hidden&quot;&gt;
 &lt;img :src=&quot;yard&quot; alt=&quot;눈 쌓인 마당의 눈사람&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:cover&quot;&gt;
 &lt;Moves :moves=&quot;[{ kind: &#x27;snow&#x27;, inside: &#x27;0 0, 380 0, 380 437, 0 437&#x27; }]&quot; /&gt;
-&lt;/div&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
+&lt;/div&gt;</code></pre></article><article class="k-flow"><img src="img/gallery/editorial-SeaMap.jpg" alt="editorial의 SeaMap" width="640" height="360" loading="lazy" decoding="async"><h2>SeaMap</h2><p>항해 지도 그림판. 조각으로 만든 장면을 클릭 단계마다 그림</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { trip } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;trip&quot; w=&quot;860&quot; /&gt;</code></pre></article><article class="k-media"><img src="img/gallery/editorial-MapLabel.jpg" alt="editorial의 MapLabel" width="640" height="360" loading="lazy" decoding="async"><h2>MapLabel</h2><p>항해 지도 그림 위의 글(단계 · 색 · 색 면)</p><pre><code>---
+clicks: 1
+---
+
+&lt;script setup&gt;
+import { plan } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;plan&quot; w=&quot;860&quot;&gt;
+&lt;MapLabel x=&quot;350&quot; y=&quot;346&quot; size=&quot;48&quot;&gt;떠나는 항구&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;930&quot; y=&quot;346&quot; size=&quot;48&quot; at=&quot;1&quot; tone=&quot;route&quot;&gt;닿을 섬&lt;/MapLabel&gt;
+&lt;MapLabel x=&quot;640&quot; y=&quot;140&quot; w=&quot;480&quot; size=&quot;40&quot; chip&gt;두 곳을 잇는 뱃길&lt;/MapLabel&gt;
+&lt;/SeaMap&gt;</code></pre></article><article class="k-media"><img src="img/gallery/editorial-Standee.jpg" alt="editorial의 Standee" width="640" height="360" loading="lazy" decoding="async"><h2>Standee</h2><p>서 있는 강사 캐릭터(쭈쌤 · 호쌤). 덱의 그림도 세움</p><pre><code>&lt;script setup&gt;
+import { pier } from &#x27;./art/gallery-scenes&#x27;
+&lt;/script&gt;
+
+&lt;SeaMap :scene=&quot;pier&quot; w=&quot;860&quot;&gt;
+&lt;Standee who=&quot;쭈쌤&quot; pose=&quot;guide&quot; x=&quot;500&quot; h=&quot;500&quot; /&gt;
+&lt;Standee who=&quot;호쌤&quot; pose=&quot;wave&quot; x=&quot;820&quot; h=&quot;500&quot; shadow /&gt;
+&lt;/SeaMap&gt;</code></pre></article></div><p class="parts">그림 없는 부품: SeriesBar(레이아웃이 그리는 상단 시리즈 바) · StepHead(레이아웃이 그리는 단계별 제목) · Spacer(남는 세로 공간을 채우는 빈 여백)</p></section>
 </main>
 </body>
 </html>
