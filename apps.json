@@ -33,6 +33,20 @@
       "image": "https://hossam.kr/assets/apps/hossam-analysis-studio.jpg"
     },
     {
+      "name": "Hossam Idea Studio",
+      "tagline": "대화로 만드는 개발요청서",
+      "status": "준비 중",
+      "pinned": true,
+      "summary": "Claude Code나 Codex와 대화하면서 한 줄 아이디어를 개발요청서로 만드는 macOS·Windows 앱으로, 답에 따라 다음 질문이 달라지고 답할 때마다 요구사항 명세와 UML 설계, 완료 기준이 함께 쌓입니다.",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "ai": "MCP",
+      "url": "https://hossam.kr/apps/hossam-idea-studio/",
+      "image": "https://hossam.kr/assets/apps/hossam-idea-studio.jpg"
+    },
+    {
       "name": "Hossam PDF Viewer",
       "tagline": "크롬 PDF 뷰어",
       "summary": "크롬에서 PDF를 읽고 붙임 메모, 강조, 글 상자, 펜 판서를 더하는 확장 프로그램으로, 메모와 판서는 PDF 표준 주석으로 파일 안에 저장되고 문서는 바깥 서버로 보내지 않으며, 크롬 웹 스토어에서 설치할 수 있음",
