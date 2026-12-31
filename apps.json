@@ -140,15 +140,16 @@
       "image": "https://hossam.kr/assets/apps/vsmdir.jpg"
     },
     {
-      "name": "Hossam Firewall",
+      "name": "말랑말랑 방화벽",
       "tagline": "막힌 포트 찾기와 방화벽 관리",
+      "mallang": true,
       "summary": "Claude Code 같은 AI가 JSON 명령으로 막힌 포트의 원인을 찾고 포트를 여닫을 수 있는(바꿀 때마다 사람이 관리자 인증), 맥과 윈도우의 방화벽을 한 화면에서 보고 관리하는 macOS·Windows 프로그램",
       "platforms": ["macOS", "Windows"],
       "ai": "명령줄",
       "released": "2026-12-24",
-      "updated": "2026-12-29",
-      "url": "https://hossam.kr/apps/hossam-firewall/",
-      "image": "https://hossam.kr/assets/apps/hossam-firewall.jpg"
+      "updated": "2026-12-31",
+      "url": "https://hossam.kr/apps/mallang-firewall/",
+      "image": "https://hossam.kr/assets/apps/mallang-firewall.jpg"
     },
     {
       "name": "Hossam App Manager",
@@ -203,15 +204,16 @@
       "image": "https://hossam.kr/assets/apps/hossam-notebook-theme.jpg"
     },
     {
-      "name": "Hossam Android Drive",
+      "name": "말랑말랑 Andrive",
       "tagline": "안드로이드 파일을 Finder에서",
+      "mallang": true,
       "summary": "안드로이드 휴대폰과 태블릿을 USB로 꽂으면 내장 저장 공간과 SD 카드의 파일을 맥 Finder에서 바로 넣고 가져오고 지우는 앱. 케이블이 빠져도 남은 파일을 이어서 보내며, 명령줄과 MCP로 AI도 다룸",
       "platforms": ["macOS"],
       "ai": "MCP",
       "released": "2026-12-26",
-      "updated": "2026-12-29",
-      "url": "https://hossam.kr/apps/hossam-android-drive/",
-      "image": "https://hossam.kr/assets/apps/hossam-android-drive.jpg"
+      "updated": "2026-12-31",
+      "url": "https://hossam.kr/apps/mallang-andrive/",
+      "image": "https://hossam.kr/assets/apps/mallang-andrive.jpg"
     },
     {
       "name": "운세글방",
