@@ -108,8 +108,8 @@ th, td { padding: 16px 20px 16px 0; border-bottom: 1px solid var(--rule); text-a
 thead th { color: var(--soft-ink); font-size: .9375rem; }
 tbody th { width: 40%; }
 
-.status .fine { margin-top: 12px; }
-.status { padding-bottom: var(--gap); }
+.editions .fine { margin-top: 20px; }
+.editions { padding-bottom: var(--gap); }
 
 .family { padding-block: 96px !important; background: var(--ink); color: #fff; }
 .family h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }

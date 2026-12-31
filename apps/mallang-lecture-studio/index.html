@@ -34,7 +34,6 @@
     <a href="#video">영상</a>
     <a href="#tools">수업 도구</a>
     <a href="#editions">PC판·Android판</a>
-    <a href="#status">확인 상태</a>
     <a href="manual.html">사용법</a>
   </nav>
 </header>
@@ -55,7 +54,7 @@
     </figure>
     <div class="notice">
       <p><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong> 공개 내려받기와 판매는 하지 않습니다. 이 앱을 만드는 방법과 소스 코드는 강의 교안에서 다룹니다. PDF 엔진 MuPDF 때문에 AGPL-3.0을 따르며, AGPL이 보장하는 권리는 제한하지 않습니다.</p>
-      <p><strong>설치 파일 준비 중</strong> 첫 배포 전입니다. 배포를 시작하면 강의에서 드립니다. 설치하는 방법은 <a href="manual.html#install">사용법의 준비물과 설치</a>에 미리 적어 두었습니다.</p>
+      <p><strong>설치 파일은 호쌤의 강의에서 드립니다.</strong> 설치하는 방법은 <a href="manual.html#install">사용법의 준비물과 설치</a>에 있습니다.</p>
     </div>
   </section>
 
@@ -95,7 +94,7 @@
           <button class="ml-btn" type="button" id="play">재생</button>
           <div class="line" aria-hidden="true"><i id="head"></i></div>
         </div>
-        <figcaption>시험용으로 직접 만든 교안을 macOS의 PC판이 MP4로 만든 결과입니다. 이 예시에는 음성을 넣지 않았습니다.</figcaption>
+        <figcaption>예시로 만든 교안을 macOS의 PC판이 MP4로 만든 결과입니다. 이 예시에는 음성을 넣지 않았습니다.</figcaption>
       </figure>
     </div>
   </section>
@@ -117,7 +116,7 @@
       <p><b>약 55만 토큰</b><span>30쪽 Slidev, 14분 강의<br>Claude Sonnet 5.6, 실제 기록</span></p>
       <p><b>0 토큰</b><span>음성, 자막, 영상 만들기<br>AI 대신 내 컴퓨터에서 처리</span></p>
     </div>
-    <p class="fine usage-note">14분 강의의 값은 103개 장면의 대본과 판서를 쓰고 앱의 검사에서 나온 곳을 고칠 때까지 잰 양입니다. 이 가운데 약 37만은 앞의 내용을 다시 읽는 값싼 토큰이고, 새로 읽고 쓰는 토큰은 약 18만입니다. 시험을 준비할 때 강의 주제를 빠뜨려 검사가 되풀이된 약 162만 토큰은 넣지 않았습니다.</p>
+    <p class="fine usage-note">14분 강의의 값은 103개 장면의 대본과 판서를 쓰고 앱의 검사에서 나온 곳을 고칠 때까지 잰 양입니다. 이 가운데 약 37만은 앞의 내용을 다시 읽는 값싼 토큰이고, 새로 읽고 쓰는 토큰은 약 18만입니다. 강의 주제를 빠뜨려 검사가 되풀이된 약 162만 토큰은 넣지 않았습니다.</p>
     <p class="fine usage-note">「약 1/10」은 준비된 교안으로 10분 안팎의 강의 한 편을 만들 때의 대략적인 추정치이며, 같은 조건에서 비교한 시험 결과가 아닙니다. 실제 기록에서 앱은 20쪽 PDF로 9분 강의를 만들며 약 27만 토큰을 썼고(Codex), Claude Code로 10분 영상을 직접 만든 작업은 화면 효과와 수정까지 약 3,600만 토큰을 썼습니다. 직접 만든 쪽은 대부분이 앞의 대화를 다시 읽는 값싼 토큰이고 일도 더 많았으므로, 간단한 작업까지 생각해 차이를 10배로 낮춰 잡았습니다. AI 모델, 교안, 고치는 횟수에 따라 달라집니다.</p>
   </section>
 
@@ -149,7 +148,7 @@
         <div><dt>대화로 맡기기</dt><dd>PC판 도구 줄의 「AI와 대화」를 누르면 컴퓨터에 설치한 Claude나 Codex가 열립니다. 그 대화에서 강의 영상 만들기를 부탁할 수 있고, 앱은 시작하기 전에 허락을 받습니다. 환경 설정에서 「강의 파일」을 켜야 합니다. AI와 함께 쓸 때는 Claude 데스크톱 환경을 권장합니다.</dd></div>
         <div><dt>대본이 되는 슬라이드 노트</dt><dd>Slidev 교안에 슬라이드 노트가 있으면 그 말을 그대로 대본으로 씁니다. 노트가 없는 쪽은 AI가 새로 씁니다.</dd></div>
         <div><dt>영상에서도 움직이는 슬라이드</dt><dd>Slidev의 클릭 단계, 코드 강조, 쪽 넘김 효과, 움직이는 배경이 만든 영상에도 담깁니다.</dd></div>
-        <div><dt>고를 수 있는 목소리</dt><dd>준비된 목소리, 내 목소리를 본뜬 음성, 직접 녹음 가운데 고릅니다. 앞의 두 음성은 컴퓨터 안에서 만듭니다.</dd></div>
+        <div><dt>고를 수 있는 목소리</dt><dd>준비된 목소리, 내 목소리를 본뜬 음성, 직접 녹음 가운데 고릅니다. 앞의 두 음성은 컴퓨터 안에서 만듭니다. Windows는 프로세서로 만들어 macOS보다 훨씬 느립니다.</dd></div>
         <div><dt>먼저 읽어 보는 대본</dt><dd>「대본 먼저 보기」를 켜면 대본을 다 쓴 뒤 기다립니다. 고쳐서 승인하면 음성과 영상으로 이어집니다.</dd></div>
         <div><dt>멈춰도 남는 작업</dt><dd>도중에 멈추거나 앱을 꺼도 끝난 단계는 남습니다. 「이어서 하기」를 누르면 그다음부터 만듭니다.</dd></div>
         <div><dt>필요한 것</dt><dd>PC판에서만 되며, Claude Code나 Codex를 따로 설치하고 로그인해야 합니다. 교안의 글과 그림이 그 AI의 회사로 보내지고, 그 AI의 사용 한도가 적용됩니다. AI가 쓴 내용이 맞는지는 선생님이 확인해야 합니다.</dd></div>
@@ -197,6 +196,7 @@
         <div><dt>글을 따라가는 판서</dt><dd>판서는 화면의 좌표가 아니라 글이나 그림을 가리킵니다. 형광펜, 밑줄, 동그라미, 네모, 화살표를 쓰고, 빈 자리에는 손글씨를 씁니다.</dd></div>
         <div><dt>만들기 전 검사</dt><dd>없는 쪽, 찾지 못한 글, 빠진 음성을 장면 이름과 함께 모두 알려 줍니다. 오류가 있으면 영상을 만들지 않습니다.</dd></div>
         <div><dt>화면 녹화가 아닌 그리기</dt><dd>영상을 한 장씩 그려서 만듭니다. 화면 기록 권한이 필요 없고, 만드는 동안 다른 일을 해도 영상에 나타나지 않습니다.</dd></div>
+        <div><dt>영상의 한계</dt><dd>Slidev가 아닌 교안의 움직이는 효과는 멈춘 모습으로 나옵니다. 움직이는 그림(gif)은 영상에서 빠르기가 다르거나 멈출 수 있습니다.</dd></div>
         <div><dt>AI의 직접 실행</dt><dd>이 컴퓨터의 AI를 연결하면 AI가 강의 파일의 검사, 재생, 영상 만들기까지 시킬 수 있습니다. 처음에는 꺼져 있고 설정에서 켭니다.</dd></div>
       </dl>
     </div>
@@ -221,7 +221,7 @@
       <article class="part">
         <figure>
           <a href="img/pen.webp"><img class="ml-shot" src="img/pen.webp" srcset="img/pen-900.webp 900w, img/pen.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="Android판에서 연 PDF 교안. 제목에 빨간 밑줄, 본문에 파란 형광펜, 그래프 제목에 동그라미가 그려져 있음"></a>
-          <figcaption>PDF에 판서한 Android판 화면(에뮬레이터)</figcaption>
+          <figcaption>PDF에 판서한 Android판 화면</figcaption>
         </figure>
         <div>
           <h3>펜 판서</h3>
@@ -243,7 +243,7 @@
     </div>
   </section>
 
-  <section id="editions">
+  <section class="editions" id="editions">
     <div class="wrap">
       <h2>PC판과 Android판</h2>
       <table>
@@ -264,25 +264,7 @@
           <tr><th scope="row">필요한 기기</th><td>Windows 11 이상(x64)<br>macOS 26 이상(Apple 실리콘)</td><td>Android 10 이상 태블릿<br>(64비트 arm64-v8a)</td></tr>
         </tbody>
       </table>
-    </div>
-  </section>
-
-  <section class="status" id="status">
-    <div class="wrap">
-      <h2>확인 상태</h2>
-      <p class="lead">첫 배포를 준비하는 0.1.0입니다. 확인하지 않은 것도 그대로 적었습니다.</p>
-      <p class="fine">2026년 12월 30일 기준입니다.</p>
-      <dl class="rows">
-        <div><dt>AI 강의 자동 생성</dt><dd>macOS에서 PDF, Slidev, md, ipynb 교안으로 영상까지 만들었습니다. 빌드한 Slidev가 아닌 html 교안과 Windows에서는 아직 확인하지 않았습니다.</dd></div>
-        <div><dt>직접 강의</dt><dd>macOS에서 시험용 소리와 펜 입력으로 녹화, 편집, 저장, 영상 만들기를 확인했습니다. 사람이 마이크에 대고 한 강의는 확인하지 않았습니다.</dd></div>
-        <div><dt>유튜브에 올리기</dt><dd>macOS에서 실제 유튜브에 비공개로 한 번 올렸습니다. 일부 공개와 공개, 이어 올리기, Windows에서 올리기는 확인하지 않았습니다.</dd></div>
-        <div><dt>강의 영상(macOS)</dt><dd>PDF, Slidev, html, md, ipynb 강의로 영상을 만들어 화면을 확인했습니다.</dd></div>
-        <div><dt>Windows</dt><dd>Windows 11 가상 컴퓨터에서 설치, PDF와 md 보기, 멈춤 문제, 영상 만들기, 완성본 승인을 확인했습니다. 실제 소리는 확인하지 않았습니다. <a href="manual.html#pc-win">Windows에서 다른 점</a>을 사용법에 모았습니다.</dd></div>
-        <div><dt>Android</dt><dd>에뮬레이터에서 PDF 판서와 저장, 문서 열기, 녹화 저장, 강의의 재생과 영상 만들기(PDF, 빌드한 Slidev, html, md, ipynb)를 확인했습니다. 실제 태블릿(갤럭시탭)에서는 문서 열기, 판서와 저장, 강의 재생과 영상 만들기를 해 보았습니다. S펜의 필압과 단추, 녹화와 강의의 실제 소리는 확인하지 않았습니다.</dd></div>
-        <div><dt>컴퓨터로 음성 만들기</dt><dd>macOS와 Windows에서 준비된 목소리로 만들어 강의까지 묶는 것을 확인했습니다. Windows는 프로세서로 만들어 macOS보다 훨씬 느립니다. Windows에서 내 목소리로 만들기는 확인하지 않았습니다.</dd></div>
-        <div><dt>PC판의 녹화와 방송</dt><dd>녹화는 macOS에서 시험용 화면과 소리로만 해 보았습니다. 실제 화면과 마이크의 녹화, 다른 기기로 보는 방송은 확인하지 않았습니다.</dd></div>
-        <div><dt>영상의 한계</dt><dd>Slidev가 아닌 교안의 움직이는 효과는 멈춘 모습으로 나옵니다. 움직이는 그림(gif)은 영상에서 빠르기가 다르거나 멈출 수 있습니다.</dd></div>
-      </dl>
+      <p class="fine"><a href="manual.html#pc-win">Windows에서 다른 점</a>은 사용법에 모았습니다.</p>
     </div>
   </section>
 
