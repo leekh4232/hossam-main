@@ -128,7 +128,7 @@
       "released": "2026-12-06",
       "updated": "2026-12-31",
       "url": "https://hossam.kr/apps/mallang-soriamp/",
-      "image": "https://hossam.kr/assets/apps/soriamp.jpg"
+      "image": "https://hossam.kr/assets/apps/mallang-soriamp.jpg"
     },
     {
       "name": "Hossam VSMdir",
@@ -153,14 +153,15 @@
       "image": "https://hossam.kr/assets/apps/mallang-firewall.jpg"
     },
     {
-      "name": "Hossam App Manager",
+      "name": "말랑말랑 앱 관리자",
       "tagline": "휴대용 앱 실행기",
+      "mallang": true,
       "summary": "Claude Code·Claude 데스크톱·Codex에 말하면 MCP로 등록된 앱을 찾아 열고 새 버전으로 업데이트해 주는, 휴대용 앱을 폴더째 들고 다니며 쓰는 Windows 프로그램",
       "platforms": ["Windows"],
       "ai": "MCP",
       "released": "2026-12-14",
-      "updated": "2026-12-26",
-      "url": "https://hossam.kr/apps/hossam-app-manager/",
+      "updated": "2026-12-31",
+      "url": "https://hossam.kr/apps/mallang-app-manager/",
       "image": "https://hossam.kr/assets/apps/hossam-app-manager.jpg"
     },
     {
