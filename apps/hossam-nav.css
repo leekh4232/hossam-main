@@ -34,7 +34,7 @@
 [data-app="hossam-notepdf"],
 [data-app="hossam-ipynb-theme"] { --nav-ink: var(--ink-2); --nav-line: var(--hair); }
 [data-app="hossam-android-drive"] { --nav-ink: var(--ink-2); --nav-line: var(--line); }
-[data-app="hossam-repo-sync"] { --nav-ink: var(--color-ink-2); --nav-line: var(--color-rule); }
+[data-app="mallang-repo-sync"] { --nav-ink: var(--color-ink-2); --nav-line: var(--color-rule); }
 [data-app="hossam-orcaboard"] { --nav-ink: var(--soft); --nav-line: var(--line); }
 [data-app="hossam-orcaboard"] > div { padding-inline: 24px; }
 [data-app="mallang-hwp-studio"] { --nav-bg: var(--desk); --nav-ink: var(--ink-2); --nav-line: var(--line); }
