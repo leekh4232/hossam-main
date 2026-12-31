@@ -11,18 +11,18 @@
   --soft-ink: #5b5a78;  /* 보조 글자 */
   --paper: #fff;        /* 문서, 표, 그래프가 놓이는 곳은 늘 흰색 */
   --rule: #e5e4ee;
-  --milk: #ffeef0;      /* 옅은 바탕, 고른 것 */
-  --hill: #ffd3da;
-  --jelly: #ff9fb2;     /* 젤리, 표시. 위에는 --ink 글자만 올린다 */
-  --deep: #b3365a;      /* 강조 글자, 링크 */
+  --milk: #eaf1ff;      /* 옅은 바탕, 고른 것 */
+  --hill: #c7dafd;
+  --jelly: #7fa8f8;     /* 젤리, 표시. 위에는 --ink 글자만 올린다 */
+  --deep: #2a4f9e;      /* 강조 글자, 링크 */
   --name: Jua, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --body: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 [data-mallang="idea"]     { --milk: #e9eeff; --hill: #c2d1ff; --jelly: #5f8bfa; --deep: #2145b0; }
 [data-mallang="hwp"]      { --milk: #e6f3ff; --hill: #c0e0ff; --jelly: #78bdf8; --deep: #1c5f9e; }
-[data-mallang="slidev"]   { --milk: #fff1e1; --hill: #ffd8b3; --jelly: #ffb072; --deep: #a34e0d; }
+[data-mallang="slidev"]   { --milk: #def6f9; --hill: #aee6ee; --jelly: #3fc1d2; --deep: #0b6272; }
 [data-mallang="lecture"]  { --milk: #e6f8f1; --hill: #bdebda; --jelly: #6fd8b5; --deep: #14735a; }
-[data-mallang="analysis"] { --milk: #f2ecff; --hill: #dacbff; --jelly: #b69af7; --deep: #5e3fb0; }
+[data-mallang="analysis"] { --milk: #e9f6e5; --hill: #c6e8bb; --jelly: #82ca72; --deep: #2d6824; }
 
 /* 프로그램 이름에만 둥근 글꼴을 쓴다. Jua는 굵기가 하나뿐이라 400으로 둔다 */
 .ml-name { font-family: var(--name); font-weight: 400; letter-spacing: 0; }
