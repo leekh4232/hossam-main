@@ -93,6 +93,9 @@ h2 + .lead { margin-top: 24px; }
 .took { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 56px; margin: 72px 0 20px; }
 .took dt { font-weight: 700; }
 
+.talk { margin-top: clamp(64px, 8vw, 112px); }
+.talk p { margin-top: 14px; color: var(--soft-ink); }
+.talk-pair { margin-top: 56px; }
 .rows { margin-top: 64px; border-bottom: 1px solid var(--rule); }
 .rows > div { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 4px 32px; padding-block: 20px; border-top: 1px solid var(--rule); }
 .rows dt { font-weight: 700; }

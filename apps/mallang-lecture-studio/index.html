@@ -144,9 +144,28 @@
         <div><dt>20쪽 PDF 교안</dt><dd><b>8분 43초</b> 만에 9분 7초짜리 강의 영상</dd></div>
       </dl>
       <p class="fine">Mac Studio(M2 Ultra)에서 한 번씩 잰 시간입니다. 교안과 컴퓨터, 고른 AI에 따라 달라지고, 준비된 목소리를 처음 쓸 때는 음성 모델(5.1GB)을 받는 시간이 더 걸립니다.</p>
+      <div class="part flip talk">
+        <div>
+          <h3>채팅 옆 기획 화면</h3>
+          <p>AI가 제목, 내용, 시간, 실습을 하나씩 묻고, 정한 대로 교안과 대본을 씁니다. 첫 편의 교안과 대본을 보고 승인하면 음성과 영상으로 이어집니다. <a href="manual.html#pc-plan">따라 하기</a></p>
+        </div>
+        <figure>
+          <a href="img/plan-ask.webp"><img class="ml-shot" src="img/plan-ask.webp" srcset="img/plan-ask-900.webp 900w, img/plan-ask.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="기획 화면의 질문. 실습 코드를 함께 만들지 묻는 보기 세 가지에 장점과 단점이 있고, 오른쪽에 지금까지 정한 제목, 시간, 대상이 보임"></a>
+          <figcaption>보기에서 고르거나 직접 적는 질문 화면</figcaption>
+        </figure>
+      </div>
+      <div class="pair talk-pair">
+        <figure>
+          <a href="img/plan-ready.webp"><img class="ml-shot" src="img/plan-ready.webp" srcset="img/plan-ready-900.webp 900w, img/plan-ready.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="만들기 전의 확인 화면. 대본을 완성할 AI와 목소리를 고르는 칸, 확인할 것의 목록, 확정하고 만들기 단추가 있음"></a>
+          <figcaption>AI와 목소리를 고르고 확정하는 화면</figcaption>
+        </figure>
+        <figure>
+          <a href="img/plan-review.webp"><img class="ml-shot" src="img/plan-review.webp" srcset="img/plan-review-900.webp 900w, img/plan-review.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="첫 편의 확인 화면. 「변수란 무엇인가」 슬라이드 아래에 대본이 있고, 승인하고 이어서 만들기 단추가 있음"></a>
+          <figcaption>첫 편의 교안과 대본을 읽고 승인하는 화면</figcaption>
+        </figure>
+      </div>
       <dl class="rows">
         <div><dt>대화로 맡기기</dt><dd>교안이 없어도 됩니다. PC판 도구 줄의 「AI와 대화」로 Claude나 Codex를 연결하고, 새 대화에서 <code>/말랑-강의 파이썬 변수 강의 영상 만들어 줘</code>처럼 부탁합니다. Codex에서는 / 대신 $를 씁니다. AI와 함께 쓸 때는 Claude 데스크톱 환경을 권장합니다. Claude 데스크톱에서는 「Code」 탭에서 새 대화를 엽니다.</dd></div>
-        <div><dt>채팅 옆 기획 화면</dt><dd>AI가 제목, 내용, 시간, 실습을 하나씩 묻고, 정한 대로 교안과 대본을 씁니다. 첫 편의 교안과 대본을 보고 승인하면 음성과 영상으로 이어집니다. <a href="manual.html#pc-plan">따라 하기</a></dd></div>
         <div><dt>대본이 되는 슬라이드 노트</dt><dd>Slidev 교안에 슬라이드 노트가 있으면 그 말을 그대로 대본으로 씁니다. 노트가 없는 쪽은 AI가 새로 씁니다.</dd></div>
         <div><dt>영상에서도 움직이는 슬라이드</dt><dd>Slidev의 클릭 단계, 코드 강조, 쪽 넘김 효과, 움직이는 배경이 만든 영상에도 담깁니다.</dd></div>
         <div><dt>고를 수 있는 목소리</dt><dd>준비된 목소리, 내 목소리를 본뜬 음성, 직접 녹음 가운데 고릅니다. 앞의 두 음성은 컴퓨터 안에서 만듭니다. Windows는 프로세서로 만들어 macOS보다 훨씬 느립니다.</dd></div>
@@ -189,8 +208,8 @@
         <p class="fine">PDF, 빌드한 Slidev, html, md, ipynb 강의가 두 판에서 모두 됩니다. Slidev md 강의는 PC판에서만 됩니다.</p>
       </div>
       <figure>
-        <a href="img/play.webp"><img class="ml-shot" src="img/play.webp" srcset="img/play-900.webp 900w, img/play.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1035" loading="lazy" alt="강의 파일을 연 PC판 화면. 막대그래프 옆 「편차의 합 = 0」에 빨간 동그라미가 그려져 있고, 아래에 자막과 재생 단추, 장면 고르기, 「영상 만들기」 단추가 있음"></a>
-        <figcaption>강의 파일을 재생하는 PC판 화면</figcaption>
+        <a href="img/play.webp"><img class="ml-shot" src="img/play.webp" srcset="img/play-900.webp 900w, img/play.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1035" loading="lazy" alt="강의 파일을 연 PC판 화면. 막대그래프 옆 「합계 10 ÷ 5명」에 형광펜, 「평균 2만 원」에 빨간 동그라미가 그려져 있고, 아래에 자막과 재생 단추, 장면 고르기, 「영상 만들기」 단추가 있음"></a>
+        <figcaption>강의 파일을 재생하는 PC판 화면. 말에 맞춰 그려진 형광펜과 동그라미</figcaption>
       </figure>
       </div>
       <dl class="rows">
@@ -221,7 +240,7 @@
 
       <article class="part">
         <figure>
-          <a href="img/pen.webp"><img class="ml-shot" src="img/pen.webp" srcset="img/pen-900.webp 900w, img/pen.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="Android판에서 연 PDF 교안. 제목에 빨간 밑줄, 본문에 파란 형광펜, 그래프 제목에 동그라미가 그려져 있음"></a>
+          <a href="img/pen.webp"><img class="ml-shot" src="img/pen.webp" srcset="img/pen-900.webp 900w, img/pen.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="Android판에서 연 PDF 교안. 제목에 빨간 밑줄, 부제에 노란 형광펜, 글머리 세 줄에 파란 네모가 있고, 오른쪽에 메모와 「오늘 배울 세 가지」라는 글이 있음"></a>
           <figcaption>PDF에 판서한 Android판 화면</figcaption>
         </figure>
         <div>
