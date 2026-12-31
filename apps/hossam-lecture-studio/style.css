@@ -46,6 +46,8 @@ figcaption { margin-top: 12px; }
 .intro h1 { font-size: clamp(2.125rem, 3.35vw, 3.125rem); }
 .words { grid-area: words; align-self: end; }
 .words .lead { margin-top: 20px; }
+.policy { max-width: 44rem; margin-top: 20px; padding: 16px 20px; background: var(--ink); color: var(--white); line-height: 1.6; }
+.policy strong { display: block; color: var(--marker); }
 .shot { grid-area: shot; }
 .shot figcaption { color: var(--field-soft); }
 .soon { grid-area: soon; color: var(--field-soft); font-size: 1rem; }
