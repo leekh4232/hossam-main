@@ -67,9 +67,7 @@ const { make, picture, load, choose, fold, listApps } = (() => {
     if (x === y) return byName(a, b);
     return x < y ? 1 : -1;
   };
-  // pinned인 앱은 어느 정렬에서나 맨 앞에 두고, 그 안에서는 apps.json에 적은 순서를 지킨다(0이면 순서가 그대로 남는다).
-  const pinnedFirst = order => (a, b) => !!b.pinned - !!a.pinned || (a.pinned ? 0 : order(a, b));
-  const orders = { updated: pinnedFirst(byDate("updated")), released: pinnedFirst(byDate("released")), name: pinnedFirst(byName) };
+  const orders = { updated: byDate("updated"), released: byDate("released"), name: byName };
 
   // 하나만 눌린 상태로 두는 단추 묶음을 보이고, 누르면 그 단추의 값으로 pick을 부른다.
   const choose = (bar, pick) => {
@@ -114,23 +112,26 @@ const { make, picture, load, choose, fold, listApps } = (() => {
     link.href = app.url;
     return make("li", link);
   };
-  // section의 .cards를 file의 앱 카드로 채운다. keep으로 보일 앱을 고르고, 다 그리면 앱 수로 drawn을 부른다.
-  const listApps = (section, file, { heading, keep = () => true, drawn }) => {
-    const grid = section.querySelector(".cards"), sort = section.querySelector(".sort");
+  // file의 앱 가운데 studio인 앱은 적은 순서대로 studio 칸에, 나머지는 section의 .others 칸에 정렬해 채운다.
+  // keep으로 보일 앱을 고르고, 다 그리면 전체 앱 수와 나머지 앱 수로 drawn을 부른다.
+  const listApps = (section, file, { studio, heading, keep = () => true, drawn }) => {
+    const grid = section.querySelector(".others"), sort = section.querySelector(".sort");
     let cards = [], order = orders.updated;
 
     // 카드는 한 번만 만들고 자리만 옮긴다. 다시 만들면 받아 둔 그림이 깜박인다.
     const show = () => grid.append(...cards.sort((a, b) => order(a.app, b.app)).map(({ item }) => item));
     const draw = ({ apps }) => {
-      cards = apps.filter(app => https(app.url) && keep(app)).map(app => ({ app, item: appCard(app, heading) }));
-      if (!cards.length) throw new Error("apps.json에 보일 앱이 없음");
+      const shown = apps.filter(app => https(app.url) && keep(app)).map(app => ({ app, item: appCard(app, heading) }));
+      if (!shown.length) throw new Error("apps.json에 보일 앱이 없음");
+      cards = shown.filter(({ app }) => !app.studio);
+      studio.append(...shown.filter(({ app }) => app.studio).map(({ item }) => item));
       show();
-      drawn(cards.length);
+      drawn(shown.length, cards.length);
     };
     const fail = () => {
       sort.hidden = true;
       // 자바스크립트가 꺼졌을 때와 같은 안내를 쓴다.
-      grid.outerHTML = section.querySelector("noscript").textContent;
+      [studio, grid].forEach(list => { list.outerHTML = list.parentElement.querySelector("noscript").textContent; });
     };
 
     choose(sort, key => {
