@@ -155,7 +155,7 @@
       "summary": "VS Code에서 마크다운 파일을 우클릭해 Slidev 슬라이드로 바로 열고 HTML·PDF·PPTX로 내보내며, 같은 Wi-Fi의 태블릿으로 함께 넘겨 보는 발표까지 하는 확장",
       "platforms": ["VS Code"],
       "released": "2026-10-22",
-      "updated": "2026-12-26",
+      "updated": "2026-12-31",
       "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev.jpg"
     },
