@@ -4,7 +4,7 @@
       "name": "Hossam Lecture Studio",
       "tagline": "교안을 강의 영상으로",
       "pinned": true,
-      "summary": "Claude Code나 Codex와 대화하면서 교안을 대본·음성·판서가 담긴 강의로 만들고 자막과 함께 MP4 영상으로 내보내는 macOS·Windows·Android 앱으로, 교안 보기와 펜 판서, 화면 녹화도 할 수 있습니다(AI와 대화는 PC판만, Android판의 강의 영상은 PDF만).",
+      "summary": "Claude Code나 Codex와 대화하면서 교안을 대본·음성·판서가 담긴 강의로 만들고 자막과 함께 MP4 영상으로 내보내는 macOS·Windows·Android 앱으로, 교안 보기와 펜 판서, 화면 녹화도 할 수 있습니다(AI 대화는 PC판만, Android판의 강의 영상은 PDF만).",
       "platforms": ["macOS", "Windows", "Android"],
       "ai": "MCP(PC판)",
       "url": "https://hossam.kr/apps/hossam-lecture-studio/",
