@@ -152,7 +152,7 @@
     {
       "name": "Hossam Open with Slidev for VSCode",
       "tagline": "마크다운 슬라이드",
-      "summary": "VS Code에서 마크다운 파일을 우클릭해 Slidev 슬라이드로 바로 열고 HTML·PDF·PPTX로 내보내며, 같은 Wi-Fi의 태블릿으로 함께 넘겨 보는 발표까지 하는 확장. AI로 만들 때는 Hossam Open with Slidev for AI를 따로 설치함",
+      "summary": "VS Code에서 마크다운 파일을 우클릭해 Slidev 슬라이드로 바로 열고 HTML·PDF·PPTX로 내보내며, 같은 Wi-Fi의 태블릿으로 함께 넘겨 보는 발표까지 하는 확장",
       "platforms": ["VS Code"],
       "released": "2026-10-22",
       "updated": "2026-12-26",
@@ -162,7 +162,7 @@
     {
       "name": "Hossam Open with Slidev for AI",
       "tagline": "AI 앱에서 쓰는 슬라이드",
-      "summary": "Claude·ChatGPT 데스크톱 앱, Claude Code, Codex에서 말로 시키면 마크다운 슬라이드를 Slidev로 띄우고 HTML·PDF·PPTX로 내보내는 플러그인으로, VS Code나 Node.js 없이 명령 한 줄로 설치함(Windows는 등록 미확인)",
+      "summary": "Claude·ChatGPT 데스크톱 앱, Claude Code, Codex에서 말로 시키면 마크다운 슬라이드를 Slidev로 띄우고 HTML·PDF·PPTX로 내보내는 플러그인으로, 대화형 도구 Hossam Slidev Studio로 개편 중이라 지금은 새로 설치할 수 없음",
       "platforms": ["macOS", "Windows"],
       "ai": "플러그인",
       "released": "2026-12-23",
