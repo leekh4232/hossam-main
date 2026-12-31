@@ -15,8 +15,8 @@
       "tagline": "한글 문서 AI 편집",
       "status": "준비 중",
       "pinned": true,
-      "summary": "Claude Code나 Codex가 한글 문서(HWP·HWPX)를 만들고 고치는 과정을 화면에서 지켜보는 macOS 앱으로, 공개 양식을 찾아 채우거나 내 양식을 등록하고 AI가 쓴 글을 점검할 수 있으며, 원본 파일은 「원본에 반영」을 누를 때만 바뀜",
-      "platforms": ["macOS"],
+      "summary": "Claude Code나 Codex가 한글 문서(HWP·HWPX)를 만들고 고치는 과정을 화면에서 지켜보는 macOS·Windows 앱으로, 공개 양식을 찾아 채우거나 내 양식을 등록하고 AI가 쓴 글을 점검할 수 있으며, 원본 파일은 「원본에 반영」을 누를 때만 바뀜",
+      "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "url": "https://hossam.kr/apps/hossam-hwp-studio/",
       "image": "https://hossam.kr/assets/apps/hossam-hwp-studio.jpg"
