@@ -1,180 +1,246 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-mallang="analysis">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>말랑말랑 Analysis 스튜디오 | 묻고 답하는 데이터 분석</title>
-<meta name="description" content="Claude나 ChatGPT와 묻고 답하며, 내가 만든 helpers 라이브러리로 데이터를 분석하는 플러그인입니다. 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.">
+<meta name="description" content="Claude나 Codex와 묻고 답하며, 수업에서 만든 내 helpers 라이브러리로 데이터를 분석하는 Mac·Windows 프로그램입니다. 이광호 강사의 수강생과 수료생에게 무료로 드립니다.">
 <link rel="canonical" href="https://hossam.kr/apps/mallang-analysis-studio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://hossam.kr/apps/mallang-analysis-studio/">
 <meta property="og:title" content="말랑말랑 Analysis 스튜디오">
-<meta property="og:description" content="AI와 묻고 답하며, 내가 만든 helpers 라이브러리로 데이터를 분석합니다. 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.">
-<meta property="og:image" content="https://hossam.kr/apps/mallang-analysis-studio/img/main.jpg">
+<meta property="og:description" content="AI와 묻고 답하며, 수업에서 만든 내 helpers로 데이터를 분석합니다. 이광호 강사의 수강생과 수료생에게 무료로 드립니다.">
+<meta property="og:image" content="https://hossam.kr/apps/mallang-analysis-studio/img/og.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="840">
-<meta property="og:image:alt" content="묻고 답하는 데이터 분석이라는 제목과, 유난히 큰 유동인구를 어떻게 할지 묻는 말랑말랑 Analysis 스튜디오의 질문">
+<meta property="og:image:alt" content="매출을 설명하는 데 어떤 열을 쓸지 묻고, 열마다 권장하는 까닭을 보여 주는 말랑말랑 Analysis 스튜디오">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#123c31">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="../mallang/mallang.css">
+<link rel="stylesheet" href="site.css?v=2">
 <link rel="stylesheet" href="../hossam-nav.css">
-<script src="site.js" defer></script>
+<script src="site.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <nav class="hossam-nav" data-app="mallang-analysis-studio" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
 <header class="top"><div class="wrap">
-  <a class="brand" href="./">말랑말랑 Analysis 스튜디오</a>
-  <nav aria-label="주요 메뉴"><a href="#talk">분석 대화</a><a href="#helpers">helpers</a><a href="#install">설치</a></nav>
+  <a class="brand ml-name" href="./">말랑말랑 Analysis 스튜디오</a>
+  <nav aria-label="주요 메뉴"><a href="#start">시작</a><a href="#talk">사용법</a><a href="#install">설치</a><a href="#help">도움말</a></nav>
 </div></header>
 
 <main id="main">
-<section class="hero">
-  <div class="wrap">
-    <div class="intro">
-      <h1>묻고 답하는<br>데이터 분석</h1>
-      <p class="lead">Claude나 ChatGPT가 결과를 보여 주고, 방향이 갈리는 곳마다 묻습니다. 답하면 내가 만든 helpers로 다음 분석을 이어 갑니다.</p>
-      <p class="policy"><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong> <span>본인만 쓸 수 있으며 재배포를 금지합니다. 공개 내려받기와 판매는 하지 않습니다.</span></p>
+<section class="wrap hero">
+  <div class="words">
+    <h1 class="ml-title">묻고 답하는<br>데이터 분석</h1>
+    <div>
+      <p class="lead">Claude나 Codex가 결과를 보여 주고, 방향이 갈리는 곳마다 묻습니다. 답하면 수업에서 만든 내 helpers로 다음 분석을 이어 갑니다.</p>
+      <p class="go"><a class="ml-btn" href="#start">시작하는 방법</a><a class="ml-btn quiet" href="#install">설치 안내</a></p>
     </div>
-    <div class="scene">
-      <p class="say">카페 매출에 무엇이 얼마나 영향을 주는지 알고 싶어. 이 파일을 분석해 줘.</p>
-      <div class="sheet">
-        <div class="found">
-          <img src="img/box.webp" width="780" height="385" alt="유동인구의 상자그림. 1,077명과 982명인 날이 상자와 수염 위로 떨어져 있음">
-          <p>유동인구 1,077명과 982명인 날이 나머지와 떨어져 있습니다.</p>
-        </div>
-        <fieldset>
-          <legend>유난히 큰 유동인구를 어떻게 할까요?</legend>
-          <label><input type="radio" name="outlier" checked><b>경계값으로 바꾸기 <em>권장</em></b><span>행을 지우지 않고 지나치게 큰 영향만 줄입니다. 실제로 붐빈 날이었다면 그 정보가 줄어듭니다.</span></label>
-          <label><input type="radio" name="outlier"><b>그대로 두기</b><span>자료를 고치지 않습니다. 몇 날의 값이 회귀식을 끌어당길 수 있습니다.</span></label>
-          <label><input type="radio" name="outlier"><b>이상치가 있는 행 지우기</b><span>튀는 값의 영향이 없어집니다. 그날의 다른 정보까지 잃습니다.</span></label>
-        </fieldset>
+  </div>
+  <figure class="scene">
+    <div class="ml-jelly"></div>
+    <a class="zoom" href="img/columns.webp" data-from="0.18"><img class="ml-shot" src="img/columns.webp" width="1920" height="1350" fetchpriority="high" alt="매출을 설명하는 데 어떤 열을 쓸지 묻는 화면. 근거 결과와 권장 답 아래에 유동인구, 광고비, 평균기온, 강수량, 상권, 요일을 고르는 칸이 있고, 이 답으로 진행 단추와 대시보드, 보고서, 노트북을 만드는 단추, AI에게 물어보는 칸이 있음"><span class="hint">크게 보기</span></a>
+    <figcaption>앱의 실제 화면입니다. 이 페이지의 분석은 시연용 예시이며, 카페 매출은 가상의 데이터입니다.</figcaption>
+  </figure>
+</section>
+
+<section class="start" id="start">
+  <div class="wrap">
+    <h2 class="ml-title">명령어 뒤에<br>파일과 궁금한 것</h2>
+    <p class="sub">Claude나 Codex의 새 대화에 아래처럼 적으면 앱 안의 브라우저에 시작 화면이 열립니다. 파일 경로는 내 파일의 것으로 바꿔 주세요. <strong>Claude 데스크톱의 「Code」 탭에서 쓰시기를 권장합니다.</strong></p>
+    <dl class="commands">
+      <div><dt>Claude</dt><dd><b>/말랑-분석</b> /Users/me/data/성적.xlsx 에서 공부 시간이 점수에 영향을 주는지 알고 싶어</dd><button class="copy" type="button" aria-label="Claude 명령어 복사" hidden>복사</button></div>
+      <div><dt>Codex<br>(ChatGPT 앱 포함)</dt><dd><b>$말랑-분석</b> /Users/me/data/성적.xlsx 에서 공부 시간이 점수에 영향을 주는지 알고 싶어</dd><button class="copy" type="button" aria-label="Codex 명령어 복사" hidden>복사</button></div>
+    </dl>
+    <p class="note">「성적.xlsx를 분석해 줘」라고 그냥 말해도 되지만, AI가 다른 방법으로 분석할 때가 있습니다. 확실한 방법은 명령어입니다.</p>
+  </div>
+</section>
+
+<section class="wrap helpers" id="helpers">
+  <h2 class="ml-title">수업에서 만든<br>내 helpers 그대로</h2>
+  <ul class="says" aria-label="helpers에 없는 함수가 필요할 때의 선택지">
+    <li>직접 구현한 뒤 이어 하기</li>
+    <li>외부 라이브러리로 대신하기</li>
+    <li>건너뛰기</li>
+  </ul>
+  <p class="sub">그래프, 검정, 전처리, 모형은 내가 만든 helpers의 함수로 실행합니다. <strong>필요한 함수가 내 helpers에 없으면 마음대로 대신하지 않고, 세 가지 가운데 어떻게 할지 묻습니다.</strong></p>
+</section>
+
+<section class="wrap revise" id="talk">
+  <h2 class="ml-title">품질 점검부터<br>결론까지 한 질문씩</h2>
+  <p class="sub">품질 점검, 탐색, 전처리, 모형 적합, 평가, 해석의 순서로 나아갑니다. 결과를 먼저 보고, 질문에 답하면 다음 분석이 바로 실행됩니다.</p>
+  <div class="steps">
+    <div class="step">
+      <div><h3>펼쳐 보는 근거</h3><p>질문의 바탕이 된 표와 그림을 해석과 함께 봅니다. 읽는 법과 가정, 실행한 코드는 결과마다 펼쳐 볼 수 있습니다.</p></div>
+      <a class="zoom" href="img/evidence.webp" data-from="0.18"><img class="ml-shot" src="img/evidence.webp" width="1280" height="860" loading="lazy" alt="유난히 크거나 작은 값을 확인한 결과. 유동인구, 광고비, 평균기온, 강수량의 상자그림과 유동인구가 큰 다섯 날의 표가 있고, 아래에 읽는 법과 가정, 코드 보기가 있음"><span class="hint">크게 보기</span></a>
+    </div>
+    <div class="step">
+      <div><h3>까닭이 있는 권장 답</h3><p>방법마다 장점과 단점을 적고, 근거가 약한 점도 밝힙니다. 다른 방법을 고르거나 직접 적어도 됩니다.</p></div>
+      <a class="zoom" href="img/outliers.webp" data-from="0.18"><img class="ml-shot" src="img/outliers.webp" width="1920" height="1350" loading="lazy" alt="유난히 큰 유동인구를 어떻게 할지 묻는 화면. 권장하는 까닭과 근거가 약한 점이 있고, 경계값으로 바꾸기, 그대로 두기, 이상치가 있는 행 지우기, 직접 입력 가운데 고름"><span class="hint">크게 보기</span></a>
+    </div>
+  </div>
+  <div class="apply">
+    <a class="zoom" href="img/answers.webp" data-from="0.18"><img class="ml-shot" src="img/answers.webp" width="1280" height="860" loading="lazy" alt="카페 일매출 분석의 첫 부분. 분석 질문 아래에 앞서 고른 답 세 개가 있고 답마다 답 바꾸기가, 결과에는 결과 보기와 코드 보기가 있음"><span class="hint">크게 보기</span></a>
+    <div><h3>언제든 고치는 앞의 답</h3><p>「답 바꾸기」로 앞의 답을 다시 고르면 뒤의 분석을 다시 실행합니다. 근거가 달라진 답만 다시 묻습니다.</p></div>
+  </div>
+  <dl class="points">
+    <div><dt>코드 수정</dt><dd>「코드 보기」의 「수정」에서 고쳐 다시 실행</dd></div>
+    <div><dt>되돌리기</dt><dd>다시 실행하다 멈추면 고치기 전으로 복원</dd></div>
+    <div><dt>물어보기</dt><dd>분석을 멈추지 않고 화면 아래에서 자유롭게 질문</dd></div>
+    <div><dt>이어 하기</dt><dd>「지난 카페 매출 분석을 이어서 하자」로 다시 시작</dd></div>
+  </dl>
+</section>
+
+<section class="wrap revise" id="kinds">
+  <h2 class="ml-title">자료에 맞게 고르는<br>분석의 종류</h2>
+  <p class="sub">첫 질문에서 종류를 고르면 뒤의 질문도 그에 맞게 달라집니다. 통계 분석과 머신러닝 가운데 무엇으로 진행할지도 고릅니다.</p>
+  <dl class="points">
+    <div><dt>예측</dt><dd>매출이나 점수처럼 이어지는 숫자</dd></div>
+    <div><dt>분류</dt><dd>합격과 불합격, 세 가지 이상의 값</dd></div>
+    <div><dt>군집</dt><dd>비슷한 것끼리 묶은 무리</dd></div>
+    <div><dt>시계열</dt><dd>한 시점에 한 행씩 쌓인 자료</dd></div>
+    <div><dt>모형 없음</dt><dd>차이와 관계만 확인</dd></div>
+  </dl>
+  <div class="pair">
+    <figure><a class="zoom" href="img/clusters.webp" data-from="0.18"><img class="ml-shot" src="img/clusters.webp" width="1920" height="1575" loading="lazy" alt="손님을 일곱 무리로 나눈 군집 결과. 변환 전과 후의 값, 무리마다 색이 다른 산점도, 무리의 평균 표가 있음"><span class="hint">크게 보기</span></a><figcaption>손님을 일곱 무리로 나눈 군집</figcaption></figure>
+    <figure><a class="zoom" href="img/forecast.webp" data-from="0.18"><img class="ml-shot" src="img/forecast.webp" width="1920" height="1500" loading="lazy" alt="판매량의 12시점 예측. 2018년부터의 관측값과 예측값, 95% 예측구간을 그린 그래프와 달마다의 예측 표가 있음"><span class="hint">크게 보기</span></a><figcaption>다음 12달의 판매량을 내다본 시계열</figcaption></figure>
+  </div>
+  <p class="note after">값이 세 가지 이상인 분류에서는 통계 분석을 고를 수 없습니다.</p>
+</section>
+
+<section class="results" id="results">
+  <div class="wrap">
+    <h2 class="ml-title">보여 주고 이어 쓰는<br>분석 결과물</h2>
+    <p class="sub">화면의 단추로 만들어 분석 폴더에 저장합니다. 보고서와 대시보드는 HTML 파일이라 인터넷 없이 열리고, 만든 결과물은 자유롭게 쓰고 공개할 수 있습니다.</p>
+    <div class="steps">
+      <div class="step">
+        <div><h3>대시보드</h3><p>결론과 핵심 수치, 그래프를 한 화면에 모읍니다. 구성안을 먼저 보고 만들며, 필터를 누르면 제목과 수치도 그 항목의 값으로 바뀝니다.</p></div>
+        <a class="zoom" href="img/dashboard-filter.webp" data-from="0"><img class="ml-shot" src="img/dashboard-filter.webp" width="1920" height="1350" loading="lazy" alt="대학가 매출은 작년보다 2.6% 줄었습니다라는 제목의 대시보드. 위쪽에 상권 필터와 요약, 상세, 어두운 화면, 인쇄·PDF 단추가 있고, 아래에 핵심 수치 네 개와 상권별 막대가 있음"><span class="hint">크게 보기</span></a>
+      </div>
+      <div class="step">
+        <div><h3>보고서</h3><p>분석 질문과 요약, 고른 답과 까닭, 결과와 한계를 글로 모읍니다. AI가 쓴 요약과 한계는 확인하고 고쳐서 다시 만듭니다.</p></div>
+        <a class="zoom" href="img/report.webp" data-from="0.18"><img class="ml-shot" src="img/report.webp" width="1920" height="1350" loading="lazy" alt="카페의 하루 매출은 유동인구와 함께 움직임이라는 제목의 보고서. 분석 질문, 요약, 데이터 설명이 차례로 있음"><span class="hint">크게 보기</span></a>
+      </div>
+      <div class="step">
+        <div><h3>노트북</h3><p>분석한 코드와 해석을 Jupyter 노트북으로 내보냅니다. VSCode나 Jupyter에서 위에서부터 실행하면 결과가 다시 나옵니다.</p></div>
+        <a class="zoom" href="img/files.webp" data-from="0.18"><img class="ml-shot" src="img/files.webp" width="1920" height="1500" loading="lazy" alt="분석을 마친 화면. 저장한 보고서와 노트북의 위치, 열기와 고친 글로 HTML 다시 만들기 단추, 대시보드와 보고서, 노트북을 만드는 단추가 있음"><span class="hint">크게 보기</span></a>
       </div>
     </div>
-  </div>
-</section>
-<p class="caption wrap">앱의 질문 하나를 간추려 옮겼습니다. 답을 바꿔 눌러 보세요. 카페 매출은 가상의 데이터입니다.</p>
-
-<section class="wrap" id="talk">
-  <h2>카페 매출 분석의 네 장면</h2>
-  <p class="sub">품질 점검부터 결론까지 질문 18개에 답한 분석에서 골랐습니다.</p>
-  <div class="switch" id="switch" hidden>
-    <button type="button" aria-controls="s-predictors" aria-pressed="true">쓸 열 고르기</button>
-    <button type="button" aria-controls="s-outliers" aria-pressed="false">이상치 다루기</button>
-    <button type="button" aria-controls="s-assumptions" aria-pressed="false">가정 검정 읽기</button>
-    <button type="button" aria-controls="s-conclusion" aria-pressed="false">결론 쓰기</button>
-  </div>
-  <article class="step" id="s-predictors">
-    <h3>쓸 열 고르기</h3>
-    <p>그림과 표를 먼저 보고, 매출을 설명할 열을 고릅니다. 열마다 고를 만한 까닭이 수치로 적혀 있습니다.</p>
-    <div class="shots">
-      <picture><source media="(max-width: 760px)" srcset="img/predictors-mobile.webp" width="780" height="2544"><img src="img/predictors-result.webp" width="1646" height="1346" alt="상권과 요일에 따른 매출의 상자그림과 평균 표. 역세권, 대학가, 주택가 순서로 매출이 높음"></picture>
-      <img class="wide" src="img/predictors-question.webp" width="1646" height="1202" alt="매출을 설명하는 데 어떤 열을 쓸지 묻는 질문. 유동인구, 광고비, 평균기온, 강수량, 상권, 요일이 권장으로 골라져 있음">
-    </div>
-  </article>
-  <article class="step" id="s-outliers">
-    <h3>이상치 다루기</h3>
-    <p>권장 답에는 까닭과 함께 근거가 약한 점도 적습니다. 다른 방법을 고르거나 직접 적어도 됩니다.</p>
-    <div class="shots">
-      <picture><source media="(max-width: 760px)" srcset="img/outliers-mobile.webp" width="780" height="2682"><img src="img/outliers-result.webp" width="1646" height="1673" loading="lazy" alt="네 열의 상자그림과 유동인구가 큰 다섯 날의 표"></picture>
-      <img class="wide" src="img/outliers-question.webp" width="1646" height="1986" loading="lazy" alt="유난히 큰 유동인구를 경계값으로 바꿀지, 그대로 둘지, 행을 지울지 묻는 질문과 방법마다의 장단점">
-    </div>
-  </article>
-  <article class="step" id="s-assumptions">
-    <h3>가정 검정 읽기</h3>
-    <p>검정에서 어긋난 가정이 나오면 그냥 넘어가지 않고, 결과에 어떻게 반영할지 묻습니다.</p>
-    <div class="shots">
-      <picture><source media="(max-width: 760px)" srcset="img/assumptions-mobile.webp" width="780" height="2998"><img src="img/assumptions-result.webp" width="1555" height="1320" loading="lazy" alt="잔차 그림과 등분산성, 독립성 검정의 결과 표"></picture>
-      <img class="wide" src="img/assumptions-question.webp" width="1646" height="1879" loading="lazy" alt="회귀 가정의 검정 결과를 어떻게 반영할지 묻는 질문. 등분산 위배에 강건한 표준오차 쓰기를 권장함">
-    </div>
-  </article>
-  <article class="step" id="s-conclusion">
-    <h3>결론 쓰기</h3>
-    <p>앞에서 확인한 수치로 초안을 내놓습니다. 읽고 자기 말로 고치면 그 글이 결론으로 남습니다.</p>
-    <div class="shots">
-      <picture><source media="(max-width: 760px)" srcset="img/conclusion-mobile.webp" width="780" height="3058"><img src="img/conclusion-result.webp" width="1646" height="1686" loading="lazy" alt="유동인구와 광고비가 가장 큰 영향력 순위 그림과 계수 표"></picture>
-      <img class="wide" src="img/conclusion-question.webp" width="1646" height="1190" loading="lazy" alt="결론을 이렇게 쓸지 묻는 질문과 고쳐 쓸 수 있는 초안. 원인을 증명한 결과는 아니라는 주의가 있음">
-    </div>
-  </article>
-  <p class="note">앱의 실제 화면입니다. 표와 그림은 수업의 helpers로 실제 계산한 결과이며, 질문과 해석은 시연용으로 미리 써 둔 글입니다.</p>
-</section>
-
-<section class="ask">
-  <div class="wrap">
-    <h2>시작은 채팅 한 줄</h2>
-    <blockquote>성적.xlsx를 분석해 줘. 공부 시간이 점수에 영향을 주는지 알고 싶어</blockquote>
-    <p>앱 안의 브라우저에 시작 화면이 열립니다. 분석 질문과 저장 위치까지 하나씩 묻고, 원본 파일은 복사해서 씁니다.</p>
+    <p class="note after">결과물의 표와 그래프에는 원래 값이 보일 수 있습니다. 노트북의 첫 코드에는 helpers 폴더의 경로가 들어 있습니다. 다른 사람에게 보내기 전에 확인해 주세요.</p>
   </div>
 </section>
 
-<section class="wrap split" id="helpers">
-  <h2>수업에서 만든<br>내 helpers 그대로</h2>
+<section class="wrap method" id="skill">
   <div>
-    <p>그래프, 검정, 전처리, 모형은 직접 만든 helpers의 함수로 실행합니다. 실행한 코드는 결과마다 펼쳐 볼 수 있습니다.</p>
-    <p><strong>함수가 아직 없을 때도 묻습니다.</strong> 직접 구현한 뒤 이어 하기, 외부 라이브러리로 대신하기, 건너뛰기 가운데 고릅니다.</p>
+    <h2 class="ml-title">말로 바꾸는<br>진행 방법</h2>
+    <p class="sub">AI가 따르는 진행 방법(스킬)도 채팅으로 고칩니다. 바뀔 내용을 보고 허용하면 새 대화부터 적용되고, 바꾸기 전의 스킬은 백업됩니다. 「분석 스킬을 처음 상태로 되돌려 줘」라고 하면 돌아갑니다.</p>
   </div>
+  <a class="zoom" href="img/skill.webp" data-from="0.18"><img class="ml-shot" src="img/skill.webp" width="1920" height="1350" loading="lazy" alt="스킬을 이렇게 바꿀까요라고 묻는 화면. 더하는 줄이 표시되고, 허용하고 바꾸기와 바꾸지 않기 단추가 있음"><span class="hint">크게 보기</span></a>
 </section>
 
-<section class="wrap split" id="skill">
-  <h2>말로 바꾸는<br>진행 방법</h2>
-  <div>
-    <p>AI가 따르는 진행 방법(스킬)도 채팅으로 고칩니다. 바뀌는 내용을 화면에서 보고 허용해야 적용됩니다.</p>
-    <p>바꾸기 전의 스킬은 자동으로 백업되어 언제든 되돌릴 수 있습니다. 그만둔 분석은 「지난 카페 매출 분석을 이어서 하자」라고 말하면 이어집니다.</p>
-  </div>
-</section>
-
-<section class="range">
-  <div class="wrap">
-    <h2>분석의 범위</h2>
-    <div class="cols">
-      <div><h3>분석의 종류</h3><ul>
-        <li>매출이나 점수처럼 이어지는 숫자의 예측</li>
-        <li>분류, 군집, 시계열, 모형 없는 분석</li>
-        <li>통계 분석과 머신러닝 가운데 선택</li>
-      </ul></div>
-      <div><h3>진행과 결과물</h3><ul>
-        <li>품질 점검, 탐색, 전처리, 모형, 평가, 해석</li>
-        <li>앞의 답과 코드를 고쳐 다시 실행, 분석 도중의 자유 질문</li>
-        <li>보고서, 대시보드, 노트북</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<!-- 공개 내려받기 주소는 두지 않는다. -->
 <section class="install" id="install">
   <div class="wrap">
-    <h2>수강생 전용 설치</h2>
-    <p class="big">이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</p>
+    <h2 class="ml-title">강의에서 받는 설치 파일</h2>
+    <p class="big">이광호 강사의 수강생과 수료생에게 무료로 드립니다. 설치 파일은 호쌤의 강의에서 드리며, 다른 사람에게 다시 나누어 줄 수 없습니다.</p>
     <div class="cols">
-      <p><strong>받은 수강생 본인만 쓸 수 있으며 재배포를 금지합니다. 공개 내려받기와 판매는 하지 않습니다.</strong></p>
-      <p>설치 파일은 호쌤의 강의에서 드립니다. 이 앱으로 만든 분석 결과물은 자유롭게 쓰고 공개할 수 있습니다.</p>
+      <div>
+        <h3>Mac</h3>
+        <p>Apple 칩(M1 이후), macOS 11 이상</p>
+        <ol>
+          <li>받은 설치 파일을 두 번 누릅니다.</li>
+          <li>경고 창이 나오면 닫고 「시스템 설정 &gt; 개인정보 보호 및 보안」 아래쪽의 「그래도 열기」를 누릅니다.</li>
+          <li>설치 위치를 물으면 「나만을 위해 설치」를 고릅니다.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Windows</h3>
+        <p>64비트(x64) Windows 10, 11</p>
+        <ol>
+          <li>받은 설치 파일을 두 번 누릅니다.</li>
+          <li>「Windows의 PC 보호」 창이 나오면 「추가 정보」를 누르고 「실행」을 누릅니다.</li>
+          <li>설치 창의 안내를 따릅니다.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="note">보안 경고는 이 프로그램에 서명이 없어 나옵니다. 강의에서 받은 파일일 때만 여세요. Intel Mac과 ARM Windows는 지원하지 않습니다.</p>
+    <div class="after">
+      <h3>설치가 끝난 뒤</h3>
+      <ol>
+        <li>Claude나 ChatGPT 앱을 완전히 끝냈다가 다시 엽니다.</li>
+        <li>새 대화를 시작합니다. Claude 데스크톱에서는 「Code」 탭을 씁니다.</li>
+        <li><a href="#start">명령어 뒤에 파일과 궁금한 것</a>을 적습니다.</li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="wrap split detail" id="requirements">
-  <h2>필요한 조건</h2>
+<section class="wrap detail" id="requirements">
+  <h2 class="ml-title">필요한 조건</h2>
   <div>
     <ul>
-      <li>Mac이나 Windows 컴퓨터</li>
-      <li>Claude 데스크톱, ChatGPT 데스크톱, Claude Code, Codex 가운데 하나</li>
-      <li>Python 3.11 이상과 helpers가 쓰는 패키지</li>
-      <li>직접 만든 helpers 폴더(앱에 들어 있지 않음)</li>
+      <li><a href="https://claude.com/download">Claude 데스크톱</a>(권장), <a href="https://chatgpt.com/download">ChatGPT 데스크톱</a>, Claude Code, Codex 가운데 하나</li>
+      <li>직접 만든 helpers 폴더. 이 프로그램에는 들어 있지 않음</li>
+      <li>분석에 쓰는 Python 3.11 이상과 <code>ipykernel</code>, <code>pandas</code>, helpers가 쓰는 패키지</li>
       <li>합치기까지 마친 CSV나 엑셀 파일 하나</li>
+      <li>디스크 공간 약 170MB, 업데이트 뒤에는 약 270MB(Mac에서 잰 값)</li>
     </ul>
-    <p><strong>분석하는 동안 실행 결과와 원자료의 값이 쓰는 AI 서비스로 전달될 수 있습니다.</strong> 개인정보나 외부 전송이 금지된 자료는 미리 익명 처리해야 합니다.</p>
+    <p>설치 파일에 든 Python은 프로그램을 움직이는 데만 씁니다. 분석은 수업에서 쓰던 내 Python으로 실행하며, 거기에는 아무것도 설치하지 않습니다.</p>
   </div>
 </section>
 
-<section class="wrap split detail" id="opensource">
-  <h2>함께 쓰는 오픈소스</h2>
+<section class="wrap method" id="privacy">
   <div>
-    <p>AI와의 연결은 <a href="https://github.com/modelcontextprotocol/python-sdk">MCP Python SDK</a>(MIT), 코드 실행은 <a href="https://github.com/jupyter/jupyter_client">jupyter_client</a>(BSD-3-Clause), 그래프는 <a href="https://github.com/plotly/plotly.py">Plotly</a>(MIT), 실행 관리는 <a href="https://github.com/giampaolo/psutil">psutil</a>(BSD-3-Clause)을 씁니다. 설치에는 <a href="https://github.com/astral-sh/uv">uv</a>(MIT 또는 Apache-2.0)와 <a href="https://github.com/astral-sh/python-build-standalone">python-build-standalone</a>의 Python을 씁니다.</p>
-    <p>재배포 금지는 이 앱에만 적용합니다. 함께 설치되는 오픈소스에는 각자의 라이선스가 우선하며, 그 라이선스가 주는 권리를 제한하지 않습니다. 간접으로 쓰는 패키지까지의 전체 목록과 라이선스 글은 설치 파일의 licenses 폴더에 들어 있습니다.</p>
+    <h2 class="ml-title">분석 전에<br>확인할 자료</h2>
+    <p class="sub"><strong>분석하는 동안 실행 결과와 원자료의 값이 쓰는 AI 서비스로 전달될 수 있습니다.</strong> 개인정보나 외부 전송이 금지된 자료는 미리 익명 처리해 주세요. 원본 파일은 고치지 않고, 분석 폴더에 만든 사본으로 분석합니다.</p>
+  </div>
+  <a class="zoom" href="img/begin.webp" data-from="0.18"><img class="ml-shot" src="img/begin.webp" width="1920" height="1350" loading="lazy" alt="시작하기 전에 확인해 주세요라는 화면. 실행 결과와 원자료의 값이 Claude 서비스로 전달될 수 있다는 안내와 확인하고 계속 단추가 있음"><span class="hint">크게 보기</span></a>
+</section>
+
+<section class="wrap detail" id="help">
+  <h2 class="ml-title">도움말</h2>
+  <dl class="asks">
+    <div><dt>명령어가 보이지 않을 때</dt><dd>앱을 완전히 끝냈다가 다시 열고 새 대화를 시작합니다.</dd></div>
+    <div><dt>화면이 열리지 않을 때</dt><dd>채팅에 「화면을 다시 열어 줘」라고 적습니다. 시작한 대화를 닫으면 화면도 닫히므로, 그때는 이어서 하자고 말합니다.</dd></div>
+    <div><dt>답한 뒤 오래 멈춰 있을 때</dt><dd>채팅에 「계속」이라고 적습니다.</dd></div>
+    <div><dt>패키지가 없다고 나올 때</dt><dd>화면에 나온 설치 명령을 터미널에서 실행한 뒤 「다시 확인」을 누릅니다.</dd></div>
+    <div><dt>CSV를 읽지 못할 때</dt><dd>파일을 UTF-8로 저장하고 다시 고릅니다.</dd></div>
+    <div><dt>업데이트</dt><dd>하던 분석을 멈추고 앱을 끝낸 뒤, 받은 설치 파일을 같은 방법으로 실행합니다. 답과 결과는 저장되어 있어 새 대화에서 이어 할 수 있습니다.</dd></div>
+    <div><dt>불편한 점 보내기</dt><dd>분석 화면 맨 아래의 「불편한 점 보내기」에 적고 「글 복사」를 누른 뒤 강사에게 전해 주세요. 자동으로 보내지 않습니다.</dd></div>
+    <div><dt>제거</dt><dd>Claude와 ChatGPT, 터미널의 Claude Code와 Codex를 모두 끝낸 뒤 제거합니다. Windows는 설정의 「설치된 앱」에서, Mac은 홈 폴더의 「응용 프로그램(Applications) &gt; 말랑말랑 Analysis 스튜디오」에 있는 「제거.command」로 제거합니다. 분석 폴더와 helpers, 고친 스킬은 남습니다.</dd></div>
+  </dl>
+</section>
+
+<section class="wrap detail" id="opensource">
+  <h2 class="ml-title">함께 쓰는 오픈소스</h2>
+  <div>
+    <ul>
+      <li>AI와의 연결 <a href="https://github.com/modelcontextprotocol/python-sdk">MCP Python SDK</a>: MIT</li>
+      <li>코드 실행 <a href="https://github.com/jupyter/jupyter_client">jupyter_client</a>: BSD-3-Clause</li>
+      <li>대시보드 그래프 <a href="https://github.com/plotly/plotly.py">Plotly</a>: MIT</li>
+      <li>글 변환 <a href="https://github.com/executablebooks/markdown-it-py">markdown-it-py</a>: MIT</li>
+      <li>실행 관리 <a href="https://github.com/giampaolo/psutil">psutil</a>: BSD-3-Clause</li>
+      <li>글꼴 <a href="https://github.com/orioncactus/pretendard">Pretendard</a>, <a href="https://github.com/google/fonts/tree/main/ofl/jua">Jua</a>: SIL Open Font License 1.1</li>
+      <li>전용 Python <a href="https://github.com/astral-sh/python-build-standalone">python-build-standalone</a>의 CPython: PSF-2.0</li>
+      <li>설치 도구 <a href="https://github.com/astral-sh/uv">uv</a>: MIT 또는 Apache-2.0</li>
+      <li>Windows 설치 창 <a href="https://nsis.sourceforge.io">NSIS</a>: zlib/libpng</li>
+    </ul>
+    <p>다시 나누어 줄 수 없다는 조건은 이 프로그램에만 적용합니다. 오픈소스에는 각자의 라이선스가 우선합니다. 전체 목록과 라이선스 글은 설치 파일의 <code>licenses</code> 폴더에 있습니다.</p>
+  </div>
+</section>
+
+<section class="family">
+  <div class="wrap">
+    <h2 class="ml-title">말랑말랑 AI 스튜디오</h2>
+    <ul>
+      <li data-mallang="idea"><a href="../mallang-idea-studio/"><span class="ml-name">말랑말랑<br>Idea 스튜디오</span> 대화로 만드는 개발요청서</a></li>
+      <li data-mallang="hwp"><a href="../mallang-hwp-studio/"><span class="ml-name">말랑말랑<br>HWP 스튜디오</span> 대화로 쓰는 한글 문서</a></li>
+      <li data-mallang="slidev"><a href="../mallang-slidev-studio/"><span class="ml-name">말랑말랑<br>Slidev 스튜디오</span> 대화로 만드는 발표 자료</a></li>
+      <li data-mallang="lecture"><a href="../mallang-lecture-studio/"><span class="ml-name">말랑말랑<br>Lecture 스튜디오</span> 교안을 강의 영상으로</a></li>
+      <li data-mallang="analysis"><a href="./" aria-current="page"><span class="ml-name">말랑말랑<br>Analysis 스튜디오</span> 묻고 답하는 데이터 분석</a></li>
+    </ul>
   </div>
 </section>
 </main>
