@@ -27,6 +27,12 @@ APPS = """<section class="part opening"><div class="wrap">
   <ul class="cards"></ul>
   <noscript><p class="missing">앱 목록을 불러오지 못했습니다.</p></noscript>
 </div></section>
+<section class="part mallang"><div class="wrap">
+  <h2>말랑말랑 Apps</h2>
+  <p>수업과 일에 쓰려고 만든 프로그램입니다. 누구나 무료로 내려받아 쓸 수 있습니다.</p>
+  <ul class="cards"></ul>
+  <noscript><p class="missing">앱 목록을 불러오지 못했습니다.</p></noscript>
+</div></section>
 <section class="part list"><div class="wrap">
   <h2>Hossam Apps</h2>
   <div class="sort" role="group" aria-label="정렬" hidden><button type="button" value="updated" aria-pressed="true">최신 업데이트순</button><button type="button" value="released" aria-pressed="false">출시일순</button><button type="button" value="name" aria-pressed="false">이름순</button></div>

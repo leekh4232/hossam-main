@@ -8,7 +8,7 @@
   const section = document.querySelector("#apps");
   fold(section.querySelector(".others"));
   listApps(section, "apps.json", {
-    studio: document.querySelector("#studio .cards"),
+    pinned: { studio: document.querySelector("#studio .cards"), mallang: document.querySelector("#mallang .cards") },
     heading: "h3",
     keep: app => !app.sites || app.sites.includes("hossam.kr"),
     drawn: (all, others) => document.querySelectorAll("[data-count]").forEach(el => {

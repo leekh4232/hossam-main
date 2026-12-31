@@ -75,15 +75,16 @@
       "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg"
     },
     {
-      "name": "Hossam Text2Epub",
+      "name": "말랑말랑 Text2Epub",
       "tagline": "전자책 변환기",
+      "mallang": true,
       "summary": "Claude Code 같은 AI 에이전트가 명령줄로 원고 정리, EPUB 변환, 완성한 책 점검까지 맡는 전자책 변환기로, txt나 마크다운 원고를 목차, 표지, 글꼴이 담긴 EPUB으로 바꾸는 macOS·Windows 프로그램",
       "platforms": ["macOS", "Windows"],
       "ai": "명령줄",
       "released": "2026-12-10",
-      "updated": "2026-12-26",
-      "url": "https://hossam.kr/apps/hossam-text2epub/",
-      "image": "https://hossam.kr/assets/apps/txt2epub.jpg"
+      "updated": "2026-12-31",
+      "url": "https://hossam.kr/apps/mallang-text2epub/",
+      "image": "https://hossam.kr/assets/apps/mallang-text2epub.jpg"
     },
     {
       "name": "Hossam OrcaBoard",

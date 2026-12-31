@@ -112,9 +112,10 @@ const { make, picture, load, choose, fold, listApps } = (() => {
     link.href = app.url;
     return make("li", link);
   };
-  // file의 앱 가운데 studio인 앱은 적은 순서대로 studio 칸에, 나머지는 section의 .others 칸에 정렬해 채운다.
+  // pinned는 apps.json의 표시 이름(studio, mallang)과 그 앱을 넣을 칸의 짝이다. 표시한 앱은 적은 순서대로 그 칸에,
+  // 나머지는 section의 .others 칸에 정렬해 채운다.
   // keep으로 보일 앱을 고르고, 다 그리면 전체 앱 수와 나머지 앱 수로 drawn을 부른다.
-  const listApps = (section, file, { studio, heading, keep = () => true, drawn }) => {
+  const listApps = (section, file, { pinned, heading, keep = () => true, drawn }) => {
     const grid = section.querySelector(".others"), sort = section.querySelector(".sort");
     let cards = [], order = orders.updated;
 
@@ -123,15 +124,16 @@ const { make, picture, load, choose, fold, listApps } = (() => {
     const draw = ({ apps }) => {
       const shown = apps.filter(app => https(app.url) && keep(app)).map(app => ({ app, item: appCard(app, heading) }));
       if (!shown.length) throw new Error("apps.json에 보일 앱이 없음");
-      cards = shown.filter(({ app }) => !app.studio);
-      studio.append(...shown.filter(({ app }) => app.studio).map(({ item }) => item));
+      const marks = Object.keys(pinned);
+      cards = shown.filter(({ app }) => !marks.some(mark => app[mark]));
+      marks.forEach(mark => pinned[mark].append(...shown.filter(({ app }) => app[mark]).map(({ item }) => item)));
       show();
       drawn(shown.length, cards.length);
     };
     const fail = () => {
       sort.hidden = true;
       // 자바스크립트가 꺼졌을 때와 같은 안내를 쓴다.
-      [studio, grid].forEach(list => { list.outerHTML = list.parentElement.querySelector("noscript").textContent; });
+      [...Object.values(pinned), grid].forEach(list => { list.outerHTML = list.parentElement.querySelector("noscript").textContent; });
     };
 
     choose(sort, key => {
