@@ -67,8 +67,8 @@ const { make, picture, load, choose, fold, listApps } = (() => {
     if (x === y) return byName(a, b);
     return x < y ? 1 : -1;
   };
-  // pinned인 앱은 어느 정렬에서나 맨 앞에 둔다.
-  const pinnedFirst = order => (a, b) => !!b.pinned - !!a.pinned || order(a, b);
+  // pinned인 앱은 어느 정렬에서나 맨 앞에 두고, 그 안에서는 apps.json에 적은 순서를 지킨다(0이면 순서가 그대로 남는다).
+  const pinnedFirst = order => (a, b) => !!b.pinned - !!a.pinned || (a.pinned ? 0 : order(a, b));
   const orders = { updated: pinnedFirst(byDate("updated")), released: pinnedFirst(byDate("released")), name: pinnedFirst(byName) };
 
   // 하나만 눌린 상태로 두는 단추 묶음을 보이고, 누르면 그 단추의 값으로 pick을 부른다.
