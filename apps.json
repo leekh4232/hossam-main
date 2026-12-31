@@ -119,14 +119,15 @@
       "image": "https://hossam.kr/assets/apps/hossam-repo-sync.jpg"
     },
     {
-      "name": "Hossam SoriAmp",
+      "name": "말랑말랑 SoriAmp",
       "tagline": "클래식 음악 플레이어",
+      "mallang": true,
       "summary": "Claude Code나 Codex에 말로 부탁해 재생, 유튜브 받기, 챕터별 곡 나누기, 앨범 태그 맞추기까지 MCP로 맡길 수 있는, Winamp 2.x의 화면과 사용법을 다시 만든 macOS·Windows 음악 플레이어",
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "released": "2026-12-06",
-      "updated": "2026-12-26",
-      "url": "https://hossam.kr/apps/hossam-soriamp/",
+      "updated": "2026-12-31",
+      "url": "https://hossam.kr/apps/mallang-soriamp/",
       "image": "https://hossam.kr/assets/apps/soriamp.jpg"
     },
     {
@@ -216,25 +217,27 @@
       "image": "https://hossam.kr/assets/apps/mallang-andrive.jpg"
     },
     {
-      "name": "운세글방",
+      "name": "말랑운세",
       "tagline": "옛글을 펼쳐 읽는 곳",
+      "mallang": true,
       "summary": "사주풀이, 오늘의 운세, 토정비결, 꿈풀이, 궁합, 택일, 만세력을 한곳에서 보는 무료 웹 서비스로, 『주공해몽』과 『동국세시기』는 원문과 우리말 옮김을 함께 보여 줌. 이름과 생년월일시는 서버로 보내지 않고, 사주 여덟 글자 같은 이용 자료와 고민 글은 동의한 경우에만 모음",
       "platforms": ["Web"],
       "released": "2026-12-24",
-      "updated": "2026-12-28",
+      "updated": "2026-12-31",
       "url": "https://unse.hossam.kr/",
-      "image": "https://hossam.kr/assets/apps/tojeong.jpg",
+      "image": "https://hossam.kr/assets/apps/mallang-unse.jpg",
       "sites": ["blog"]
     },
     {
-      "name": "타로글방",
+      "name": "말랑타로",
       "tagline": "옛 그림과 옛글로 보는 타로",
+      "mallang": true,
       "summary": "1910년의 타로 그림 78장으로 카드를 뽑고 자세한 풀이와 옛 책의 뜻을 함께 읽는 무료 웹 서비스로, 골라 보는 타로, 직접 뽑는 타로(한 장·세 장·열 장), 오늘의 카드, 카드 사전이 있음. 이름과 생년월일은 받지 않고, 뽑은 카드 같은 이용 자료는 동의한 경우에만 모음",
       "platforms": ["Web"],
       "released": "2026-12-27",
-      "updated": "2026-12-28",
+      "updated": "2026-12-31",
       "url": "https://tarot.hossam.kr/",
-      "image": "https://hossam.kr/assets/apps/hossam-tarot.jpg",
+      "image": "https://hossam.kr/assets/apps/mallang-tarot.jpg",
       "sites": ["blog"]
     }
   ]
