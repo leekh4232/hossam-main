@@ -37,8 +37,8 @@
 [data-app="hossam-repo-sync"] { --nav-ink: var(--color-ink-2); --nav-line: var(--color-rule); }
 [data-app="hossam-orcaboard"] { --nav-ink: var(--soft); --nav-line: var(--line); }
 [data-app="hossam-orcaboard"] > div { padding-inline: 24px; }
-[data-app="hossam-hwp-studio"] { --nav-bg: var(--desk); --nav-ink: var(--ink-2); --nav-line: var(--line); }
-[data-app="hossam-idea-studio"] { --nav-bg: var(--blue); --nav-ink: var(--on-blue); --nav-line: rgb(255 255 255 / .22); }
+[data-app="mallang-hwp-studio"] { --nav-bg: var(--desk); --nav-ink: var(--ink-2); --nav-line: var(--line); }
+[data-app="mallang-idea-studio"] { --nav-bg: var(--blue); --nav-ink: var(--on-blue); --nav-line: rgb(255 255 255 / .22); }
 [data-app="hossam-site-manager"] { --nav-ink: var(--color-muted); --nav-line: var(--color-rule); }
 [data-app="hossam-soriamp"] { --nav-ink: var(--dim); --nav-line: var(--line); }
 [data-app="hossam-text2epub"] { --nav-ink: var(--ink-2); --nav-line: var(--hair); }
@@ -46,7 +46,7 @@
 [data-app="hossam-open-with-slidev-for-vscode"],
 [data-app="hossam-open-with-slidev-for-ai"] { --nav-bg: var(--color-field); --nav-ink: var(--color-on-field); }
 [data-app="hossam-open-with-slidev-for-ops"] { --nav-bg: var(--field); --nav-ink: var(--on-field); }
-[data-app="hossam-lecture-studio"] { --nav-bg: var(--marker); --nav-ink: var(--ink); --nav-line: var(--field-rule); }
+[data-app="mallang-lecture-studio"] { --nav-bg: var(--marker); --nav-ink: var(--ink); --nav-line: var(--field-rule); }
 [data-app="slidev-themes"] { --nav-ink: var(--muted); --nav-line: var(--line); }
 
 @media (max-width: 700px) {

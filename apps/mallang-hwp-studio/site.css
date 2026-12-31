@@ -32,7 +32,7 @@ small, .note, figcaption { color: var(--ink-2); font-size: .9375rem; line-height
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 12px; top: 12px; z-index: 1; padding: 8px 16px; background: #fff; }
 
-.hossam-nav[data-app="hossam-hwp-studio"] { --nav-bg: var(--deep); --nav-ink: #c4d6cf; --nav-line: rgb(255 255 255 / .14); }
+.hossam-nav[data-app="mallang-hwp-studio"] { --nav-bg: var(--deep); --nav-ink: #c4d6cf; --nav-line: rgb(255 255 255 / .14); }
 .top { background: var(--deep); color: #fff; }
 .top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; padding-block: 12px; }
 .top nav { display: flex; gap: 28px; }

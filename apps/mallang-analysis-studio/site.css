@@ -1,4 +1,4 @@
-/* 색과 글자는 Hossam HWP Studio 소개 페이지와 맞춘다. */
+/* 색과 글자는 말랑말랑 HWP 스튜디오 소개 페이지와 맞춘다. */
 :root {
   --ink: #1b211f;
   --ink-2: #535e5a;
@@ -32,7 +32,7 @@ img { display: block; width: 100%; height: auto; }
 .skip:focus { left: 12px; top: 12px; z-index: 1; padding: 8px 16px; background: #fff; }
 .note, .caption { color: var(--ink-2); font-size: .9375rem; line-height: 1.65; }
 
-.hossam-nav[data-app="hossam-analysis-studio"] { --nav-bg: var(--deep); --nav-ink: #c4d6cf; --nav-line: rgb(255 255 255 / .14); }
+.hossam-nav[data-app="mallang-analysis-studio"] { --nav-bg: var(--deep); --nav-ink: #c4d6cf; --nav-line: rgb(255 255 255 / .14); }
 .top { background: var(--deep); color: #fff; }
 .top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; padding-block: 12px; }
 .top nav { display: flex; gap: 28px; }

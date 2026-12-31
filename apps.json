@@ -1,39 +1,39 @@
 {
   "apps": [
     {
-      "name": "Hossam Lecture Studio",
+      "name": "말랑말랑 Lecture 스튜디오",
       "tagline": "교안을 강의 영상으로",
       "pinned": true,
       "summary": "Claude Code나 Codex와 대화하면서 교안을 대본·음성·판서가 담긴 강의로 만들고 자막과 함께 MP4 영상으로 내보내는 macOS·Windows·Android 앱으로, 교안 보기와 펜 판서, 화면 녹화도 할 수 있습니다(AI 대화와 Slidev md는 PC판만).",
       "platforms": ["macOS", "Windows", "Android"],
       "ai": "MCP(PC판)",
-      "url": "https://hossam.kr/apps/hossam-lecture-studio/",
+      "url": "https://hossam.kr/apps/mallang-lecture-studio/",
       "image": "https://hossam.kr/assets/apps/hossam-lecture-studio.jpg"
     },
     {
-      "name": "Hossam HWP Studio",
+      "name": "말랑말랑 HWP 스튜디오",
       "tagline": "한글 문서 AI 편집",
       "status": "준비 중",
       "pinned": true,
       "summary": "Claude Code나 Codex와 대화하면서 한글 문서(HWP·HWPX)를 만들고 고치는 macOS·Windows 앱으로, 공개 양식을 찾아 채우거나 내 양식을 등록하고 AI가 쓴 글을 점검할 수 있습니다.",
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
-      "url": "https://hossam.kr/apps/hossam-hwp-studio/",
+      "url": "https://hossam.kr/apps/mallang-hwp-studio/",
       "image": "https://hossam.kr/assets/apps/hossam-hwp-studio.jpg"
     },
     {
-      "name": "Hossam Analysis Studio",
+      "name": "말랑말랑 Analysis 스튜디오",
       "tagline": "묻고 답하는 데이터 분석",
       "status": "준비 중",
       "pinned": true,
       "summary": "Claude나 ChatGPT와 묻고 답하며 내가 만든 helpers 라이브러리로 데이터를 분석하는 macOS·Windows용 플러그인으로, 품질 점검부터 해석까지 방향이 갈리는 곳마다 권장 답과 까닭을 보고 직접 고를 수 있습니다(지금은 연속형 예측만).",
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
-      "url": "https://hossam.kr/apps/hossam-analysis-studio/",
+      "url": "https://hossam.kr/apps/mallang-analysis-studio/",
       "image": "https://hossam.kr/assets/apps/hossam-analysis-studio.jpg"
     },
     {
-      "name": "Hossam Idea Studio",
+      "name": "말랑말랑 Idea 스튜디오",
       "tagline": "대화로 만드는 개발요청서",
       "status": "준비 중",
       "pinned": true,
@@ -43,7 +43,7 @@
         "Windows"
       ],
       "ai": "MCP",
-      "url": "https://hossam.kr/apps/hossam-idea-studio/",
+      "url": "https://hossam.kr/apps/mallang-idea-studio/",
       "image": "https://hossam.kr/assets/apps/hossam-idea-studio.jpg"
     },
     {

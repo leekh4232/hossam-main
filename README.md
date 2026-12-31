@@ -43,7 +43,7 @@
 
 ### 항목의 필드
 
-두 곳 모두 최신 업데이트순으로 보이고, 화면의 단추로 출시일순과 이름순으로 바꿀 수 있음. 날짜가 없는 앱은 날짜순에서 맨 뒤에 오고, 날짜가 같으면 이름순임. `pinned`인 앱은 정렬과 관계없이 맨 앞에 오고, 그 안에서는 `apps.json`에 적은 순서임. Studio 시리즈를 맨 앞에 두며 Hossam Lecture Studio가 항상 첫 번째임(2026-12-31 주인 지시). 첫 페이지와 앱 카드 페이지의 카드는 같고, 첫 페이지는 넓은 창에서 한 줄에 세 개씩 보임. 휴대폰 너비(640px 이하)의 첫 페이지는 앱과 스킬을 네 개씩만 보이고 「더 보기」로 나머지를 펼침. 정렬 규칙은 `assets/lists.js`의 `orders`에 있음
+두 곳 모두 최신 업데이트순으로 보이고, 화면의 단추로 출시일순과 이름순으로 바꿀 수 있음. 날짜가 없는 앱은 날짜순에서 맨 뒤에 오고, 날짜가 같으면 이름순임. `pinned`인 앱은 정렬과 관계없이 맨 앞에 오고, 그 안에서는 `apps.json`에 적은 순서임. 말랑말랑 AI 스튜디오를 맨 앞에 두며 말랑말랑 Lecture 스튜디오가 항상 첫 번째임(2026-12-31 주인 지시). 첫 페이지와 앱 카드 페이지의 카드는 같고, 첫 페이지는 넓은 창에서 한 줄에 세 개씩 보임. 휴대폰 너비(640px 이하)의 첫 페이지는 앱과 스킬을 네 개씩만 보이고 「더 보기」로 나머지를 펼침. 정렬 규칙은 `assets/lists.js`의 `orders`에 있음
 
 주소는 모두 `https://`로 시작하는 전체 주소로 적음
 
@@ -71,6 +71,8 @@
 `apps/<앱 저장소 이름>/`이 `https://hossam.kr/apps/<앱 저장소 이름>/`으로 공개됨. 2026-12-26에 앱 저장소의 `docs/`(Lecture Studio는 `gh-pages` 가지)에서 옮겨 왔으며, 이제 원본은 이 폴더임. 앱 저장소에는 README의 그림과 개발 문서만 남아 있음
 
 - `apps/index.html`: 모든 앱의 카드 페이지(`https://hossam.kr/apps/`). 화면을 열 때 `apps.json`을 읽어 그리므로 앱을 더하거나 뺄 때 고치지 않음. 틀과 글은 `.github/scripts/build_pages.py`에서 고치고 실행함
+- `apps/mallang/`: 말랑말랑 AI 스튜디오의 공통 모양(`mallang.css`), 호쌤 캐릭터, 예시 화면(`sample.html`). 다섯 프로그램의 소개 페이지가 함께 씀(2026-12-31 주인 결정)
+- `apps/mallang-<프로그램>-studio/`: 말랑말랑 AI 스튜디오의 소개 페이지. 폴더 이름이 앱 저장소 이름(`hossam-<프로그램>-studio`)과 다르며, 옛 주소의 `apps/hossam-<프로그램>-studio/`에는 새 주소로 넘기는 페이지만 둠
 - `apps/hossam-nav.css`: 모든 페이지 맨 위의 「hossam.kr · 블로그」 메뉴 모양과 앱별 색
 - `sitemap.xml`: 앱 페이지의 주소도 여기에 함께 적음. 앱 폴더에는 `robots.txt`와 `sitemap.xml`을 두지 않음
 
@@ -82,7 +84,7 @@
 - 파일 이름은 바꾸지 않음. 앱의 도움말 메뉴, 스토어, 옛 주소의 넘김 페이지가 지금 이름을 가리킴
 - 페이지를 더할 때는 다른 페이지의 `<nav class="hossam-nav">` 한 줄과 `hossam-nav.css` 링크를 그대로 넣고, `canonical` 주소를 적고, `sitemap.xml`에 주소를 더함
 - 페이지 내용을 고치면 같은 폴더의 `llms.txt`(있는 앱만)도 함께 고침
-- Lecture Studio의 글을 고치면 `apps/hossam-lecture-studio/tools/fonts.py`로 글꼴을 다시 만듦. 새 글자가 글꼴에 없으면 그 글자만 다른 글꼴로 보임
+- Lecture Studio의 글을 고치면 `apps/mallang-lecture-studio/tools/fonts.py`로 글꼴을 다시 만듦. 새 글자가 글꼴에 없으면 그 글자만 다른 글꼴로 보임
 
 ### 새 앱의 페이지 추가
 
