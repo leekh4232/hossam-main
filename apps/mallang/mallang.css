@@ -1,6 +1,7 @@
 /* 말랑말랑 AI 스튜디오의 공통 모양. 강의 슬라이드(slidev-themes의 mallang 테마)와 같은 색과 젤리를 쓴다.
    쓰는 법: <html data-mallang="hwp">처럼 색 이름을 적는다. idea hwp slidev lecture analysis, 없으면 그룹의 분홍.
-   소개 페이지는 이 파일을 연결하고, 앱은 인터넷 없이도 떠야 하므로 필요한 부분을 복사해 넣는다. 예시는 sample.html. */
+   소개 페이지는 이 파일을 연결하고, 앱은 인터넷 없이도 떠야 하므로 필요한 부분을 복사해 넣는다. 예시는 sample.html.
+   소개 페이지의 앱 화면은 실제 앱을 찍은 것만 쓴다. 단추나 기능을 줄여 다시 그리지 않는다. */
 @import url("https://fonts.googleapis.com/css2?family=Jua&display=swap");
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
 
