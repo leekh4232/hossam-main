@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hossam HWP Studio | AI의 한글 문서 편집을 지켜보는 Mac 앱</title>
-<meta name="description" content="Claude Code와 Codex가 HWP·HWPX 문서를 쓰고 고치는 과정을 화면에서 지켜보는 Mac 앱입니다. 원본은 사용자가 「원본에 반영」을 누를 때만 바뀝니다. 지금은 공개 준비 중입니다.">
+<title>Hossam HWP Studio | 대화로 한글 문서를 쓰는 Mac 앱</title>
+<meta name="description" content="Claude Code나 Codex에 말로 부탁하면 HWP·HWPX 문서를 쓰고 고치며, 그 과정을 화면에 보여 주는 Mac 앱입니다. 원본은 사용자가 「원본에 반영」을 누를 때만 바뀝니다. 지금은 공개 준비 중입니다.">
 <link rel="canonical" href="https://hossam.kr/apps/hossam-hwp-studio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://hossam.kr/apps/hossam-hwp-studio/">
 <meta property="og:title" content="Hossam HWP Studio">
-<meta property="og:description" content="AI가 한글 문서를 쓰고 고치는 과정을 화면에서 지켜보는 Mac 앱입니다. 지금은 공개 준비 중입니다.">
+<meta property="og:description" content="AI에게 말로 부탁하면 한글 문서를 쓰고, 그 과정을 화면에 보여 주는 Mac 앱입니다. 지금은 공개 준비 중입니다.">
 <meta property="og:image" content="https://hossam.kr/apps/hossam-hwp-studio/img/main.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="840">
-<meta property="og:image:alt" content="정보공개 청구서의 청구 내용을 AI가 쓰고 있는 Hossam HWP Studio 화면">
+<meta property="og:image:alt" content="Claude 데스크톱에서 안내문을 부탁한 대화와, 그 옆 Hossam HWP Studio에 완성된 한글 문서">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#dfe2e5">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
@@ -27,27 +27,47 @@
 <nav class="hossam-nav" data-app="hossam-hwp-studio" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
 <header class="top"><div class="wrap">
   <a class="brand" href="./">Hossam HWP Studio</a>
-  <nav aria-label="주요 메뉴"><a href="#watch">편집 과정</a><a href="#forms">양식 작성</a><a href="#review">자가 점검</a><a href="#install">설치</a></nav>
+  <nav aria-label="주요 메뉴"><a href="#watch">영상</a><a href="#forms">양식 작성</a><a href="#review">자가 점검</a><a href="#install">설치</a></nav>
 </div></header>
 
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <h1>눈앞에서 채워지는 한글 문서</h1>
-    <p class="lead">Claude Code나 Codex가 HWP·HWPX 문서를 쓰고 고치는 과정을 그대로 보여 주는 Mac 앱입니다. 원본은 직접 「원본에 반영」을 누를 때만 바뀝니다.</p>
+    <h1>대화로 쓰는 한글 문서</h1>
+    <p class="lead">Claude Code나 Codex에 말로 부탁하면 HWP·HWPX 문서를 쓰고, 그 과정을 화면에 그대로 보여 주는 Mac 앱입니다. 원본은 직접 「원본에 반영」을 누를 때만 바뀝니다.</p>
     <p class="actions"><a class="button" href="https://github.com/leekh4232/hossam-hwp-studio">GitHub 저장소 보기</a><span><strong>공개 준비 중</strong>이라 아직 설치할 수 없습니다.</span></p>
     <figure>
       <picture>
         <source media="(max-width: 700px)" srcset="img/main-phone.webp" width="1160" height="840">
-        <img src="img/main.webp" width="2560" height="1344" fetchpriority="high" alt="정보공개 청구서의 청구 내용 칸에 글이 쓰이는 중이고, 오른쪽 패널에 작업 계획 네 단계와 변경 이유가 보이는 편집 화면">
+        <img src="img/main.webp" width="2560" height="1344" fetchpriority="high" alt="Claude 데스크톱 화면. 왼쪽 대화에 독서교실 안내문을 써 달라는 부탁이 있고, 오른쪽 HWP Studio에 제목, 소개 글, 일정표가 든 한글 문서가 열려 있음">
       </picture>
-      <figcaption>0.2.0의 실제 화면입니다. 이 페이지의 그림과 영상에 나오는 이름, 주소, 행사는 모두 가상입니다.</figcaption>
+      <figcaption>Claude 데스크톱에서 0.2.0을 쓰는 실제 화면입니다. 이 페이지의 그림과 영상에 나오는 이름, 주소, 행사는 모두 가상입니다.</figcaption>
     </figure>
   </div>
 </section>
 
+<section class="wrap" id="watch">
+  <div class="head">
+    <h2>한 문장 부탁으로 쓰는 안내문</h2>
+    <p>대화에 부탁을 적으면 바로 옆 화면에서 문서가 써집니다. 글은 어절 단위로, 표와 서식은 동작 하나씩 나타나고, 무엇을 왜 바꾸는지도 함께 적힙니다.</p>
+  </div>
+  <blockquote class="prompt"><p>가상동 햇살도서관의 겨울방학 독서교실(1월 12~14일 오후 2시, 초등학생 20명, 문의 02-0000-0000) 안내문을 제목, 소개 글, 날짜별 일정표 순서로 새 한글 문서에 써 줘.</p><footer>영상에서 적은 부탁</footer></blockquote>
+  <figure>
+    <video controls muted playsinline preload="metadata" poster="img/writing-poster.webp" width="1600" height="926" aria-label="Claude 데스크톱에 안내문을 부탁하자 옆 칸의 한글 문서에 소개 글과 일정표가 써지고 제목이 가운데에 크게 놓이는 37초 화면 녹화">
+      <source src="img/writing.mp4" type="video/mp4">
+    </video>
+    <figcaption>Claude 데스크톱에서 실제로 대화한 37초 녹화입니다. 기다리는 구간은 4~6배 빠르게 돌렸고, 다른 스킬을 고르는 창은 잘라 냈습니다. 일정표의 「활동 내용」은 알려 주지 않아 AI가 비워 둔 칸입니다. 소리는 없습니다.</figcaption>
+  </figure>
+  <dl class="controls">
+    <div><dt>재생 속도</dt><dd>느리게, 보통, 빠르게 가운데 고르고 재생 중에도 바꿉니다.</dd></div>
+    <div><dt>즉시 완료</dt><dd>남은 편집을 한 번에 넣습니다.</dd></div>
+    <div><dt>직접 편집</dt><dd>AI를 멈추고 문서를 손수 고칩니다. 마칠 때까지 AI는 읽기만 합니다.</dd></div>
+    <div><dt>AI 편집 되돌리기</dt><dd>최근 편집을 10개까지 되돌립니다. 직접 고친 뒤에는 그 전의 AI 편집을 되돌릴 수 없습니다.</dd></div>
+  </dl>
+</section>
+
 <section class="wrap ask" id="ask">
-  <h2>말로 하는 요청</h2>
+  <h2>그 밖의 부탁</h2>
   <div>
     <p>문서가 있는 폴더에서 Claude Code나 Codex에 평소처럼 말하면 편집 화면이 열립니다.</p>
     <ul>
@@ -57,25 +77,6 @@
       <li>이 한글 문서를 PDF로 만들어 줘</li>
     </ul>
   </div>
-</section>
-
-<section class="wrap" id="watch">
-  <div class="head">
-    <h2>어절마다 보이는 편집 과정</h2>
-    <p>글은 어절 단위로, 표와 서식은 동작 하나씩 화면에 나타납니다. 오른쪽에는 작업 계획과 함께 무엇을 왜 바꾸는지 적힙니다.</p>
-  </div>
-  <figure>
-    <video controls muted playsinline preload="metadata" poster="img/writing-poster.webp" width="1280" height="672" aria-label="빈 문서에 제목과 개요를 쓰고 일정표를 넣은 뒤 제목을 꾸미는 10초 화면 녹화">
-      <source src="img/writing.mp4" type="video/mp4">
-    </video>
-    <figcaption>빈 문서에 행사 계획을 쓰는 10초 녹화입니다. 소리는 없습니다.</figcaption>
-  </figure>
-  <dl class="controls">
-    <div><dt>재생 속도</dt><dd>느리게, 보통, 빠르게 가운데 고르고 재생 중에도 바꿉니다.</dd></div>
-    <div><dt>즉시 완료</dt><dd>남은 편집을 한 번에 넣습니다.</dd></div>
-    <div><dt>직접 편집</dt><dd>AI를 멈추고 문서를 손수 고칩니다. 마칠 때까지 AI는 읽기만 합니다.</dd></div>
-    <div><dt>AI 편집 되돌리기</dt><dd>최근 편집을 10개까지 되돌립니다. 직접 고친 뒤에는 그 전의 AI 편집을 되돌릴 수 없습니다.</dd></div>
-  </dl>
 </section>
 
 <section class="original" id="original">
