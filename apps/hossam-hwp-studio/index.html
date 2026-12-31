@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hossam HWP Studio | 대화로 한글 문서를 쓰는 Mac·Windows 앱</title>
-<meta name="description" content="Claude Code나 Codex에 말로 부탁하면 HWP·HWPX 문서를 쓰고 고치며, 그 과정을 화면에 보여 주는 Mac·Windows 앱입니다. 원본은 사용자가 「원본에 반영」을 누를 때만 바뀝니다. 지금은 공개 준비 중입니다.">
+<meta name="description" content="Claude Code나 Codex에 말로 부탁하면 HWP·HWPX 문서를 쓰고 고치며, 그 과정을 화면에 보여 주는 Mac·Windows 앱입니다. 원본은 사용자가 「원본에 반영」을 누를 때만 바뀝니다. 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.">
 <link rel="canonical" href="https://hossam.kr/apps/hossam-hwp-studio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://hossam.kr/apps/hossam-hwp-studio/">
 <meta property="og:title" content="Hossam HWP Studio">
-<meta property="og:description" content="AI에게 말로 부탁하면 한글 문서를 쓰고, 그 과정을 화면에 보여 주는 Mac·Windows 앱입니다. 지금은 공개 준비 중입니다.">
+<meta property="og:description" content="AI에게 말로 부탁하면 한글 문서를 쓰고, 그 과정을 화면에 보여 주는 Mac·Windows 앱입니다. 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.">
 <meta property="og:image" content="https://hossam.kr/apps/hossam-hwp-studio/img/main.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="840">
@@ -35,7 +35,10 @@
   <div class="wrap">
     <h1>대화로 쓰는 한글 문서</h1>
     <p class="lead">Claude Code나 Codex에 말로 부탁하면 HWP·HWPX 문서를 쓰고, 그 과정을 화면에 그대로 보여 주는 Mac·Windows 앱입니다. 원본은 직접 「원본에 반영」을 누를 때만 바뀝니다.</p>
-    <p class="actions"><a class="button" href="https://github.com/leekh4232/hossam-hwp-studio">GitHub 저장소 보기</a><span><strong>공개 준비 중</strong>이라 아직 설치할 수 없습니다.</span></p>
+    <div class="policy">
+      <p><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong></p>
+      <p>공개 내려받기와 판매는 하지 않습니다. 지금은 배포 준비 중입니다.</p>
+    </div>
     <figure>
       <picture>
         <source media="(max-width: 700px)" srcset="img/main-phone.webp" width="1160" height="840">
@@ -188,12 +191,12 @@
   </div>
 </section>
 
-<!-- 공개하면 이 절의 글을 설치 명령으로 바꾸고, 첫 화면의 .actions와 머리의 description·og:description에서 「공개 준비 중」을 뺀다. -->
+<!-- 배포를 시작하면 설치 방법을 이 절에 적고, 첫 화면 .policy의 「지금은 배포 준비 중입니다」를 뺀다. 공개 내려받기 주소는 두지 않는다. -->
 <section class="install" id="install">
   <div class="wrap">
-    <h2>설치 준비 중</h2>
-    <p>아직 공개한 버전이 없어 설치할 수 없습니다. 첫 버전을 공개하면 이 자리에 설치 명령을 올립니다. 그 전까지 소스와 개발 기록은 GitHub에서 볼 수 있습니다.</p>
-    <p><a class="button" href="https://github.com/leekh4232/hossam-hwp-studio">GitHub 저장소 보기</a></p>
+    <h2>수강생 전용 설치</h2>
+    <p class="policy"><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다. 공개 내려받기와 판매는 하지 않습니다.</strong></p>
+    <p>지금은 배포 준비 중이라 아직 설치할 수 없습니다. 수강생이 설치 파일을 받는 방법은 정해지면 이 자리에 적습니다.</p>
   </div>
 </section>
 
@@ -201,11 +204,36 @@
   <h2>함께 쓰는 오픈소스</h2>
   <div>
     <p>편집 화면과 문서 엔진은 <a href="https://github.com/edwardkim/rhwp">rhwp</a>(MIT), 문서 분석과 양식 채우기, 검수는 <a href="https://github.com/chrisryugj/kordoc">kordoc</a>(MIT)을 바탕으로 합니다. AI와의 연결에는 <a href="https://github.com/modelcontextprotocol/typescript-sdk">MCP TypeScript SDK</a>(MIT)를 씁니다.</p>
-    <p>앱은 MIT 라이선스입니다. 나머지 라이브러리와 글꼴, 저마다의 라이선스는 <a href="https://github.com/leekh4232/hossam-hwp-studio#readme">README의 전체 목록</a>에 있습니다.</p>
+    <details>
+      <summary>오픈소스와 라이선스 전체 목록</summary>
+      <table>
+        <thead><tr><th scope="col">이름과 버전</th><th scope="col">라이선스</th><th scope="col">쓰는 곳</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://github.com/edwardkim/rhwp">rhwp</a> 0.9.3</td><td>MIT</td><td>편집 화면과 문서 엔진, 일부를 고쳐 씀</td></tr>
+          <tr><td><a href="https://github.com/chrisryugj/kordoc">kordoc</a> 4.26.32</td><td>MIT</td><td>문서 분석, 양식 채우기, 검수</td></tr>
+          <tr><td><a href="https://github.com/modelcontextprotocol/typescript-sdk">MCP TypeScript SDK</a> 1.32.3</td><td>MIT</td><td>AI와의 연결</td></tr>
+          <tr><td><a href="https://github.com/colinhacks/zod">zod</a> 4.6.7</td><td>MIT</td><td>도구의 입력 형식 정의</td></tr>
+          <tr><td><a href="https://github.com/websockets/ws">ws</a> 8.23.4</td><td>MIT</td><td>화면과 로컬 서버의 연결</td></tr>
+          <tr><td><a href="https://github.com/Stuk/jszip">JSZip</a> 3.10.2</td><td>MIT 선택(MIT 또는 GPL-3.0 이상)</td><td>HWPX 본문 읽기</td></tr>
+          <tr><td><a href="https://github.com/SheetJS/js-cfb">cfb</a> 1.2.2</td><td>Apache-2.0</td><td>HWP 본문 읽기</td></tr>
+          <tr><td><a href="https://github.com/lovell/sharp">sharp</a> 0.35.6</td><td>Apache-2.0</td><td>쪽 그림, 그림 파일 읽기</td></tr>
+          <tr><td><a href="https://github.com/libvips/libvips">libvips</a> 8.18.8</td><td>LGPL-3.0 이상</td><td>sharp의 그림 처리</td></tr>
+          <tr><td><a href="https://github.com/lovell/sharp-libvips">sharp-libvips</a> 1.3.5</td><td>LGPL-3.0 이상, 함께 든 라이브러리는 각자의 라이선스</td><td>libvips의 빌드</td></tr>
+          <tr><td><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a> 1.31.1</td><td>MIT</td><td>글자 인식 모델 실행</td></tr>
+          <tr><td><a href="https://github.com/hyzyla/pdfium">@hyzyla/pdfium</a> 2.1.13</td><td>MIT</td><td>글자를 인식할 PDF 쪽 그리기</td></tr>
+          <tr><td><a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> 3.1.9</td><td>MIT</td><td>그림 속 QR 코드 읽기</td></tr>
+          <tr><td><a href="https://github.com/puppeteer/puppeteer">puppeteer-core</a> 26.3.0</td><td>Apache-2.0</td><td>PDF를 만들 때 브라우저 실행</td></tr>
+          <tr><td><a href="https://github.com/nodejs/node">Node.js</a> 24.24.0</td><td>MIT, 함께 든 라이브러리는 각자의 라이선스</td><td>앱 실행</td></tr>
+          <tr><td>글꼴 40개 파일(Pretendard, Noto, 나눔글꼴, 고운글꼴, D2Coding, 카페24, 해피니스 산스, 스포카 한 산스 등)</td><td>OFL-1.1, Latin Modern Math는 GUST</td><td>편집 화면의 글꼴</td></tr>
+          <tr><td>글자 인식 모델 <a href="https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_onnx">PP-OCRv5 mobile det</a>, <a href="https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx">korean PP-OCRv5 mobile rec</a></td><td>Apache-2.0</td><td>글자 인식, 사용자가 허용하면 따로 받음</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Mac용 0.2.0 기준입니다. libvips는 고치지 않은 동적 라이브러리로 쓰며, 같은 라이브러리를 고친 것으로 바꿔 끼울 수 있습니다. 소스는 <a href="https://github.com/libvips/libvips/releases/tag/v8.18.8">libvips 8.18.8</a>과 <a href="https://github.com/lovell/sharp-libvips/tree/v1.3.5">sharp-libvips 1.3.5</a>에 있습니다. 라이선스 글과 간접으로 쓰는 패키지의 목록은 설치 파일의 licenses 폴더에 들어 있습니다.</p>
+    </details>
   </div>
 </section>
 </main>
 
-<footer class="wrap"><a href="https://hossam.kr/apps/">호쌤의 다른 앱</a><a href="https://github.com/leekh4232/hossam-hwp-studio">GitHub</a></footer>
+<footer class="wrap"><a href="https://hossam.kr/apps/">호쌤의 다른 앱</a></footer>
 </body>
 </html>

@@ -40,9 +40,6 @@ figcaption { margin-top: 12px; }
 
 .hero { padding-block: clamp(32px, 5vw, 72px) clamp(40px, 5vw, 72px); background: var(--desk); text-align: center; }
 .lead { max-width: 41em; margin: 20px auto 0; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); }
-.actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; margin-top: 28px; }
-.button { display: inline-flex; align-items: center; min-height: 50px; padding: 10px 24px; background: var(--seal); color: #fff; font-weight: 700; text-decoration: none; }
-.button:hover { background: #8f1f10; }
 .hero figure { margin-top: clamp(32px, 4vw, 56px); }
 .hero img { box-shadow: 0 24px 60px -24px rgb(23 25 29 / .45); }
 
@@ -91,7 +88,9 @@ td + td { color: var(--ink-2); }
 
 .install { padding-block: clamp(64px, 8vw, 104px); background: var(--ink); color: #fff; }
 .install p { max-width: 40em; margin-top: 20px; }
-.install a:focus-visible { outline-color: #fff; }
+.policy { max-width: 41em; margin: 28px auto 0; padding: 18px 24px; border: 2px solid var(--seal); background: var(--paper); color: var(--ink); font-size: 1.125rem; }
+.install .policy { margin-inline: 0; }
+summary { min-height: 44px; font-weight: 700; cursor: pointer; }
 main > .install + .wrap { padding-top: clamp(64px, 8vw, 120px); }
 
 footer { display: flex; gap: 24px; padding-block: 20px 40px; border-top: 1px solid var(--line); }
@@ -106,7 +105,6 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
   .wrap { width: calc(100% - 40px); }
   .top nav { gap: 18px; }
   .hero { text-align: left; }
-  .actions { justify-content: flex-start; }
   .controls, .pair, .range dl { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
