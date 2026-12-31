@@ -109,15 +109,16 @@
       "image": "https://hossam.kr/assets/apps/hossam-md-viewer.jpg"
     },
     {
-      "name": "Hossam Repo Sync",
+      "name": "말랑말랑 Repo Sync",
       "tagline": "Git 저장소 일괄 관리",
+      "mallang": true,
       "summary": "Claude Code나 Codex에 MCP로 등록하면 AI가 git 명령 대신 저장소 상태를 보고 동기화하는(강제 push는 안전장치를 둔 이력 초기화에서만 하고 변경 버리기는 없음), 홈 폴더의 Git 저장소를 모두 찾아 한 번에 pull, 커밋, push 하는 macOS·Windows 프로그램",
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "released": "2026-12-08",
-      "updated": "2026-12-27",
-      "url": "https://hossam.kr/apps/hossam-repo-sync/",
-      "image": "https://hossam.kr/assets/apps/hossam-repo-sync.jpg"
+      "updated": "2027-01-01",
+      "url": "https://hossam.kr/apps/mallang-repo-sync/",
+      "image": "https://hossam.kr/assets/apps/mallang-repo-sync.jpg"
     },
     {
       "name": "말랑말랑 SoriAmp",

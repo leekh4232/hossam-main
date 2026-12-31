@@ -11,7 +11,7 @@
     {"name": "Hossam Open with Slidev for AI", "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-ai/", "note": "AI와 대화하면서 슬라이드를 미리 보고 HTML과 PDF로 내보냅니다."},
     {"name": "말랑말랑 Text2Epub", "url": "https://hossam.kr/apps/mallang-text2epub/", "note": "text-to-epub 스킬이 쓰는 전자책 변환 프로그램입니다."},
     {"name": "말랑말랑 SoriAmp", "url": "https://hossam.kr/apps/mallang-soriamp/", "note": "youtube-download 스킬이 쓰는 음악 플레이어입니다."},
-    {"name": "Hossam Repo Sync", "url": "https://hossam.kr/apps/hossam-repo-sync/", "note": "여러 컴퓨터의 git 저장소를 한 화면에서 맞추는 프로그램입니다."},
+    {"name": "말랑말랑 Repo Sync", "url": "https://hossam.kr/apps/mallang-repo-sync/", "note": "여러 컴퓨터의 git 저장소를 한 화면에서 맞추는 프로그램입니다."},
     {"name": "Attention-kind-cards", "url": "https://github.com/leekh4232/attention-kind-cards", "note": "긴 답변을 짧은 카드로 나눠 읽기 쉽게 하는 Claude Code 출력 스타일입니다. alexgreensh/attention-span을 고쳐 만들었으며 라이선스는 AGPL 3.0입니다."}
   ],
   "skills": [
@@ -298,7 +298,7 @@
       "input": ["다른 컴퓨터에서 만든 인계 자료"], "output": ["이어서 일할 수 있는 작업 환경", "재개한 일과 보류한 일의 정리"],
       "env": "Claude Code, macOS와 Windows",
       "origin": {"type": "own"},
-      "tools": [{"name": "Hossam Repo Sync", "url": "https://hossam.kr/apps/hossam-repo-sync/", "note": "저장소의 최신 변경을 받는, 직접 만들어 공개한 프로그램"}]
+      "tools": [{"name": "말랑말랑 Repo Sync", "url": "https://hossam.kr/apps/mallang-repo-sync/", "note": "저장소의 최신 변경을 받는, 직접 만들어 공개한 프로그램"}]
     },
     {
       "name": "temp-cleanup", "title": "임시 파일 정리", "group": "work", "command": "/cleanup",
