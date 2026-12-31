@@ -40,7 +40,7 @@
     <p class="lead">접속이 안 되는 포트 번호를 넣으면 프로그램, 포트 규칙, 앱 방화벽 가운데 어디서 막혔는지 차례로 확인합니다. 맥과 윈도우의 방화벽 설정도 같은 화면에서 보고 바꿀 수 있습니다.</p>
     <p class="get">
       <a class="btn" href="#install">내려받기</a>
-      <span>무료, 최신판 0.1.5<br>macOS 13 이상, Windows 10 이상 64비트<br><a href="manual.html">그림으로 따라 하는 사용법</a></span>
+      <span>무료, 최신판 0.1.5<br>macOS 13 이상(Apple Silicon), Windows 10 이상 64비트<br><a href="manual.html">그림으로 따라 하는 사용법</a></span>
     </p>
     <figure>
       <div class="shot" tabindex="0" role="group" aria-label="원인 찾기 화면"><picture>
@@ -119,7 +119,7 @@
         <div><dt>JSON 결과</dt><dd><code>hossam-firewall</code> 명령은 한 가지 일을 하고 결과를 JSON으로 냅니다. Claude Code처럼 터미널 명령을 쓰는 AI에게 맡길 수 있습니다.<pre>hossam-firewall diagnose 8080</pre></dd></div>
         <div><dt>사람의 승인</dt><dd>명령으로 바꿀 때도 화면에 뜨는 관리자 인증 창에서 60초 안에 승인해야 합니다. 보호 대상을 막는 변경은 거절합니다.</dd></div>
         <div><dt>명령 설치</dt><dd>앱과 따로 설치합니다. 맥에서는 설치한 뒤와 새 버전으로 올린 뒤에 둘째 명령을 한 번씩 실행합니다.<pre>brew install --cask leekh4232/tap/hossam-firewall-cli
-xattr -d com.apple.quarantine "$(brew --prefix)/bin/hossam-firewall"</pre> 윈도우에서는 아래 <a href="#install">설치</a>의 방법으로 Scoop과 Hossam 앱 목록을 준비한 뒤 실행합니다.<pre>scoop install hossam/hossam-firewall-cli</pre> 직접 받으려면 <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-arm64.zip">맥 Apple Silicon</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-x64.zip">맥 Intel</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-windows-x64.zip">윈도우</a>용이 있고, 쓰는 법은 <a href="https://github.com/leekh4232/hossam-firewall#명령">README</a>에 있습니다.</dd></div>
+xattr -d com.apple.quarantine "$(brew --prefix)/bin/hossam-firewall"</pre> 윈도우에서는 아래 <a href="#install">설치</a>의 방법으로 Scoop과 Hossam 앱 목록을 준비한 뒤 실행합니다.<pre>scoop install hossam/hossam-firewall-cli</pre> 직접 받으려면 <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-macos-arm64.zip">맥 Apple Silicon</a>, <a href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-cli-windows-x64.zip">윈도우</a>용이 있고, 쓰는 법은 <a href="https://github.com/leekh4232/hossam-firewall#명령">README</a>에 있습니다.</dd></div>
       </dl>
     </section>
   </div>
@@ -131,7 +131,7 @@ xattr -d com.apple.quarantine "$(brew --prefix)/bin/hossam-firewall"</pre> 윈�
     </div>
     <dl>
       <div><dt>확인한 것</dt><dd>맥과 윈도우에서 화면 7개, 관리자 승인과 취소, 시험 포트 닫기·열기, 앱 허용·차단과 각각의 되돌리기를 확인했습니다. 가상 컴퓨터(macOS 27.3.1, Windows 11)에서는 재부팅 뒤의 규칙과 접속이 끊겼을 때 되돌리는 방법을, 맥에서는 방화벽 켜기·끄기, 모두 차단, 은신 모드, 명령을 <code>sudo</code>로 실행한 뒤의 앱 동작도 확인했습니다.</dd></div>
-      <div><dt>확인하지 못한 것</dt><dd>윈도우에서 지금 쓰는 네트워크 프로필의 방화벽 켜기·끄기, 불편한 점 보내기의 실제 등록, 인텔 맥에서의 실행은 확인하지 못했습니다. 자세한 목록은 <a href="manual.html#unverified">사용법</a>에 있습니다.</dd></div>
+      <div><dt>확인하지 못한 것</dt><dd>윈도우에서 지금 쓰는 네트워크 프로필의 방화벽 켜기·끄기, 불편한 점 보내기의 실제 등록은 확인하지 못했습니다. 자세한 목록은 <a href="manual.html#unverified">사용법</a>에 있습니다.</dd></div>
     </dl>
   </section>
 
@@ -142,7 +142,7 @@ xattr -d com.apple.quarantine "$(brew --prefix)/bin/hossam-firewall"</pre> 윈�
       <div class="os">
         <div>
           <h3>macOS</h3>
-          <p class="need">macOS 13 이상</p>
+          <p class="need">macOS 13 이상, Apple Silicon 맥(M1 이후). Intel 맥은 지원하지 않습니다.</p>
           <p><a href="https://brew.sh/">Homebrew</a>로 설치하는 방법을 권합니다. Homebrew가 없으면 터미널에서 아래 명령으로 먼저 설치하고, 끝에 나오는 「Next steps」의 명령까지 실행합니다.</p>
           <pre>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</pre>
           <p>이어서 아래 두 명령을 차례로 실행합니다. 둘째 명령은 Apple 서명이 없는 앱이라 처음 열 때 생기는 차단을 풉니다. macOS의 확인을 건너뛰므로 이 방법으로 받은 앱에만 쓰세요.</p>
@@ -153,7 +153,6 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Firewall.app"</pre>
           <p><b>직접 내려받기</b></p>
           <p class="files">
             <a class="btn" href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-macos-arm64.zip">Apple Silicon용 받기</a>
-            <a class="btn" href="https://github.com/leekh4232/hossam-firewall/releases/latest/download/hossam-firewall-macos-x64.zip">Intel용 받기</a>
           </p>
           <ol>
             <li>압축을 풀고 <code>Hossam Firewall.app</code>을 응용 프로그램 폴더로 옮깁니다.</li>
