@@ -34,11 +34,11 @@
       "name": "말랑말랑 Analysis 스튜디오",
       "tagline": "묻고 답하는 데이터 분석",
       "studio": true,
-      "summary": "Claude나 ChatGPT와 묻고 답하며 내가 만든 helpers 라이브러리로 데이터를 분석하는 macOS·Windows용 플러그인으로, 품질 점검부터 해석까지 방향이 갈리는 곳마다 권장 답과 까닭을 보고 직접 고를 수 있습니다(연속형 예측 지원).",
+      "summary": "Claude나 Codex와 묻고 답하며 수업에서 만든 내 helpers로 데이터를 분석하는 macOS·Windows 앱으로, 예측·분류·군집·시계열을 다루고 방향이 갈리는 곳마다 권장 답과 까닭을 보고 직접 고를 수 있습니다.",
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "url": "https://hossam.kr/apps/mallang-analysis-studio/",
-      "image": "https://hossam.kr/assets/apps/hossam-analysis-studio.jpg"
+      "image": "https://hossam.kr/assets/apps/mallang-analysis-studio.jpg"
     },
     {
       "name": "말랑말랑 Idea 스튜디오",
