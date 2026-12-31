@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-mallang="lecture">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,8 +16,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../mallang/mallang.css">
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
 <link rel="stylesheet" href="../hossam-nav.css">
@@ -26,110 +26,110 @@
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
 <nav class="hossam-nav" data-app="mallang-lecture-studio" aria-label="호쌤 사이트"><div class="wrap"><a href="https://hossam.kr/">hossam.kr</a><a href="https://blog.hossam.kr/">블로그</a></div></nav>
-<header class="bar">
-  <div class="wrap">
-    <a class="name" href="#main"><img src="icon.png" width="34" height="34" alt="">말랑말랑 Lecture 스튜디오</a>
-    <nav aria-label="페이지 안">
-      <a href="#auto">AI 강의 생성</a>
-      <a href="#project">직접 강의</a>
-      <a href="#video">영상</a>
-      <a href="#tools">수업 도구</a>
-      <a href="#editions">PC판·Android판</a>
-      <a href="#status">확인 상태</a>
-      <a href="manual.html">사용법</a>
-    </nav>
-  </div>
+<header class="wrap top">
+  <a class="ml-name" href="#main">말랑말랑 Lecture 스튜디오</a>
+  <nav aria-label="페이지 안">
+    <a href="#auto">AI 강의 생성</a>
+    <a href="#project">직접 강의</a>
+    <a href="#video">영상</a>
+    <a href="#tools">수업 도구</a>
+    <a href="#editions">PC판·Android판</a>
+    <a href="#status">확인 상태</a>
+    <a href="manual.html">사용법</a>
+  </nav>
 </header>
 
 <main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <div class="intro">
-        <div class="words">
-          <h1>AI와 대화하면서<br>만드는 강의</h1>
-          <p class="lead">Claude나 Codex에게 말로 부탁하면 교안에 대본, 음성, 판서를 더해 강의 영상으로 만듭니다. 강의실에서는 PDF, Slidev, html, md, ipynb 교안을 열어 판서하고 녹화합니다. AI와 대화는 PC판에서만 됩니다.</p>
-          <p class="policy"><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong> 공개 내려받기와 판매는 하지 않습니다. 이 앱을 만드는 방법과 소스 코드는 강의 교안에서 다룹니다. PDF 엔진 MuPDF 때문에 AGPL-3.0을 따르며, AGPL이 보장하는 권리는 제한하지 않습니다.</p>
-        </div>
-        <figure class="shot">
-          <picture>
-            <source media="(max-width: 44rem)" srcset="img/project-phone.webp" width="1080" height="1056">
-            <img src="img/project.webp" srcset="img/project-900.webp 900w, img/project.webp 1600w" sizes="(max-width: 68rem) 100vw, 62vw" width="1600" height="1035" fetchpriority="high" alt="수업을 다듬는 PC판의 편집 화면. 가운데에 막대그래프 슬라이드와 빨간 화살표 판서가 있고, 아래 타임라인에 교안, 목소리, 판서가 시간 순서로 놓여 있음">
-          </picture>
-          <figcaption>녹화한 수업을 자르고 판서를 더하는 PC판의 편집 화면</figcaption>
-        </figure>
-        <div class="soon">
-          <a class="go" href="manual.html">그림으로 보는 사용법</a>
-          <p><strong>설치 파일 준비 중</strong> 첫 배포 전입니다. 배포를 시작하면 강의에서 드립니다.</p>
-        </div>
+  <section class="wrap hero">
+    <div class="words">
+      <h1>AI와 대화하면서<br>만드는 강의</h1>
+      <div>
+        <p class="lead">Claude나 Codex에게 말로 부탁하면 교안에 대본, 음성, 판서를 더해 강의 영상으로 만듭니다. 강의실에서는 PDF, Slidev, html, md, ipynb 교안을 열어 판서하고 녹화합니다. AI와 대화는 PC판에서만 됩니다.</p>
+        <div class="go"><a class="ml-btn" href="manual.html">그림으로 보는 사용법</a><a class="ml-btn quiet" href="#demo">강의 영상 예시</a></div>
       </div>
-
-      <div class="usage" id="usage">
-        <div>
-          <h2>AI 사용량은<br>직접 맡길 때의 <b>약 1/10</b></h2>
-          <p>같은 강의 영상도 Claude Code에게 처음부터 만들어 달라고 하면, AI가 음성과 화면을 잇는 프로그램까지 짜고 고칩니다. 말랑말랑 Lecture 스튜디오에서는 AI가 대본과 판서만 쓰고, 음성과 영상은 앱이 컴퓨터에서 만듭니다.</p>
-        </div>
-        <dl>
-          <div><dt>Claude Code에게 직접 맡기기</dt><dd><i style="width:100%"></i><b>10</b><span>대본, 판서, 음성 연결, 화면 합치기, 오류 고치기까지 모두 AI</span></dd></div>
-          <div class="app"><dt>말랑말랑 Lecture 스튜디오로 만들기</dt><dd><i style="width:10%"></i><b>약 1</b><span>대본과 판서만 AI, 음성과 자막과 영상은 앱</span></dd></div>
-        </dl>
-        <div class="per">
-          <h3>강의 한 편에 드는 AI 사용량</h3>
-          <p><b>약 27만 토큰</b><span>20쪽 PDF, 9분 강의<br>Codex, 실제 기록</span></p>
-          <p><b>약 55만 토큰</b><span>30쪽 Slidev, 14분 강의<br>Claude Sonnet 5.6, 실제 기록</span></p>
-          <p><b>0 토큰</b><span>음성, 자막, 영상 만들기<br>AI 대신 내 컴퓨터에서 처리</span></p>
-        </div>
-        <p class="fine">14분 강의의 값은 103개 장면의 대본과 판서를 쓰고 앱의 검사에서 나온 곳을 고칠 때까지 잰 양입니다. 이 가운데 약 37만은 앞의 내용을 다시 읽는 값싼 토큰이고, 새로 읽고 쓰는 토큰은 약 18만입니다. 시험을 준비할 때 강의 주제를 빠뜨려 검사가 되풀이된 약 162만 토큰은 넣지 않았습니다.</p>
-        <p class="fine">「약 1/10」은 준비된 교안으로 10분 안팎의 강의 한 편을 만들 때의 대략적인 추정치이며, 같은 조건에서 비교한 시험 결과가 아닙니다. 실제 기록에서 앱은 20쪽 PDF로 9분 강의를 만들며 약 27만 토큰을 썼고(Codex), Claude Code로 10분 영상을 직접 만든 작업은 화면 효과와 수정까지 약 3,600만 토큰을 썼습니다. 직접 만든 쪽은 대부분이 앞의 대화를 다시 읽는 값싼 토큰이고 일도 더 많았으므로, 간단한 작업까지 생각해 차이를 10배로 낮춰 잡았습니다. AI 모델, 교안, 고치는 횟수에 따라 달라집니다.</p>
-      </div>
-
-      <div class="demo" id="demo">
-        <div class="script" aria-live="off">
-          <p class="who">AI가 만드는 강의 파일</p>
-          <ol>
-            <li data-at="0"><button type="button">
-              <b>장면 1</b>
-              <span class="say">표준편차는 왜 편차를 제곱할까요?</span>
-              <span class="mark">1쪽, 「왜 제곱할까요?」에 밑줄</span>
-            </button></li>
-            <li data-at="4.2"><button type="button">
-              <b>장면 2</b>
-              <span class="say">평균에서 얼마나 떨어졌는지를 편차라고 합니다.</span>
-              <span class="mark">2쪽, 「평균보다 큰 값과 작은 값」에 형광펜</span>
-            </button></li>
-            <li data-at="8.6"><button type="button">
-              <b>장면 3</b>
-              <span class="say">그대로 더하면 항상 0이 되어 버립니다.</span>
-              <span class="mark">2쪽 첫 클릭, 「편차의 합 = 0」에 동그라미</span>
-            </button></li>
-            <li data-at="12.8"><button type="button">
-              <b>장면 4</b>
-              <span class="say">그래서 제곱해서 더한 뒤 제곱근을 씌웁니다. numpy에서는 한 줄입니다.</span>
-              <span class="mark">3쪽, 「np.std(x)」에 네모</span>
-            </button></li>
-          </ol>
-        </div>
-        <figure class="film">
-          <p class="who">앱이 만든 강의 영상</p>
-          <video id="film" src="img/lecture.mp4" poster="img/lecture.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="표준편차를 설명하는 슬라이드 위에 밑줄, 형광펜, 동그라미, 네모가 차례로 그려지는 강의 영상"></video>
-          <div class="run">
-            <button type="button" id="play">재생</button>
-            <div class="line" aria-hidden="true"><i id="head"></i></div>
-          </div>
-          <figcaption>시험용으로 직접 만든 교안을 macOS의 PC판이 MP4로 만든 결과입니다. 이 예시에는 음성을 넣지 않았습니다.</figcaption>
-        </figure>
-      </div>
+    </div>
+    <figure class="scene">
+      <div class="ml-jelly"></div>
+      <a href="img/project.webp"><img class="ml-shot" src="img/project.webp" srcset="img/project-900.webp 900w, img/project.webp 1600w" sizes="(max-width: 1300px) 95vw, 1240px" width="1600" height="1035" fetchpriority="high" alt="수업을 다듬는 PC판의 편집 화면. 가운데에 막대그래프 슬라이드와 빨간 화살표 판서가 있고, 아래 타임라인에 교안, 목소리, 판서가 시간 순서로 놓여 있음"></a>
+      <figcaption>녹화한 수업을 자르고 판서를 더하는 PC판의 편집 화면입니다. 이 페이지의 화면 그림은 누르면 크게 열립니다.</figcaption>
+    </figure>
+    <div class="notice">
+      <p><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong> 공개 내려받기와 판매는 하지 않습니다. 이 앱을 만드는 방법과 소스 코드는 강의 교안에서 다룹니다. PDF 엔진 MuPDF 때문에 AGPL-3.0을 따르며, AGPL이 보장하는 권리는 제한하지 않습니다.</p>
+      <p><strong>설치 파일 준비 중</strong> 첫 배포 전입니다. 배포를 시작하면 강의에서 드립니다. 설치하는 방법은 <a href="manual.html#install">사용법의 준비물과 설치</a>에 미리 적어 두었습니다.</p>
     </div>
   </section>
 
-  <section class="auto" id="auto">
+  <section class="wrap" id="demo">
+    <h2>대본과 판서로 만든 강의 영상</h2>
+    <p class="lead">AI가 장면마다 할 말과 판서를 정하면, 앱이 그대로 영상을 만듭니다. 장면을 누르면 영상이 그곳부터 재생됩니다.</p>
+    <div class="demo">
+      <div class="script" aria-live="off">
+        <p class="who">AI가 만드는 강의 파일</p>
+        <ol>
+          <li data-at="0"><button type="button" class="ml-option">
+            <b>장면 1</b>
+            <span class="say">표준편차는 왜 편차를 제곱할까요?</span>
+            <span class="mark">1쪽, 「왜 제곱할까요?」에 밑줄</span>
+          </button></li>
+          <li data-at="4.2"><button type="button" class="ml-option">
+            <b>장면 2</b>
+            <span class="say">평균에서 얼마나 떨어졌는지를 편차라고 합니다.</span>
+            <span class="mark">2쪽, 「평균보다 큰 값과 작은 값」에 형광펜</span>
+          </button></li>
+          <li data-at="8.6"><button type="button" class="ml-option">
+            <b>장면 3</b>
+            <span class="say">그대로 더하면 항상 0이 되어 버립니다.</span>
+            <span class="mark">2쪽 첫 클릭, 「편차의 합 = 0」에 동그라미</span>
+          </button></li>
+          <li data-at="12.8"><button type="button" class="ml-option">
+            <b>장면 4</b>
+            <span class="say">그래서 제곱해서 더한 뒤 제곱근을 씌웁니다. numpy에서는 한 줄입니다.</span>
+            <span class="mark">3쪽, 「np.std(x)」에 네모</span>
+          </button></li>
+        </ol>
+      </div>
+      <figure class="film">
+        <p class="who">앱이 만든 강의 영상</p>
+        <video class="ml-shot" id="film" src="img/lecture.mp4" poster="img/lecture.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="표준편차를 설명하는 슬라이드 위에 밑줄, 형광펜, 동그라미, 네모가 차례로 그려지는 강의 영상"></video>
+        <div class="run">
+          <button class="ml-btn" type="button" id="play">재생</button>
+          <div class="line" aria-hidden="true"><i id="head"></i></div>
+        </div>
+        <figcaption>시험용으로 직접 만든 교안을 macOS의 PC판이 MP4로 만든 결과입니다. 이 예시에는 음성을 넣지 않았습니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="usage">
+    <div class="usage">
+      <div>
+        <h2>AI 사용량은<br>직접 맡길 때의 <b>약 1/10</b></h2>
+        <p>같은 강의 영상도 Claude Code에게 처음부터 만들어 달라고 하면, AI가 음성과 화면을 잇는 프로그램까지 짜고 고칩니다. 말랑말랑 Lecture 스튜디오에서는 AI가 대본과 판서만 쓰고, 음성과 영상은 앱이 컴퓨터에서 만듭니다.</p>
+      </div>
+      <dl>
+        <div><dt>Claude Code에게 직접 맡기기</dt><dd><i style="width:100%"></i><b>10</b><span>대본, 판서, 음성 연결, 화면 합치기, 오류 고치기까지 모두 AI</span></dd></div>
+        <div class="app"><dt>말랑말랑 Lecture 스튜디오로 만들기</dt><dd><i style="width:10%"></i><b>약 1</b><span>대본과 판서만 AI, 음성과 자막과 영상은 앱</span></dd></div>
+      </dl>
+    </div>
+    <div class="per">
+      <h3>강의 한 편에 드는 AI 사용량</h3>
+      <p><b>약 27만 토큰</b><span>20쪽 PDF, 9분 강의<br>Codex, 실제 기록</span></p>
+      <p><b>약 55만 토큰</b><span>30쪽 Slidev, 14분 강의<br>Claude Sonnet 5.6, 실제 기록</span></p>
+      <p><b>0 토큰</b><span>음성, 자막, 영상 만들기<br>AI 대신 내 컴퓨터에서 처리</span></p>
+    </div>
+    <p class="fine usage-note">14분 강의의 값은 103개 장면의 대본과 판서를 쓰고 앱의 검사에서 나온 곳을 고칠 때까지 잰 양입니다. 이 가운데 약 37만은 앞의 내용을 다시 읽는 값싼 토큰이고, 새로 읽고 쓰는 토큰은 약 18만입니다. 시험을 준비할 때 강의 주제를 빠뜨려 검사가 되풀이된 약 162만 토큰은 넣지 않았습니다.</p>
+    <p class="fine usage-note">「약 1/10」은 준비된 교안으로 10분 안팎의 강의 한 편을 만들 때의 대략적인 추정치이며, 같은 조건에서 비교한 시험 결과가 아닙니다. 실제 기록에서 앱은 20쪽 PDF로 9분 강의를 만들며 약 27만 토큰을 썼고(Codex), Claude Code로 10분 영상을 직접 만든 작업은 화면 효과와 수정까지 약 3,600만 토큰을 썼습니다. 직접 만든 쪽은 대부분이 앞의 대화를 다시 읽는 값싼 토큰이고 일도 더 많았으므로, 간단한 작업까지 생각해 차이를 10배로 낮춰 잡았습니다. AI 모델, 교안, 고치는 횟수에 따라 달라집니다.</p>
+  </section>
+
+  <section id="auto">
     <div class="wrap">
-      <div class="top">
+      <div class="part">
         <div>
           <h2>교안 하나로 끝내는<br>AI 강의 자동 생성</h2>
           <p class="lead">말랑말랑 Lecture 스튜디오는 교안을 보여 주는 데서 끝나지 않습니다. 수업에 쓰던 교안을 고르고 「영상까지 만들기」를 한 번 누르면, 대본과 판서부터 음성, 자막, 영상까지 이어서 만듭니다. 선생님은 다 된 강의를 보고 승인하면 됩니다.</p>
         </div>
         <figure>
-          <img src="img/auto.webp" width="1000" height="540" loading="lazy" alt="강의 영상 만들기의 진행 화면. 음성 모델 받기와 대본과 판서는 끝났고, 음성을 40문장 가운데 16문장까지 만들었으며, 강의 파일과 영상이 기다리고 있음">
+          <a href="img/manual/pc-auto-run.webp"><img class="ml-shot" src="img/manual/pc-auto-run.webp" width="1600" height="1000" loading="lazy" alt="강의 영상 만들기의 진행 화면. 위에 도구 줄이 있고, 음성 모델 받기와 대본과 판서는 끝났으며, 음성을 40문장 가운데 15문장까지 만들었고, 강의 파일과 영상이 기다리고 있음"></a>
           <figcaption>단계마다 걸린 시간과 남은 시간을 보여 주는 PC판 화면</figcaption>
         </figure>
       </div>
@@ -146,7 +146,7 @@
       </dl>
       <p class="fine">Mac Studio(M2 Ultra)에서 한 번씩 잰 시간입니다. 교안과 컴퓨터, 고른 AI에 따라 달라지고, 준비된 목소리를 처음 쓸 때는 음성 모델(5.1GB)을 받는 시간이 더 걸립니다.</p>
       <dl class="rows">
-        <div><dt>대화로 맡기기</dt><dd>PC판 도구 줄의 「AI와 대화」를 누르면 컴퓨터에 설치한 Claude나 Codex가 열립니다. 그 대화에서 강의 영상 만들기를 부탁할 수 있고, 앱은 시작하기 전에 허락을 받습니다. 환경 설정에서 「강의 파일」을 켜야 합니다.</dd></div>
+        <div><dt>대화로 맡기기</dt><dd>PC판 도구 줄의 「AI와 대화」를 누르면 컴퓨터에 설치한 Claude나 Codex가 열립니다. 그 대화에서 강의 영상 만들기를 부탁할 수 있고, 앱은 시작하기 전에 허락을 받습니다. 환경 설정에서 「강의 파일」을 켜야 합니다. AI와 함께 쓸 때는 Claude 데스크톱 환경을 권장합니다.</dd></div>
         <div><dt>대본이 되는 슬라이드 노트</dt><dd>Slidev 교안에 슬라이드 노트가 있으면 그 말을 그대로 대본으로 씁니다. 노트가 없는 쪽은 AI가 새로 씁니다.</dd></div>
         <div><dt>영상에서도 움직이는 슬라이드</dt><dd>Slidev의 클릭 단계, 코드 강조, 쪽 넘김 효과, 움직이는 배경이 만든 영상에도 담깁니다.</dd></div>
         <div><dt>고를 수 있는 목소리</dt><dd>준비된 목소리, 내 목소리를 본뜬 음성, 직접 녹음 가운데 고릅니다. 앞의 두 음성은 컴퓨터 안에서 만듭니다.</dd></div>
@@ -157,17 +157,19 @@
     </div>
   </section>
 
-  <section class="video project" id="project">
+  <section id="project">
     <div class="wrap">
-      <div class="side">
+      <div class="part flip">
+      <div>
         <h2>직접 강의해서 만들기</h2>
         <p class="lead">새 프로젝트에 교안을 넣고 「녹화 시작」을 누른 뒤 평소처럼 강의하세요. 말과 판서, 쪽을 넘긴 때가 그대로 강의가 됩니다. 녹화한 뒤에는 편집 화면에서 자르고 고칩니다.</p>
         <p class="fine">PC판에서 됩니다. 따라 하는 방법은 사용법의 <a href="manual.html#pc-m1">프로젝트 실습</a>에 있습니다.</p>
       </div>
       <figure>
-        <img src="img/manual/pm-rec-pen.webp" width="1600" height="1035" loading="lazy" alt="강의를 녹화하는 PC판 화면. 가운데 교안의 제목 아래에 밑줄을 그었고, 펜에 1번, 다음 쪽 단추에 2번, 다음 장면 미리 보기에 3번이 붙어 있음">
+        <a href="img/manual/pm-rec-pen.webp"><img class="ml-shot" src="img/manual/pm-rec-pen.webp" width="1600" height="1035" loading="lazy" alt="강의를 녹화하는 PC판 화면. 가운데 교안의 제목 아래에 밑줄을 그었고, 펜에 1번, 다음 쪽 단추에 2번, 다음 장면 미리 보기에 3번이 붙어 있음"></a>
         <figcaption>교안을 넘기며 녹화하는 PC판 화면. 펜(1), 다음 쪽(2), 다음 장면 미리 보기(3)</figcaption>
       </figure>
+      </div>
       <dl class="rows">
         <div><dt>말과 판서의 녹화</dt><dd>펜으로 쓴 획을 쓴 순서와 빠르기 그대로 담습니다. 녹화 단추와 강사 노트는 영상에 나오지 않습니다.</dd></div>
         <div><dt>틀린 곳만 다시</dt><dd>한 장면이나 고른 구간만 다시 녹음하고, 장면 사이에 끼워 녹음합니다. 말한 구간을 잘라 내고, 말 없는 곳을 찾아 줄입니다.</dd></div>
@@ -178,17 +180,19 @@
     </div>
   </section>
 
-  <section class="video" id="video">
+  <section id="video">
     <div class="wrap">
-      <div class="side">
+      <div class="part">
+      <div>
         <h2>강의 영상 만들기</h2>
         <p class="lead">재생해서 본 화면이 영상에 그대로 담깁니다. 고칠 장면이 있으면 그 장면의 대본과 음성만 다시 만들면 됩니다.</p>
         <p class="fine">PDF, 빌드한 Slidev, html, md, ipynb 강의가 두 판에서 모두 됩니다. Slidev md 강의는 PC판에서만 됩니다.</p>
       </div>
       <figure>
-        <img src="img/play.webp" srcset="img/play-900.webp 900w, img/play.webp 1600w" sizes="(max-width: 60rem) 100vw, 58vw" width="1600" height="1035" loading="lazy" alt="강의 파일을 연 PC판 화면. 막대그래프 옆 「편차의 합 = 0」에 빨간 동그라미가 그려져 있고, 아래에 자막과 재생 단추, 장면 고르기, 「영상 만들기」 단추가 있음">
+        <a href="img/play.webp"><img class="ml-shot" src="img/play.webp" srcset="img/play-900.webp 900w, img/play.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1035" loading="lazy" alt="강의 파일을 연 PC판 화면. 막대그래프 옆 「편차의 합 = 0」에 빨간 동그라미가 그려져 있고, 아래에 자막과 재생 단추, 장면 고르기, 「영상 만들기」 단추가 있음"></a>
         <figcaption>강의 파일을 재생하는 PC판 화면</figcaption>
       </figure>
+      </div>
       <dl class="rows">
         <div><dt>글을 따라가는 판서</dt><dd>판서는 화면의 좌표가 아니라 글이나 그림을 가리킵니다. 형광펜, 밑줄, 동그라미, 네모, 화살표를 쓰고, 빈 자리에는 손글씨를 씁니다.</dd></div>
         <div><dt>만들기 전 검사</dt><dd>없는 쪽, 찾지 못한 글, 빠진 음성을 장면 이름과 함께 모두 알려 줍니다. 오류가 있으면 영상을 만들지 않습니다.</dd></div>
@@ -203,9 +207,9 @@
       <h2>수업에서 바로 쓰는 도구</h2>
       <p class="lead">강의 파일이 없어도 교안을 열어 쓰고, 그 수업을 녹화할 수 있습니다.</p>
 
-      <article>
+      <article class="part flip">
         <figure>
-          <img src="img/md.webp" srcset="img/md-900.webp 900w, img/md.webp 1600w" sizes="(max-width: 60rem) 100vw, 58vw" width="1600" height="1035" loading="lazy" alt="PC판에서 연 마크다운 실습 교안. 코드 블록과 표가 보이고 위에 펜, 형광펜, 색, 굵기 도구가 한 줄로 있음">
+          <a href="img/md.webp"><img class="ml-shot" src="img/md.webp" srcset="img/md-900.webp 900w, img/md.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1035" loading="lazy" alt="PC판에서 연 마크다운 실습 교안. 코드 블록과 표가 보이고 위에 펜, 형광펜, 색, 굵기 도구가 한 줄로 있음"></a>
           <figcaption>마크다운 교안을 연 PC판 화면</figcaption>
         </figure>
         <div>
@@ -214,9 +218,9 @@
         </div>
       </article>
 
-      <article class="flip">
+      <article class="part">
         <figure>
-          <img src="img/pen.webp" srcset="img/pen-900.webp 900w, img/pen.webp 1600w" sizes="(max-width: 60rem) 100vw, 58vw" width="1600" height="1000" loading="lazy" alt="Android판에서 연 PDF 교안. 제목에 빨간 밑줄, 본문에 파란 형광펜, 그래프 제목에 동그라미가 그려져 있음">
+          <a href="img/pen.webp"><img class="ml-shot" src="img/pen.webp" srcset="img/pen-900.webp 900w, img/pen.webp 1600w" sizes="(max-width: 1080px) 95vw, 740px" width="1600" height="1000" loading="lazy" alt="Android판에서 연 PDF 교안. 제목에 빨간 밑줄, 본문에 파란 형광펜, 그래프 제목에 동그라미가 그려져 있음"></a>
           <figcaption>PDF에 판서한 Android판 화면(에뮬레이터)</figcaption>
         </figure>
         <div>
@@ -226,7 +230,7 @@
         </div>
       </article>
 
-      <article class="plain">
+      <div class="pair">
         <div>
           <h3>화면 녹화</h3>
           <p>수업 화면을 마이크, 기기 소리와 함께 MP4로 녹화합니다. 잠시 멈춘 시간은 영상에서 빠집니다.</p>
@@ -235,11 +239,11 @@
           <h3>화면 방송</h3>
           <p>PC판에서 같은 네트워크의 학생에게 화면을 보냅니다. 학생은 프로그램 없이 브라우저로 봅니다.</p>
         </div>
-      </article>
+      </div>
     </div>
   </section>
 
-  <section class="editions" id="editions">
+  <section id="editions">
     <div class="wrap">
       <h2>PC판과 Android판</h2>
       <table>
@@ -265,11 +269,9 @@
 
   <section class="status" id="status">
     <div class="wrap">
-      <div>
-        <h2>확인 상태</h2>
-        <p class="lead">첫 배포를 준비하는 0.1.0입니다. 확인하지 않은 것도 그대로 적었습니다.</p>
-        <p class="fine">2026년 12월 30일 기준입니다.</p>
-      </div>
+      <h2>확인 상태</h2>
+      <p class="lead">첫 배포를 준비하는 0.1.0입니다. 확인하지 않은 것도 그대로 적었습니다.</p>
+      <p class="fine">2026년 12월 30일 기준입니다.</p>
       <dl class="rows">
         <div><dt>AI 강의 자동 생성</dt><dd>macOS에서 PDF, Slidev, md, ipynb 교안으로 영상까지 만들었습니다. 빌드한 Slidev가 아닌 html 교안과 Windows에서는 아직 확인하지 않았습니다.</dd></div>
         <div><dt>직접 강의</dt><dd>macOS에서 시험용 소리와 펜 입력으로 녹화, 편집, 저장, 영상 만들기를 확인했습니다. 사람이 마이크에 대고 한 강의는 확인하지 않았습니다.</dd></div>
@@ -283,11 +285,24 @@
       </dl>
     </div>
   </section>
+
+  <section class="family" aria-labelledby="family">
+    <div class="wrap">
+      <h2 id="family">말랑말랑 AI 스튜디오</h2>
+      <ul>
+        <li data-mallang="idea"><a class="ml-name" href="../mallang-idea-studio/">말랑말랑<br>Idea 스튜디오</a><span>대화로 만드는 개발요청서</span></li>
+        <li data-mallang="hwp"><a class="ml-name" href="../mallang-hwp-studio/">말랑말랑<br>HWP 스튜디오</a><span>대화로 쓰는 한글 문서</span></li>
+        <li data-mallang="slidev"><span class="ml-name">말랑말랑<br>Slidev 스튜디오</span><span>대화로 만드는 발표 자료</span></li>
+        <li data-mallang="lecture"><a class="ml-name" href="../mallang-lecture-studio/" aria-current="page">말랑말랑<br>Lecture 스튜디오</a><span>교안을 강의 영상으로</span></li>
+        <li data-mallang="analysis"><a class="ml-name" href="../mallang-analysis-studio/">말랑말랑<br>Analysis 스튜디오</a><span>묻고 답하는 데이터 분석</span></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>© 2026 이광호. 개인이 만든 프로그램이며 Microsoft, Apple, Google, Slidev의 공식 제품이 아닙니다. 이 페이지는 방문 기록을 모으지 않습니다. 글꼴은 SUITE와 Pretendard를 <a href="fonts/OFL.txt">OFL 라이선스</a>에 따라 고쳐 담았습니다. <a href="privacy.html">개인정보처리방침</a></p>
+    <p>© 2026 이광호. 개인이 만든 프로그램이며 Microsoft, Apple, Google, Slidev의 공식 제품이 아닙니다. 이 페이지는 방문 기록을 모으지 않습니다. 글꼴은 Pretendard를 <a href="fonts/OFL.txt">OFL 라이선스</a>에 따라 고쳐 담았고, 프로그램 이름에는 Jua를 씁니다. <a href="privacy.html">개인정보처리방침</a></p>
   </div>
 </footer>
 
