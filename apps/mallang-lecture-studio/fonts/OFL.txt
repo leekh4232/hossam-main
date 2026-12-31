@@ -1,8 +1,4 @@
-display.woff2: SUITE(굵기 800)에서 이 페이지에 쓰는 글자만 담고 이름을 HLS Display로 바꾼 글꼴
 body.woff2: Pretendard Variable에서 이 페이지에 쓰는 글자만 담고 이름을 HLS Body로 바꾼 글꼴
-
-Copyright (c) 2023, SUNN (http://sun.fo/suite),
-with Reserved Font Name SUITE.
 
 Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
 with Reserved Font Name Pretendard.
