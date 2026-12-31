@@ -28,7 +28,7 @@
 }
 .hossam-nav a:hover { color: inherit; text-decoration: underline; }
 
-/* firewall, app-manager, idea-board는 머리의 배경 안에 들어가므로 그 색을 그대로 물려받는다. */
+/* firewall, app-manager는 머리의 배경 안에 들어가므로 그 색을 그대로 물려받는다. */
 [data-app="hossam-pdf-viewer"] { --nav-bg: var(--bg); --nav-ink: var(--ink-2); --nav-line: var(--line); }
 [data-app="hossam-md-viewer"] { --nav-ink: var(--sub); --nav-line: var(--line); }
 [data-app="hossam-notepdf"],

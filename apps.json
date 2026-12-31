@@ -202,17 +202,6 @@
       "image": "https://hossam.kr/assets/apps/hossam-notebook-theme.jpg"
     },
     {
-      "name": "Hossam Idea Board",
-      "tagline": "묻고 답하며 채우는 생각 보드",
-      "summary": "Claude Code나 Codex로 묻는 AI에게 답하면 생각이 포스트잇 보드와 끝없이 하위로 쌓는 마인드맵으로 정리되고, 보이는 모양 그대로 HTML·PNG·PDF로 내보내며, 대화마다 고른 폴더에 MD 파일로 남아 문서·슬라이드·프롬프트로 이어지는 macOS·Windows 프로그램",
-      "platforms": ["macOS", "Windows"],
-      "ai": "Claude Code·Codex",
-      "released": "2026-12-24",
-      "updated": "2026-12-26",
-      "url": "https://hossam.kr/apps/hossam-idea-board/",
-      "image": "https://hossam.kr/assets/apps/hossam-idea-board.jpg"
-    },
-    {
       "name": "Hossam Android Drive",
       "tagline": "안드로이드 파일을 Finder에서",
       "summary": "안드로이드 휴대폰과 태블릿을 USB로 꽂으면 내장 저장 공간과 SD 카드의 파일을 맥 Finder에서 바로 넣고 가져오고 지우는 앱. 케이블이 빠져도 남은 파일을 이어서 보내며, 명령줄과 MCP로 AI도 다룸",
