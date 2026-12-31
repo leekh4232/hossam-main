@@ -75,9 +75,8 @@ figcaption { margin-top: 24px; }
 .say li { padding-block: 20px; border-bottom: 1px solid var(--rule); font-size: clamp(1.1875rem, 2vw, 1.625rem); font-weight: 600; line-height: 1.45; letter-spacing: -.02em; }
 .start .ml-btn { margin-top: 48px; }
 
-.versus, .scope { border-top: 1px solid var(--rule); }
-.versus .wrap { display: grid; grid-template-columns: 1fr 1.9fr; gap: 28px 72px; padding-block: clamp(56px, 6vw, 88px); }
-.versus h2, .scope h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.25; }
+.scope { border-top: 1px solid var(--rule); }
+.scope h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.25; }
 table { width: 100%; border-collapse: collapse; line-height: 1.55; }
 th, td { padding: 14px 20px 14px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
 tbody th { width: 5.5em; color: var(--soft-ink); font-weight: 500; }
@@ -117,7 +116,7 @@ tbody th { width: 5.5em; color: var(--soft-ink); font-weight: 500; }
 .guide figure { margin-block: 40px; }
 
 @media (max-width: 1000px) {
-  .hero .words, .policy, .result .wrap, .versus .wrap, .scope .wrap, .part, .guide { grid-template-columns: minmax(0, 1fr); }
+  .hero .words, .policy, .result .wrap, .scope .wrap, .part, .guide { grid-template-columns: minmax(0, 1fr); }
   .points { grid-template-columns: 1fr 1fr; }
   .family ul { grid-template-columns: 1fr 1fr; }
   .toc ol { position: static; columns: 2; column-gap: 24px; }
