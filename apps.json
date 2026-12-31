@@ -64,15 +64,16 @@
       "image": "https://hossam.kr/assets/apps/hossam-pdf-viewer.jpg"
     },
     {
-      "name": "Hossam Site Manager",
+      "name": "말랑말랑 Site Manager",
       "tagline": "로컬 사이트 관리",
+      "mallang": true,
       "summary": "Claude Code나 Codex에 말하면 MCP로 사이트 등록, Apache·PHP 설정, 로그 확인을 대신 맡는, 내 컴퓨터의 HTML, Flask, Express, Hono, PHP 사이트를 창 하나에서 띄우고 HTTPS 인증서까지 발급해 관리하는 프로그램",
       "platforms": ["macOS", "Windows"],
       "ai": "MCP",
       "released": "2026-12-13",
-      "updated": "2026-12-26",
-      "url": "https://hossam.kr/apps/hossam-site-manager/",
-      "image": "https://hossam.kr/assets/apps/hossam-site-manager.jpg"
+      "updated": "2026-12-31",
+      "url": "https://hossam.kr/apps/mallang-site-manager/",
+      "image": "https://hossam.kr/assets/apps/mallang-site-manager.jpg"
     },
     {
       "name": "말랑말랑 Text2Epub",
