@@ -18,7 +18,7 @@
   --name: Jua, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --body: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
-[data-mallang="idea"]     { --milk: #fff8d8; --hill: #ffe990; --jelly: #ffd148; --deep: #7d5b00; }
+[data-mallang="idea"]     { --milk: #e9eeff; --hill: #c2d1ff; --jelly: #5f8bfa; --deep: #2145b0; }
 [data-mallang="hwp"]      { --milk: #e6f3ff; --hill: #c0e0ff; --jelly: #78bdf8; --deep: #1c5f9e; }
 [data-mallang="slidev"]   { --milk: #fff1e1; --hill: #ffd8b3; --jelly: #ffb072; --deep: #a34e0d; }
 [data-mallang="lecture"]  { --milk: #e6f8f1; --hill: #bdebda; --jelly: #6fd8b5; --deep: #14735a; }
