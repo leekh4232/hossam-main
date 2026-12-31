@@ -217,12 +217,12 @@ end
 </section>
 
 <section class="wrap section start" id="start">
-  <h2 class="ml-title">말 한마디로 여는 대화</h2>
-  <p class="sub">Claude Code나 Codex의 채팅에 만들고 싶은 것을 말하면 질문 화면이 열립니다.</p>
+  <h2 class="ml-title">명령어 하나로 여는 대화</h2>
+  <p class="sub">채팅에 <code>/말랑-기획</code>을 쓰고 만들고 싶은 것을 이어 적으면 질문 화면이 열립니다. Codex에서는 <code>$말랑-기획</code>으로 씁니다.</p>
   <ul class="say">
-    <li>「만들고 싶은 프로그램이 있어」</li>
-    <li>「바뀐 셀만 다시 실행하는 VS Code 확장을 만들고 싶어. 기획 도와줘」</li>
-    <li>「기획하던 것 이어서 해 줘」</li>
+    <li><code>/말랑-기획 바뀐 셀만 다시 실행하는 VS Code 확장</code></li>
+    <li><code>/말랑-기획</code></li>
+    <li><code>/말랑-기획 이어서</code></li>
     <li>「앞으로는 배포 방법도 꼭 물어봐 줘」</li>
   </ul>
   <dl class="points">
@@ -260,7 +260,7 @@ end
         <li>Mac: Apple 실리콘(M1 이후), macOS 14 이상</li>
         <li>Windows: 64비트(x64) Windows 10 1809 이상, Windows 11</li>
         <li>Claude Code나 Codex 가운데 하나 이상</li>
-        <li><strong>권장 환경: Claude 데스크톱</strong>, 대화와 질문 화면을 한 창에 나란히 표시</li>
+        <li><strong>권장 환경: Claude 데스크톱의 Code 탭</strong>, 대화와 질문 화면을 한 창에 나란히 표시</li>
       </ul>
       <p class="note">질문과 요청서는 직접 설계하고 구현하는 개발자를 기준으로 하며, 기술 용어를 풀어 쓰지 않습니다.</p>
     </div>
@@ -271,8 +271,9 @@ end
         <li>Windows 한 대(0.1.2): Claude Code에서 요청서 저장까지</li>
         <li>0.2.0: 소스에서 빌드한 앱의 자동 시험과 화면 모양, 0.1.3 위에 하는 업데이트까지</li>
         <li>0.2.1: 자동 시험과 화면 모양, Mac 두 대와 Windows 한 대의 업데이트까지</li>
-        <li>0.2.2(지금 판): 자동 시험, 같은 세 대의 업데이트, Mac의 Claude 데스크톱에서 질문 세 개에 답하기까지</li>
-        <li>아직 확인하지 않은 것: 0.2.0부터의 요청서 저장까지 이어지는 AI와의 대화, Windows의 Claude 데스크톱과 Codex 대화</li>
+        <li>0.2.2: 자동 시험, 같은 세 대의 업데이트, Mac의 Claude 데스크톱에서 질문 세 개에 답하기까지</li>
+        <li>0.3.0(지금 판): 자동 시험, Mac 한 대와 Windows 한 대의 업데이트, Mac의 Claude Code에서 명령어로 대화 만들기까지</li>
+        <li>아직 확인하지 않은 것: 0.2.0부터의 요청서 저장까지 이어지는 AI와의 대화, Claude 데스크톱과 Codex에서 쓰는 명령어, Windows의 Claude 데스크톱과 Codex 대화</li>
       </ul>
       <p class="note">답이 많이 쌓인 Codex 대화에서는 AI가 긴 자료의 일부를 놓칠 수 있습니다. 자세한 내용은 <a href="manual.html#limits">확인한 범위와 한계</a>에 있습니다.</p>
     </div>
