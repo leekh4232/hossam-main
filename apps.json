@@ -22,6 +22,17 @@
       "image": "https://hossam.kr/assets/apps/hossam-hwp-studio.jpg"
     },
     {
+      "name": "Hossam Analysis Studio",
+      "tagline": "묻고 답하는 데이터 분석",
+      "status": "준비 중",
+      "pinned": true,
+      "summary": "Claude나 ChatGPT와 묻고 답하며 내가 만든 helpers 라이브러리로 데이터를 분석하는 macOS·Windows용 플러그인으로, 품질 점검부터 해석까지 방향이 갈리는 곳마다 권장 답과 까닭을 보고 직접 고를 수 있습니다(지금은 연속형 예측만).",
+      "platforms": ["macOS", "Windows"],
+      "ai": "MCP",
+      "url": "https://hossam.kr/apps/hossam-analysis-studio/",
+      "image": "https://hossam.kr/assets/apps/hossam-analysis-studio.jpg"
+    },
+    {
       "name": "Hossam PDF Viewer",
       "tagline": "크롬 PDF 뷰어",
       "summary": "크롬에서 PDF를 읽고 붙임 메모, 강조, 글 상자, 펜 판서를 더하는 확장 프로그램으로, 메모와 판서는 PDF 표준 주석으로 파일 안에 저장되고 문서는 바깥 서버로 보내지 않으며, 크롬 웹 스토어에서 설치할 수 있음",
