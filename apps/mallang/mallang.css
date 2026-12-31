@@ -1,23 +1,22 @@
-/* 말랑말랑 AI 스튜디오의 공통 모양. 강의 슬라이드(slidev-themes의 mallang 테마)와 같은 색과 젤리를 쓴다.
+/* 말랑말랑 AI 스튜디오의 공통 모양. 색은 강의 슬라이드(slidev-themes의 mallang 테마)와 같다.
+   모던하고 차분하게 쓴다. 넓은 여백, 크고 단단한 제목, 크게 놓은 실제 화면이 주인공이고 젤리는 화면 뒤에 하나만 깐다.
    쓰는 법: <html data-mallang="hwp">처럼 색 이름을 적는다. idea hwp slidev lecture analysis, 없으면 그룹의 분홍.
    소개 페이지는 이 파일을 연결하고, 앱은 인터넷 없이도 떠야 하므로 필요한 부분을 복사해 넣는다. 예시는 sample.html.
-   소개 페이지의 앱 화면은 실제 앱을 찍은 것만 쓴다. 단추나 기능을 줄여 다시 그리지 않는다. */
+   앱 화면은 실제 앱을 찍은 것만 쓴다. 단추나 기능을 줄여 다시 그리지 않는다. 영상에도 .ml-shot을 쓴다. */
 @import url("https://fonts.googleapis.com/css2?family=Jua&display=swap");
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
 
 :root {
-  --ink: #2b2a4c;       /* 글자 */
-  --soft-ink: #5f5d86;  /* 보조 글자 */
+  --ink: #1f1e38;       /* 글자, 주 단추 */
+  --soft-ink: #5b5a78;  /* 보조 글자 */
   --paper: #fff;        /* 문서, 표, 그래프가 놓이는 곳은 늘 흰색 */
-  --rule: #e6e4f0;
-  --milk: #ffeef0;      /* 바탕 */
-  --hill: #ffd3da;      /* 언덕, 테두리 */
-  --jelly: #ff9fb2;     /* 젤리, 고른 것. 위에는 --ink 글자만 올린다 */
-  --deep: #b3365a;      /* 단추, 강조 글자. 위에는 흰 글자만 올린다 */
-  --round: Jua, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --rule: #e5e4ee;
+  --milk: #ffeef0;      /* 옅은 바탕, 고른 것 */
+  --hill: #ffd3da;
+  --jelly: #ff9fb2;     /* 젤리, 표시. 위에는 --ink 글자만 올린다 */
+  --deep: #b3365a;      /* 강조 글자, 링크 */
+  --name: Jua, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --body: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  --blob: 58% 42% 47% 53% / 52% 55% 45% 48%;
-  --squish: cubic-bezier(.3, 1.5, .5, 1);
 }
 [data-mallang="idea"]     { --milk: #fff8d8; --hill: #ffe990; --jelly: #ffd148; --deep: #7d5b00; }
 [data-mallang="hwp"]      { --milk: #e6f3ff; --hill: #c0e0ff; --jelly: #78bdf8; --deep: #1c5f9e; }
@@ -25,42 +24,21 @@
 [data-mallang="lecture"]  { --milk: #e6f8f1; --hill: #bdebda; --jelly: #6fd8b5; --deep: #14735a; }
 [data-mallang="analysis"] { --milk: #f2ecff; --hill: #dacbff; --jelly: #b69af7; --deep: #5e3fb0; }
 
-/* 젤리 방울 */
-.ml-blob {
-  display: block;
-  border-radius: var(--blob);
-  background: radial-gradient(ellipse 22% 13% at 31% 23%, rgb(255 255 255 / .9) 0 62%, transparent 100%), var(--jelly);
-}
-/* 큰 제목과 프로그램 이름만 둥근 글꼴로 쓴다. Jua는 굵기가 하나뿐이라 400으로 둔다 */
-.ml-title { color: var(--ink); font-family: var(--round); font-weight: 400; letter-spacing: 0; text-wrap: balance; }
-.ml-chip {
-  display: inline-block; padding: 5px 18px 3px; border-bottom: 5px solid var(--jelly); border-radius: 99px;
-  background: #fff; color: var(--deep); font: 400 1rem/1.4 var(--round);
-}
+/* 프로그램 이름에만 둥근 글꼴을 쓴다. Jua는 굵기가 하나뿐이라 400으로 둔다 */
+.ml-name { font-family: var(--name); font-weight: 400; letter-spacing: 0; }
+.ml-title { color: var(--ink); font-family: var(--body); font-weight: 800; line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; }
 .ml-btn {
-  display: inline-block; padding: 11px 22px; border: 0; border-radius: 99px;
-  background: var(--deep); color: #fff; font: 700 1rem/1.4 var(--body); text-decoration: none; cursor: pointer;
+  display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border: 0; border-radius: 14px;
+  background: var(--ink); color: #fff; font: 700 1.0625rem/1.4 var(--body); text-decoration: none; cursor: pointer;
 }
-.ml-btn.quiet { background: #fff; color: var(--deep); box-shadow: inset 0 0 0 2px var(--jelly); }
-.ml-btn:active { transform: scale(1.04, .94); transition: transform .2s var(--squish); }
-/* 흰 상자: 아래쪽이 도톰한 젤리 */
-.ml-box { border-bottom: 8px solid var(--jelly); border-radius: 28px; background: #fff; color: var(--ink); }
+.ml-btn.quiet { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+/* 실제 화면 뒤에 까는 큰 젤리 하나. 쓰는 쪽에서 위치와 크기를 정한다 */
+.ml-jelly { border-radius: 58% 42% 47% 53% / 52% 55% 45% 48%; background: linear-gradient(150deg, var(--hill), var(--jelly)); }
+.ml-shot { display: block; width: 100%; height: auto; border-radius: 16px; background: #fff; box-shadow: 0 32px 80px -32px rgb(31 30 56 / .45); }
 
-/* 소개 페이지 첫 화면: 바탕과 언덕, 젤리 앞에 선 호쌤 */
-.ml-hero { position: relative; overflow: hidden; isolation: isolate; background: var(--milk); color: var(--ink); }
-.ml-hero::before {
-  content: ""; position: absolute; z-index: -1; left: -14%; right: -14%; bottom: -190px; height: 400px;
-  border-radius: 50%; background: var(--hill);
-}
-.ml-host { position: relative; height: 420px; }
-.ml-host .ml-blob { position: absolute; inset: 24px 0 auto; height: 330px; }
-.ml-host img { position: absolute; left: 50%; bottom: -16px; width: auto; height: 420px; transform: translateX(-50%); }
+/* 앱 화면: 위쪽 줄은 옅은 바탕, 고른 것은 젤리색 테두리, 작업하는 곳은 흰색 */
+.ml-bar { background: var(--milk); color: var(--ink); border-bottom: 1px solid var(--hill); }
+.ml-option { border: 1.5px solid var(--rule); border-radius: 12px; background: #fff; color: var(--ink); }
+.ml-option.on { border-color: var(--jelly); background: var(--milk); }
 
-/* 앱 화면: 위쪽 줄은 바탕색, 고른 것은 젤리색, 작업하는 곳은 흰색 */
-.ml-bar { display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: var(--milk); color: var(--ink); }
-.ml-option { padding: 12px 16px; border: 2px solid var(--rule); border-radius: 18px; background: #fff; color: var(--ink); }
-.ml-option.on { border-color: var(--jelly); border-bottom-width: 6px; background: var(--milk); }
-
-.hossam-nav[data-app^="mallang-"] { --nav-bg: var(--milk); --nav-ink: var(--soft-ink); --nav-line: var(--hill); }
-
-@media (prefers-reduced-motion: reduce) { .ml-btn:active { transform: none; } }
+.hossam-nav[data-app^="mallang-"] { --nav-bg: #fff; --nav-ink: var(--soft-ink); --nav-line: var(--rule); }
