@@ -6,12 +6,13 @@
     + ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉"][n % 10];
 
   const section = document.querySelector("#apps");
-  fold(section.querySelector(".cards"));
+  fold(section.querySelector(".others"));
   listApps(section, "apps.json", {
+    studio: document.querySelector("#studio .cards"),
     heading: "h3",
     keep: app => !app.sites || app.sites.includes("hossam.kr"),
-    drawn: n => document.querySelectorAll("[data-count]").forEach(el => {
-      el.textContent = el.dataset.count.replace("#", count(n));
+    drawn: (all, others) => document.querySelectorAll("[data-count]").forEach(el => {
+      el.textContent = el.dataset.count.replace("#", count(section.contains(el) ? others : all));
     }),
   });
 })();

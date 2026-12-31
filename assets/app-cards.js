@@ -2,7 +2,8 @@
 (() => {
   const main = document.querySelector("main");
   listApps(main, "../apps.json", {
-    heading: "h2",
+    studio: main.querySelector(".studio .cards"),
+    heading: "h3",
     drawn: n => { main.querySelector("[data-count]").textContent = `앱 ${n}개를`; },
   });
 })();

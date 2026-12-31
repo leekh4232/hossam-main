@@ -21,9 +21,16 @@ APPS = """<section class="part opening"><div class="wrap">
   <h1>호쌤이 만든 앱</h1>
   <p>AI가 도구로 쓸 수 있게 하려고 만든 프로그램입니다. 호쌤이 만든 <span data-count>앱을</span> 한곳에 모았습니다. 카드를 누르면 소개 페이지로 이동합니다.</p>
 </div></section>
-<section class="part list"><div class="wrap">
-  <div class="sort" role="group" aria-label="정렬" hidden><button type="button" value="updated" aria-pressed="true">최신 업데이트순</button><button type="button" value="released" aria-pressed="false">출시일순</button><button type="button" value="name" aria-pressed="false">이름순</button></div>
+<section class="part studio"><div class="wrap">
+  <h2>말랑말랑 AI 스튜디오</h2>
+  <p>Claude나 Codex와 대화하면서 문서, 강의, 분석, 기획을 완성하는 프로그램입니다. 호쌤의 강의를 듣는 수강생에게 무료로 드립니다.</p>
   <ul class="cards"></ul>
+  <noscript><p class="missing">앱 목록을 불러오지 못했습니다.</p></noscript>
+</div></section>
+<section class="part list"><div class="wrap">
+  <h2>Hossam Apps</h2>
+  <div class="sort" role="group" aria-label="정렬" hidden><button type="button" value="updated" aria-pressed="true">최신 업데이트순</button><button type="button" value="released" aria-pressed="false">출시일순</button><button type="button" value="name" aria-pressed="false">이름순</button></div>
+  <ul class="cards others"></ul>
   <noscript><p class="missing">앱 목록을 불러오지 못했습니다. 자바스크립트가 켜져 있는지 확인하고 잠시 뒤 다시 열어 주세요. <a class="more" href="https://github.com/leekh4232?tab=repositories">GitHub에서 저장소 보기</a></p></noscript>
 </div></section>"""
 
