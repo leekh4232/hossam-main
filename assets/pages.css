@@ -12,6 +12,7 @@ html { scroll-snap-type: none; } /* 첫 페이지의 한 화면씩 넘기기를 
 .opening h1 { font-size: clamp(36px, 4.2vw, 68px); }
 .list { --bg: #fbfbfa; }
 .studio { --bg: #e4e7f5; }
+@media (min-width: 1200px) { .studio .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .part .card h3 { font-size: 21px; }
 .tools { --bg: #22302c; }
 .cards + .note { margin-top: 40px; }

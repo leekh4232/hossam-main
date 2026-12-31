@@ -22,6 +22,17 @@
       "image": "https://hossam.kr/assets/apps/hossam-hwp-studio.jpg"
     },
     {
+      "name": "말랑말랑 Slidev 스튜디오",
+      "tagline": "대화로 만드는 발표 슬라이드",
+      "status": "준비 중",
+      "studio": true,
+      "summary": "Claude나 Codex와 대화하면서 발표를 기획하고, 슬라이드를 한 장씩 보며 만들고 고치는 macOS·Windows 앱입니다.",
+      "platforms": ["macOS", "Windows"],
+      "ai": "MCP",
+      "url": "https://hossam.kr/apps/mallang-slidev-studio/",
+      "image": "https://hossam.kr/assets/apps/mallang-slidev-studio.jpg"
+    },
+    {
       "name": "말랑말랑 Analysis 스튜디오",
       "tagline": "묻고 답하는 데이터 분석",
       "status": "준비 중",
@@ -183,17 +194,6 @@
       "updated": "2026-12-31",
       "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/",
       "image": "https://hossam.kr/assets/apps/open-with-slidev.jpg"
-    },
-    {
-      "name": "Hossam Open with Slidev for AI",
-      "tagline": "AI 앱에서 쓰는 슬라이드",
-      "summary": "Claude·ChatGPT 데스크톱 앱, Claude Code, Codex에서 말로 시키면 마크다운 슬라이드를 Slidev로 띄우고 HTML·PDF·PPTX로 내보내는 플러그인으로, 대화형 도구 Hossam Slidev Studio로 개편 중이라 지금은 새로 설치할 수 없음",
-      "platforms": ["macOS", "Windows"],
-      "ai": "플러그인",
-      "released": "2026-12-23",
-      "updated": "2026-12-26",
-      "url": "https://hossam.kr/apps/hossam-open-with-slidev-for-ai/",
-      "image": "https://hossam.kr/assets/apps/open-with-slidev-for-ai.jpg"
     },
     {
       "name": "Hossam Notebook Theme",
