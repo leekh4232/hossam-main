@@ -40,7 +40,7 @@
       <p class="go"><a class="ml-btn" href="#talk">실제 대화 보기</a><a class="ml-btn quiet" href="#install">설치 안내</a></p>
     </div>
   </div>
-  <p class="policy"><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong> 본인만 쓸 수 있으며 재배포를 금지합니다. 공개 내려받기와 판매는 하지 않습니다. 지금은 배포 준비 중입니다.</p>
+  <p class="policy"><strong>이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</strong> 본인만 쓸 수 있으며 재배포를 금지합니다. 공개 내려받기와 판매는 하지 않습니다.</p>
   <figure class="scene">
     <div class="ml-jelly"></div>
     <img class="ml-shot" src="img/main.jpg" width="1600" height="840" alt="Claude 데스크톱 화면. 왼쪽은 독서교실 안내문을 부탁한 대화, 오른쪽은 도구 줄과 작업 계획, 변경 이유가 함께 보이는 편집 화면에 완성된 안내문">
@@ -149,14 +149,14 @@
   </div>
 </section>
 
-<!-- 배포를 시작하면 설치 방법을 이 절에 적고, 첫 화면 .policy의 「지금은 배포 준비 중입니다」를 뺀다. 공개 내려받기 주소는 두지 않는다. -->
+<!-- 공개 내려받기 주소는 두지 않는다. -->
 <section class="install" id="install">
   <div class="wrap">
     <h2 class="ml-title">수강생 전용 설치</h2>
     <p class="big">이 앱은 이광호 강사의 강의를 듣는 수강생에게만 무료로 드립니다.</p>
     <div class="cols">
       <p><strong>받은 수강생 본인만 쓸 수 있으며 재배포를 금지합니다. 공개 내려받기와 판매는 하지 않습니다.</strong></p>
-      <p>지금은 배포 준비 중이라 아직 설치할 수 없습니다. 수강생이 설치 파일을 받는 방법은 정해지면 이 자리에 적습니다.</p>
+      <p>설치 파일은 호쌤의 강의에서 드립니다.</p>
     </div>
   </div>
 </section>
@@ -171,7 +171,7 @@
       <li>디스크 여유 공간 약 700MB</li>
       <li>PDF를 만들 때만 Chrome, Edge, Brave 가운데 하나</li>
     </ul>
-    <p>Intel Mac과 ARM Windows는 지원하지 않습니다. Windows에서 스캔한 문서의 글자를 읽으려면 <a href="https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist">Microsoft Visual C++ 재배포 가능 패키지(x64)</a>를 따로 설치해야 합니다. Windows에서는 Windows 11로 설치와 새 문서 저장을 확인했고, 영상은 Mac의 Claude 데스크톱에서 담았습니다. AI가 읽은 문서의 글은 Claude Code나 Codex의 서비스로 전달됩니다.</p>
+    <p>Intel Mac과 ARM Windows는 지원하지 않습니다. Windows에서 스캔한 문서의 글자를 읽으려면 <a href="https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist">Microsoft Visual C++ 재배포 가능 패키지(x64)</a>를 따로 설치해야 합니다. AI가 읽은 문서의 글은 Claude Code나 Codex의 서비스로 전달됩니다.</p>
   </div>
 </section>
 
@@ -201,10 +201,11 @@
           <tr><td><a href="https://github.com/puppeteer/puppeteer">puppeteer-core</a> 26.3.0</td><td>Apache-2.0</td><td>PDF를 만들 때 브라우저 실행</td></tr>
           <tr><td><a href="https://github.com/nodejs/node">Node.js</a> 24.24.0</td><td>MIT, 함께 든 라이브러리는 각자의 라이선스</td><td>앱 실행</td></tr>
           <tr><td>글꼴 40개 파일(Pretendard, Noto, 나눔글꼴, 고운글꼴, D2Coding, 카페24, 해피니스 산스, 스포카 한 산스 등)</td><td>OFL-1.1, Latin Modern Math는 GUST</td><td>편집 화면의 글꼴</td></tr>
+          <tr><td><a href="https://github.com/google/fonts/tree/main/ofl/jua">Jua</a></td><td>OFL-1.1</td><td>프로그램 이름의 글꼴</td></tr>
           <tr><td>글자 인식 모델 <a href="https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_onnx">PP-OCRv5 mobile det</a>, <a href="https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx">korean PP-OCRv5 mobile rec</a></td><td>Apache-2.0</td><td>글자 인식, 사용자가 허용하면 따로 받음</td></tr>
         </tbody>
       </table>
-      <p class="note">Mac용 0.2.0 기준입니다. libvips는 고치지 않은 동적 라이브러리로 쓰며, 같은 라이브러리를 고친 것으로 바꿔 끼울 수 있습니다. 소스는 <a href="https://github.com/libvips/libvips/releases/tag/v8.18.8">libvips 8.18.8</a>과 <a href="https://github.com/lovell/sharp-libvips/tree/v1.3.5">sharp-libvips 1.3.5</a>에 있습니다. 라이선스 글과 간접으로 쓰는 패키지의 목록은 설치 파일의 licenses 폴더에 들어 있습니다.</p>
+      <p class="note">libvips는 고치지 않은 동적 라이브러리로 쓰며, 같은 라이브러리를 고친 것으로 바꿔 끼울 수 있습니다. 소스는 <a href="https://github.com/libvips/libvips/releases/tag/v8.18.8">libvips 8.18.8</a>과 <a href="https://github.com/lovell/sharp-libvips/tree/v1.3.5">sharp-libvips 1.3.5</a>에 있습니다. 라이선스 글과 간접으로 쓰는 패키지의 목록은 설치 파일의 licenses 폴더에 들어 있습니다.</p>
     </details>
   </div>
 </section>
@@ -215,7 +216,7 @@
     <ul>
       <li data-mallang="idea"><a href="../mallang-idea-studio/"><span class="ml-name">말랑말랑<br>Idea 스튜디오</span> 대화로 만드는 개발요청서</a></li>
       <li data-mallang="hwp"><a href="./" aria-current="page"><span class="ml-name">말랑말랑<br>HWP 스튜디오</span> 대화로 쓰는 한글 문서</a></li>
-      <li data-mallang="slidev"><span class="ml-name">말랑말랑<br>Slidev 스튜디오</span> 대화로 만드는 발표 자료</li>
+      <li data-mallang="slidev"><a href="../mallang-slidev-studio/"><span class="ml-name">말랑말랑<br>Slidev 스튜디오</span> 대화로 만드는 발표 자료</a></li>
       <li data-mallang="lecture"><a href="../mallang-lecture-studio/"><span class="ml-name">말랑말랑<br>Lecture 스튜디오</span> 교안을 강의 영상으로</a></li>
       <li data-mallang="analysis"><a href="../mallang-analysis-studio/"><span class="ml-name">말랑말랑<br>Analysis 스튜디오</span> 묻고 답하는 데이터 분석</a></li>
     </ul>
