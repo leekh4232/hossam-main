@@ -1,0 +1,145 @@
+/* 색, 글꼴, 단추, 화면 틀은 ../mallang/mallang.css를 쓴다. 여기에는 이 페이지의 배치만 둔다. */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.125rem/1.7 var(--body);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+main { overflow-x: clip; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+h1 { font-size: clamp(3rem, 7.4vw, 6.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3.5rem); }
+h3 { font-size: 1.375rem; font-weight: 800; line-height: 1.4; letter-spacing: -.02em; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--deep); outline-offset: 3px; }
+.note, figcaption { color: var(--soft-ink); font-size: .9375rem; line-height: 1.65; }
+figcaption { margin-top: 20px; }
+.wrap { width: min(1240px, 100% - 64px); margin-inline: auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 1; padding: 8px 16px; background: #fff; }
+
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; min-height: 76px; }
+.top nav { display: flex; gap: 32px; }
+.top a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 600; text-decoration: none; }
+.top a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.top .brand { font-size: 1.375rem; font-weight: 400; }
+
+main > .wrap { padding-block: clamp(80px, 10vw, 152px); }
+main > .hero { padding-top: 64px; }
+.words { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px 72px; align-items: end; }
+.lead { color: var(--soft-ink); font-size: 1.25rem; line-height: 1.65; }
+.go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.scene { position: relative; margin-top: 72px; }
+.scene .ml-jelly { position: absolute; z-index: -1; inset: -44px -16% -60px 36%; }
+.scene figcaption { width: fit-content; padding: 4px 12px; border-radius: 8px; background: rgb(255 255 255 / .85); }
+
+.zoom { display: block; cursor: zoom-in; }
+.hint { display: none; }
+.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: #fff; }
+.viewer[open] { display: flex; flex-direction: column; }
+.viewer div { flex: 1; overflow: auto; }
+.viewer img { display: block; width: max(100%, 1100px); max-width: none; height: auto; }
+.viewer button { flex: none; min-height: 52px; border: 0; background: var(--ink); color: #fff; font-weight: 700; }
+
+.start, .export, .install { padding-block: clamp(80px, 10vw, 144px); background: var(--milk); }
+.sub { max-width: 38em; margin-top: 24px; color: var(--soft-ink); }
+.sub strong { color: var(--ink); }
+.commands { display: grid; gap: 16px; margin-top: 48px; }
+.commands > div { display: grid; grid-template-columns: 9em 1fr auto; gap: 8px 28px; align-items: center; padding: 24px 28px; border-radius: 14px; background: #fff; }
+.commands dt { color: var(--soft-ink); font-size: 1rem; line-height: 1.5; }
+.commands dd { font-size: clamp(1.125rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.45; letter-spacing: -.02em; }
+.commands b { color: var(--deep); }
+.copy { min-width: 84px; min-height: 44px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: 12px; background: #fff; font-size: 1rem; font-weight: 700; }
+.start .note { margin-top: 24px; }
+
+.steps { display: grid; gap: clamp(72px, 9vw, 128px); margin-top: clamp(56px, 7vw, 96px); }
+.step { display: grid; grid-template-columns: 1fr 2fr; gap: 28px 64px; align-items: center; }
+.step:nth-child(even) { grid-template-columns: 2fr 1fr; }
+.step:nth-child(even) > div { order: 1; }
+.step p { margin-top: 14px; color: var(--soft-ink); }
+
+.refine { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 72px; align-items: start; }
+.refine .says { grid-row: span 2; display: grid; gap: 14px; padding: 0; list-style: none; }
+.says li { padding: 18px 26px; border-radius: 14px; background: var(--milk); font-size: clamp(1.125rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.4; letter-spacing: -.02em; }
+.refine .sub { margin-top: 0; }
+main > .edit { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px 72px; align-items: center; padding-top: 0; }
+.edit h2, .method h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.2; }
+
+main > .original { padding-top: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 32px; margin-top: 56px; }
+.apply { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px 72px; align-items: center; margin-top: clamp(64px, 8vw, 112px); }
+.apply p { margin-top: 14px; color: var(--soft-ink); }
+
+.points { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px 40px; margin-top: 56px; }
+.points > div { padding-top: 20px; border-top: 1.5px solid var(--ink); }
+.points dt { margin-bottom: 8px; font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; }
+.points dd { color: var(--soft-ink); font-size: 1rem; }
+.export .note { max-width: 56em; margin-top: 40px; }
+.method { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px 72px; align-items: center; }
+
+.install .big { max-width: 26em; margin-top: 24px; font-size: clamp(1.25rem, 2.2vw, 1.75rem); font-weight: 700; line-height: 1.5; letter-spacing: -.02em; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 72px; margin-top: 56px; }
+.cols > div { padding-top: 22px; border-top: 1.5px solid var(--ink); }
+.cols ol, .cols p { margin-top: 14px; }
+.install ol { padding-left: 1.3em; }
+.install li + li { margin-top: 8px; }
+.install .note { margin-top: 28px; }
+.after { margin-top: 56px; }
+.after ol { margin-top: 14px; }
+
+.detail { display: grid; grid-template-columns: 1fr 2.1fr; gap: 24px 72px; }
+main > .detail { padding-block: clamp(56px, 6vw, 96px); }
+main > .detail + .detail { padding-top: 0; }
+.detail h2 { font-size: 1.75rem; line-height: 1.3; }
+.detail ul { padding-left: 1.2em; }
+.detail > div > * + * { margin-top: 18px; }
+.detail a { color: var(--deep); }
+.asks > div + div { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.asks dt { font-weight: 700; }
+.asks dd { margin-top: 4px; color: var(--soft-ink); }
+
+.family { background: var(--ink); color: #fff; }
+.family .wrap { padding-block: 96px; }
+.family h2 { color: #fff; font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.family ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 20px; margin-top: 48px; padding: 0; list-style: none; }
+.family li { padding-top: 18px; border-top: 6px solid var(--jelly); color: #c9c8dc; font-size: 1rem; line-height: 1.55; }
+.family a { display: block; text-decoration: none; }
+.family a:hover .ml-name { text-decoration: underline; text-underline-offset: 6px; }
+.family .ml-name { display: block; margin-bottom: 6px; color: #fff; font-size: 1.25rem; line-height: 1.35; }
+.family :focus-visible { outline-color: #fff; }
+
+footer { padding-block: 20px 40px; }
+footer a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 960px) {
+  .words, .step, .step:nth-child(even), .refine, main > .edit, .pair, .apply, .method, .cols, .detail { grid-template-columns: minmax(0, 1fr); }
+  .step:nth-child(even) > div { order: 0; }
+  .apply > div { order: -1; }
+  .refine .says { grid-row: auto; order: 1; }
+  .points, .family ul { grid-template-columns: 1fr 1fr; }
+  .commands > div { grid-template-columns: 1fr auto; }
+  .commands dd { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 640px) {
+  body { font-size: 1.0625rem; }
+  .wrap { width: calc(100% - 40px); }
+  .top .wrap { padding-block: 12px; }
+  .top nav { gap: 20px; }
+  main > .hero { padding-top: 28px; }
+  .lead { font-size: 1.125rem; }
+  .scene { margin-top: 40px; }
+  .scene .ml-jelly { inset: -24px -30% -30px 20%; }
+  .ml-shot { border-radius: 8px; }
+  .hint { display: block; margin-top: 12px; color: var(--deep); font-size: .9375rem; font-weight: 700; text-align: right; text-decoration: underline; }
+  .scene .hint { width: fit-content; margin-left: auto; padding: 2px 10px; border-radius: 8px; background: rgb(255 255 255 / .85); }
+  .commands > div { padding: 20px; }
+  .points, .family ul { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
