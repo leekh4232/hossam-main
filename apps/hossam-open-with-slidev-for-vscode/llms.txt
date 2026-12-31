@@ -1,17 +1,10 @@
 # Hossam Open with Slidev for VSCode
 
-> 마크다운 파일을 우클릭 한 번으로 Slidev 슬라이드로 열고(태블릿 발표: 발표자가 넘기면 청중 태블릿도 함께 넘어감), HTML 한 파일 · PDF · PPTX · PNG · Markdown으로 내보내는 VS Code 확장. 확장 설치 뒤 터미널에서 `npm install -g @slidev/cli @slidev/theme-default`로 Slidev를 직접 한 번 설치한다. 같은 빌드를 VS Code 없이 실행하는 명령줄(`cli.js`)이 들어 있어 스크립트가 쓸 수 있다. AI에게 말로 시켜 쓰려면 별도 제품 Hossam Open with Slidev for AI를 따로 설치해야 한다. (A VS Code extension that opens a Markdown file as a Slidev deck with one right-click, presents it to tablets on the same Wi-Fi with the audience following the presenter, and exports it to a single self-contained HTML file, PDF, PPTX, PNG or Markdown. It also ships a command line, `cli.js`, that runs the same builds without VS Code. Several decks can be open at once, each on its own port. This extension does not connect to AI apps. To let an AI preview and export decks, install the separate product Hossam Open with Slidev for AI, which needs one of the Claude desktop app, the ChatGPT desktop app, Claude Code or Codex and does not support GitHub Copilot: https://hossam.kr/apps/hossam-open-with-slidev-for-ai/)
-
-## AI로 쓰려면
-
-- 별도 제품 [Hossam Open with Slidev for AI](https://hossam.kr/apps/hossam-open-with-slidev-for-ai/)를 따로 설치한다. 이 확장만으로는 AI 프로그램에 연결되지 않는다
-- 필요한 프로그램: Claude 데스크톱 앱, ChatGPT 데스크톱 앱, Claude Code, Codex 가운데 하나. GitHub Copilot은 지원하지 않는다
-- 두 제품을 함께 설치해도 되고, AI 버전은 VS Code가 없어도 동작한다
+> 마크다운 파일을 우클릭 한 번으로 Slidev 슬라이드로 열고(태블릿 발표: 발표자가 넘기면 청중 태블릿도 함께 넘어감), HTML 한 파일 · PDF · PPTX · PNG · Markdown으로 내보내는 VS Code 확장. 확장 설치 뒤 터미널에서 `npm install -g @slidev/cli @slidev/theme-default`로 Slidev를 직접 한 번 설치한다. 같은 빌드를 VS Code 없이 실행하는 명령줄(`cli.js`)이 들어 있어 스크립트가 쓸 수 있다. (A VS Code extension that opens a Markdown file as a Slidev deck with one right-click, presents it to tablets on the same Wi-Fi with the audience following the presenter, and exports it to a single self-contained HTML file, PDF, PPTX, PNG or Markdown. It also ships a command line, `cli.js`, that runs the same builds without VS Code. Several decks can be open at once, each on its own port.)
 
 ## 제품
 
 - VS Code 확장 `leekh.open-with-slidev`: 우클릭 메뉴, 태블릿 발표, 명령줄. 설치는 `code --install-extension leekh.open-with-slidev`
-- AI에게 말로 시켜 쓸 때: 별도 제품 [Hossam Open with Slidev for AI](https://github.com/leekh4232/hossam-open-with-slidev-for-ai)
 
 ## VS Code 확장
 
@@ -25,7 +18,7 @@
 - PDF · PPTX · PNG · Markdown은 `slidev export`로 만들며, `playwright-chromium`(Chromium 포함)이 필요하다. 프로젝트 → 전역 순으로 찾고, 없으면 `npm install -g playwright-chromium`을 터미널에서 직접 실행하라고 알린다.
 - Build 하위 메뉴의 `HTML + PDF 일괄 빌드`는 `slides.html`과 `slides.pdf`를 차례로 만들고, `HTML + PDF(비밀번호 설정) 일괄 빌드`는 그 PDF에 비밀번호를 건다.
 - Build 하위 메뉴의 `PDF (.pdf, 비밀번호 설정)`은 비밀번호가 걸린 `slides.pdf`를 만든다. 이 메뉴와 `HTML + PDF(비밀번호 설정) 일괄 빌드`의 PDF 비밀번호는 설정 `openWithSlidev.pdfPassword`(기본 빈 값)에 값이 있으면 그 값을 쓰고, 비어 있으면 실행할 때 입력 창으로 받는다. PDF 암호화는 qpdf(qpdf-wasm, AES-256)로 하며 처음 한 번 전역 저장소에 받는다.
-- 빈 폴더에서 시작: Hossam Open with Slidev for AI를 설치하고 작업 지침 샘플([README 「빈 폴더에서 시작하기」](https://raw.githubusercontent.com/leekh4232/hossam-open-with-slidev-for-vscode/main/README.md))을 `CLAUDE.md`(Claude) 또는 `AGENTS.md`(ChatGPT · Codex)로 저장하면, AI가 공개 저장소 slidev-themes의 테마를 고르게 하고(새로 만들기 포함) 로그인 없이 `themes/`에 설치한 뒤 작성 · 미리보기 · 검수를 진행한다.
+- 빈 폴더에서 시작: 공개 저장소 slidev-themes의 테마를 로그인 없이 `themes/`에 받아 `slides.md`를 만드는 순서가 [README 「빈 폴더에서 시작하기」](https://raw.githubusercontent.com/leekh4232/hossam-open-with-slidev-for-vscode/main/README.md)에 있다.
 - 도움말: Build 하위 메뉴 맨 아래, 확장 목록의 우클릭 메뉴, 명령 `Hossam Open with Slidev for VSCode: 도움말 (사용법 웹 페이지)`이 https://hossam.kr/apps/hossam-open-with-slidev-for-vscode/manual.html 을 기본 브라우저로 연다
 - 불편한 점 보내기: 명령 `Hossam Open with Slidev for VSCode: 불편한 점 보내기`로 제목과 내용을 적어 보내면 이 저장소에 공개 GitHub 이슈로 등록된다. 브라우저에서 GitHub 로그인이 필요하고, 함께 보내는 정보는 확장 이름과 버전, 운영체제뿐이다. 사람이 화면에서 쓰는 기능이다
 - 링크로 빌드: `vscode://leekh.open-with-slidev/build?file=<md 절대 경로>[&format=html|pdf|all][&password=<비밀번호>]`를 열면 VS Code에 열린 작업 폴더 안의 md를 빌드한다. 스크립트용
