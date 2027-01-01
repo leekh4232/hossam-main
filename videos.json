@@ -1,24 +1,24 @@
 {
   "videos": [
     {
-      "id": "Yx-Izhco1DA",
-      "title": "[말랑말랑 HTML+CSS] 33강. Foodlog 3. 휴대폰 화면",
-      "published": "2027-01-01T08:24:50+09:00"
+      "id": "m9Or4NAzuwY",
+      "title": "[말랑말랑 Go언어] 27강. 처음 보는 Go 코드 읽기",
+      "published": "2027-01-01T13:45:34+09:00"
     },
     {
-      "id": "MCZNt9OWUFk",
-      "title": "[말랑말랑 HTML+CSS] 32강. Foodlog 2. 본문",
-      "published": "2027-01-01T08:22:54+09:00"
+      "id": "ldtz47zi76o",
+      "title": "[말랑말랑 Go언어] 26강. Web3 서버",
+      "published": "2027-01-01T13:42:18+09:00"
     },
     {
-      "id": "kLq4y61nEnQ",
-      "title": "[말랑말랑 HTML+CSS] 31강. Foodlog 1. 머리말과 꼬리말",
-      "published": "2027-01-01T08:20:45+09:00"
+      "id": "Owk8lfkSelc",
+      "title": "[말랑말랑 Go언어] 25강. 블록체인",
+      "published": "2027-01-01T13:39:22+09:00"
     },
     {
-      "id": "GhdB5nN88o8",
-      "title": "[말랑말랑 HTML+CSS] 30강. 페이지의 틀",
-      "published": "2027-01-01T08:18:40+09:00"
+      "id": "A5q28JxkOQw",
+      "title": "[말랑말랑 Go언어] 24강. 해시와 디지털 서명",
+      "published": "2027-01-01T13:35:59+09:00"
     }
   ]
 }
