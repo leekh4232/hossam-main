@@ -79,11 +79,11 @@
       "name": "말랑말랑 Text2Epub",
       "tagline": "전자책 변환기",
       "mallang": true,
-      "summary": "Claude Code 같은 AI 에이전트가 명령줄로 원고 정리, EPUB 변환, 완성한 책 점검까지 맡는 전자책 변환기로, txt나 마크다운 원고를 목차, 표지, 글꼴이 담긴 EPUB으로 바꾸는 macOS·Windows 프로그램",
+      "summary": "Claude Code 같은 AI 에이전트가 명령줄로 원고 정리, 변환, 점검까지 맡는 macOS·Windows 프로그램으로, txt나 마크다운 원고를 EPUB으로 바꾸고, 전자책 서점에서 받은 ACSM 파일 여러 개를 Adobe 프로그램 없이 EPUB·PDF로 내려받음(DRM은 그대로 남음)",
       "platforms": ["macOS", "Windows"],
       "ai": "명령줄",
       "released": "2026-12-10",
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "url": "https://hossam.kr/apps/mallang-text2epub/",
       "image": "https://hossam.kr/assets/apps/mallang-text2epub.jpg"
     },
