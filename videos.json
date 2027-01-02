@@ -1,24 +1,24 @@
 {
   "videos": [
     {
-      "id": "7c8xqGPaDdA",
-      "title": "[말랑말랑 AI 스튜디오] 매주 하는 발표도 우리 디자인으로ㅣ말랑말랑 Slidev 스튜디오",
-      "published": "2027-01-02T03:50:45+09:00"
+      "id": "hW1EJkikXDw",
+      "title": "[말랑말랑 SQL] 18강. IF와 CASE",
+      "published": "2027-01-03T01:02:21+09:00"
     },
     {
-      "id": "gMKnDQyFgBI",
-      "title": "[말랑말랑 AI 스튜디오] 면접관의 질문에 답이 있는 발표ㅣ말랑말랑 Slidev 스튜디오",
-      "published": "2027-01-02T03:50:22+09:00"
+      "id": "MzeettYWWpU",
+      "title": "[말랑말랑 SQL] 17강. 형 변환과 NULL 바꾸기",
+      "published": "2027-01-03T00:59:07+09:00"
     },
     {
-      "id": "4h1xUdXPMGo",
-      "title": "[말랑말랑 AI 스튜디오] 4,818자 리포트가 7분 발표로ㅣ말랑말랑 Slidev 스튜디오",
-      "published": "2027-01-02T03:49:59+09:00"
+      "id": "wzJeTWtpB-Y",
+      "title": "[말랑말랑 SQL] 14강. 숫자 함수",
+      "published": "2027-01-03T00:56:12+09:00"
     },
     {
-      "id": "m9Or4NAzuwY",
-      "title": "[말랑말랑 Go언어] 27강. 처음 보는 Go 코드 읽기",
-      "published": "2027-01-01T13:45:34+09:00"
+      "id": "Sjqnxtaj5Uc",
+      "title": "[말랑말랑 SQL] 13강. 문자열 함수 2",
+      "published": "2027-01-03T00:53:09+09:00"
     }
   ]
 }
