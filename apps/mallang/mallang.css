@@ -1,6 +1,6 @@
 /* 말랑말랑 AI 스튜디오의 공통 모양. 색은 강의 슬라이드(slidev-themes의 mallang 테마)와 같다.
    모던하고 차분하게 쓴다. 넓은 여백, 크고 단단한 제목, 크게 놓은 실제 화면이 주인공이고 젤리는 화면 뒤에 하나만 깐다.
-   쓰는 법: <html data-mallang="hwp">처럼 색 이름을 적는다. idea hwp slidev lecture analysis, 없으면 그룹의 분홍.
+   쓰는 법: <html data-mallang="hwp">처럼 색 이름을 적는다. idea hwp slidev lecture analysis tube, 없으면 그룹의 분홍.
    소개 페이지는 이 파일을 연결하고, 앱은 인터넷 없이도 떠야 하므로 필요한 부분을 복사해 넣는다. 예시는 sample.html.
    앱 화면은 실제 앱을 찍은 것만 쓴다. 단추나 기능을 줄여 다시 그리지 않는다. 영상에도 .ml-shot을 쓴다. */
 @import url("https://fonts.googleapis.com/css2?family=Jua&display=swap");
@@ -23,6 +23,7 @@
 [data-mallang="slidev"]   { --milk: #def6f9; --hill: #aee6ee; --jelly: #3fc1d2; --deep: #0b6272; }
 [data-mallang="lecture"]  { --milk: #e6f8f1; --hill: #bdebda; --jelly: #6fd8b5; --deep: #14735a; }
 [data-mallang="analysis"] { --milk: #e9f6e5; --hill: #c6e8bb; --jelly: #82ca72; --deep: #2d6824; }
+[data-mallang="tube"]     { --milk: #e6f0f4; --hill: #b9d5df; --jelly: #4a9bb5; --deep: #12495c; }
 
 /* 프로그램 이름에만 둥근 글꼴을 쓴다. Jua는 굵기가 하나뿐이라 400으로 둔다 */
 .ml-name { font-family: var(--name); font-weight: 400; letter-spacing: 0; }

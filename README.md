@@ -72,7 +72,7 @@
 `apps/<앱 저장소 이름>/`이 `https://hossam.kr/apps/<앱 저장소 이름>/`으로 공개됨. 2026-12-26에 앱 저장소의 `docs/`(Lecture Studio는 `gh-pages` 가지)에서 옮겨 왔으며, 이제 원본은 이 폴더임. 앱 저장소에는 README의 그림과 개발 문서만 남아 있음
 
 - `apps/index.html`: 모든 앱의 카드 페이지(`https://hossam.kr/apps/`). 화면을 열 때 `apps.json`을 읽어 그리므로 앱을 더하거나 뺄 때 고치지 않음. 틀과 글은 `.github/scripts/build_pages.py`에서 고치고 실행함
-- `apps/mallang/`: 말랑말랑 AI 스튜디오의 공통 모양(`mallang.css`)과 예시 페이지(`sample.html`). 다섯 프로그램의 소개 페이지가 함께 씀. 모던하고 차분하게 쓰고 유아틱한 장식은 넣지 않음. 앱 화면은 실제 앱을 찍은 것만 쓰고, 단추나 기능을 줄여 다시 그리지 않음
+- `apps/mallang/`: 말랑말랑 AI 스튜디오의 공통 모양(`mallang.css`)과 예시 페이지(`sample.html`). 여섯 프로그램의 소개 페이지가 함께 씀. 모던하고 차분하게 쓰고 유아틱한 장식은 넣지 않음. 앱 화면은 실제 앱을 찍은 것만 쓰고, 단추나 기능을 줄여 다시 그리지 않음
 - `apps/mallang-<프로그램>-studio/`: 말랑말랑 AI 스튜디오의 소개 페이지. 폴더 이름이 앱 저장소 이름(`hossam-<프로그램>-studio`)과 다름. `apps/hossam-<프로그램>-studio/`는 이 폴더로 넘기기만 함
 - `apps/hossam-nav.css`: 모든 페이지 맨 위의 「hossam.kr · 블로그」 메뉴 모양과 앱별 색
 - `sitemap.xml`: 앱 페이지의 주소도 여기에 함께 적음. 앱 폴더에는 `robots.txt`와 `sitemap.xml`을 두지 않음
