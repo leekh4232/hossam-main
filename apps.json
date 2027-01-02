@@ -54,6 +54,16 @@
       "image": "https://hossam.kr/assets/apps/mallang-idea-studio.jpg"
     },
     {
+      "name": "말랑말랑 Tube 스튜디오",
+      "tagline": "대화로 관리하는 YouTube 채널",
+      "studio": true,
+      "summary": "Claude Code나 Codex와 대화하면서 내 YouTube 채널의 영상과 재생목록을 찾아 한꺼번에 고치는 macOS·Windows 앱으로, 공개와 삭제는 화면에서 직접 승인한 것만 적용합니다.",
+      "platforms": ["macOS", "Windows"],
+      "ai": "MCP",
+      "url": "https://hossam.kr/apps/mallang-tube-studio/",
+      "image": "https://hossam.kr/assets/apps/mallang-tube-studio.jpg"
+    },
+    {
       "name": "Hossam PDF Viewer",
       "tagline": "크롬 PDF 뷰어",
       "summary": "크롬에서 PDF를 읽고 붙임 메모, 강조, 글 상자, 펜 판서를 더하는 확장 프로그램으로, 메모와 판서는 PDF 표준 주석으로 파일 안에 저장되고 문서는 바깥 서버로 보내지 않으며, 크롬 웹 스토어에서 설치할 수 있음",
