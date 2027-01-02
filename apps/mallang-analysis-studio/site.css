@@ -107,7 +107,7 @@ main > .detail + .detail { padding-top: 0; }
 .family { background: var(--ink); color: #fff; }
 .family .wrap { padding-block: 96px; }
 .family h2 { color: #fff; font-size: clamp(1.75rem, 3vw, 2.5rem); }
-.family ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 20px; margin-top: 48px; padding: 0; list-style: none; }
+.family ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 20px; margin-top: 48px; padding: 0; list-style: none; }
 .family li { padding-top: 18px; border-top: 6px solid var(--jelly); color: #c9c8dc; font-size: 1rem; line-height: 1.55; }
 .family a { display: block; text-decoration: none; }
 .family a:hover .ml-name { text-decoration: underline; text-underline-offset: 6px; }
