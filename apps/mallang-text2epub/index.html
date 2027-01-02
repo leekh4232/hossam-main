@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>말랑말랑 Text2Epub</title>
-<meta name="description" content="소설 txt 원고의 권·장·회차 제목을 찾아 목차를 만들고, 표지와 글꼴을 담은 EPUB 전자책으로 바꾸는 macOS · Windows 프로그램. Claude Code 같은 AI 에이전트가 명령줄로 조작할 수 있습니다.">
+<meta name="description" content="소설 txt 원고의 권·장·회차 제목을 찾아 목차를 만들고, 표지와 글꼴을 담은 EPUB 전자책으로 바꾸고, 서점에서 받은 ACSM 파일로 책을 내려받는 macOS · Windows 프로그램. Claude Code 같은 AI 에이전트가 명령줄로 조작할 수 있습니다.">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="말랑말랑 Text2Epub">
-<meta property="og:description" content="소설 txt 원고의 권·장·회차 제목을 찾아 목차를 만들고, 표지와 글꼴을 담은 EPUB 전자책으로 바꾸는 macOS · Windows 프로그램. Claude Code 같은 AI 에이전트가 명령줄로 조작할 수 있습니다.">
+<meta property="og:description" content="소설 txt 원고의 권·장·회차 제목을 찾아 목차를 만들고, 표지와 글꼴을 담은 EPUB 전자책으로 바꾸고, 서점에서 받은 ACSM 파일로 책을 내려받는 macOS · Windows 프로그램. Claude Code 같은 AI 에이전트가 명령줄로 조작할 수 있습니다.">
 <meta property="og:image" content="https://hossam.kr/apps/mallang-text2epub/assets/screen-main.png">
 <meta property="og:url" content="https://hossam.kr/apps/mallang-text2epub/">
 <link rel="canonical" href="https://hossam.kr/apps/mallang-text2epub/">
@@ -230,6 +230,7 @@
       <a href="#ai">AI로 쓰기</a>
       <a class="opt" href="#features">하는 일</a>
       <a class="opt" href="#screens">화면</a>
+      <a class="opt" href="#acsm">ACSM 받기</a>
       <a href="#download">내려받기</a>
       <a class="opt" href="#install">설치</a>
       <a class="opt" href="#update">업데이트</a>
@@ -245,7 +246,8 @@
       <div>
         <p class="eyebrow">macOS · Windows용 무료 프로그램</p>
         <h1 id="h-top">txt 원고를<br>전자책 한 권으로</h1>
-        <p class="lead">소설 txt 원고의 권·장·회차 제목을 찾아 목차를 만들고, 표지와 글꼴을 담은 EPUB 파일로 바꿉니다. 변환은 내 컴퓨터에서 하고, 원고를 어디에도 올리지 않습니다.</p>
+        <p class="lead">소설 txt 원고의 권·장·회차 제목을 찾아 목차를 만들고, 표지와 글꼴을 담은 EPUB 파일로 바꿉니다. 원고 변환은 내 컴퓨터에서 하고, 원고를 어디에도 올리지 않습니다.</p>
+        <p class="ai-line">서점에서 받은 ACSM 파일로 책을 내려받을 수도 있습니다. 이때는 ByteBooks와 서점 서버에 접속합니다. <a href="#acsm">ACSM 받기</a></p>
         <p class="ai-line">Claude Code 같은 AI 에이전트에 말로 부탁해 변환을 맡길 수도 있습니다. <a href="#ai">AI로 쓰기</a></p>
         <div class="buttons">
           <a class="btn" href="https://github.com/leekh4232/mallang-text2epub/releases/latest/download/mallang-text2epub-macos-arm64.zip">macOS용 내려받기<small>Apple Silicon · zip</small></a>
@@ -288,7 +290,7 @@
 
     <div class="wrap hero-shot">
       <figure class="shot">
-        <img src="assets/screen-main.png" width="2400" height="1600" alt="말랑말랑 Text2Epub 창. 왼쪽에 표지, 오른쪽에 원고·저장할 EPUB·커버 이미지 경로가 있고, 위쪽에 「EPUB 을 만들었습니다」 안내가 떠 있다.">
+        <img src="assets/screen-main.png" width="2400" height="1600" alt="말랑말랑 Text2Epub 창. 맨 위에 「원고 변환」과 「ACSM 받기」 탭, 왼쪽에 표지, 오른쪽에 원고·저장할 EPUB·커버 이미지 경로가 있고, 위쪽에 「EPUB 을 만들었습니다」 안내가 떠 있다.">
       </figure>
     </div>
   </section>
@@ -357,6 +359,7 @@
         <div><dt>글꼴과 스타일</dt><dd>본문은 Noto Serif KR, 제목은 Pretendard, 영문은 Crimson 으로 짠 스타일과 글꼴을 책 안에 담습니다. 스타일시트와 글꼴은 다른 것으로 바꿀 수 있습니다.</dd></div>
         <div><dt>표지와 책 정보</dt><dd>표지 그림을 고르고 제목·작가·출판사·날짜·언어·소개·저작권·식별자를 적습니다. md 파일 앞머리(YAML)에 적어 둔 값은 자동으로 채웁니다.</dd></div>
         <div><dt>인코딩 판별</dt><dd>UTF-8, CP949(EUC-KR), UTF-16 으로 저장한 원고를 알아서 읽습니다.</dd></div>
+        <div><dt>ACSM 받기</dt><dd>서점에서 받은 ACSM 파일 여러 개를 한꺼번에 넣어 책을 내려받습니다. 받은 책에는 DRM이 그대로 걸려 있습니다. 자세한 내용은 <a href="#acsm">4장</a>에 있습니다.</dd></div>
         <div><dt>병합과 점검 도구</dt><dd>권마다 나뉜 txt 를 한 파일로 합치는 도구와, 완성한 EPUB 의 목차·표지·글꼴을 점검하는 도구가 함께 들어 있습니다.</dd></div>
         <div><dt>명령줄 실행</dt><dd>명령줄 인자로 원고와 표지를 넘기면 기본값으로 변환하고 결과를 JSON 파일로 남깁니다. 사용법은 <a href="https://github.com/leekh4232/mallang-text2epub#명령줄">README</a>에 있습니다.</dd></div>
       </dl>
@@ -367,7 +370,7 @@
     <div class="wrap">
       <p class="ch-no">3장</p>
       <h2 id="h-screens">화면</h2>
-      <p class="ch-lead">창 하나에 파일, 메타데이터, 변환 옵션, 스타일·글꼴, 기록 탭이 있습니다. 밝은 테마와 어두운 테마를 고를 수 있고, 기본은 시스템 설정을 따릅니다.</p>
+      <p class="ch-lead">맨 위의 탭으로 「원고 변환」과 「ACSM 받기」를 오갑니다. 「원고 변환」에는 파일, 메타데이터, 변환 옵션, 스타일·글꼴, 기록 탭이 있습니다. 밝은 테마와 어두운 테마를 고를 수 있고, 기본은 시스템 설정을 따릅니다.</p>
       <div class="pair">
         <figure>
           <div class="shot"><img src="assets/screen-meta.png" width="2400" height="1600" loading="lazy" alt="어두운 테마의 메타데이터 탭. 제목, 작가, 출판사, 날짜, 언어, 소개, 저작권, 식별자 입력 칸이 있다."></div>
@@ -381,11 +384,42 @@
     </div>
   </section>
 
-  <section class="ch" id="download" aria-labelledby="h-download">
+  <section class="ch" id="acsm" aria-labelledby="h-acsm">
     <div class="wrap">
       <p class="ch-no">4장</p>
+      <h2 id="h-acsm">ACSM 받기</h2>
+      <p class="ch-lead">ACSM 파일은 책이 아니라 책을 내려받는 데 쓰는 작은 표입니다. 「ACSM 받기」는 Adobe 프로그램 없이 이 표로 EPUB이나 PDF를 내려받습니다. 본인이 사거나 빌린 책에만 사용해 주세요.</p>
+      <figure style="margin:0">
+        <div class="shot"><img src="assets/screen-acsm.png" width="2400" height="1600" loading="lazy" alt="「ACSM 받기」 화면. 위에 등록한 계정, 가운데에 받을 책 세 권의 목록, 아래에 저장 폴더와 「내려받기 시작」 단추가 있다."></div>
+        <figcaption>「ACSM 받기」 화면. 책과 이메일은 예시입니다.</figcaption>
+      </figure>
+      <p class="note"><strong>받은 책에는 DRM(복사 방지 장치)이 그대로 걸려 있어 대부분의 리더에서 열리지 않습니다.</strong> 이 프로그램에는 DRM을 지우거나 푸는 기능이 없습니다.</p>
+
+      <h3 class="ai-sub">받는 순서</h3>
+      <ul class="plain-list">
+        <li><a href="https://dtsbytebooks.com/register">ByteBooks 계정</a> 준비. 계정 없이 등록도 가능</li>
+        <li>처음 한 번만 「등록하기」로 이 컴퓨터 등록</li>
+        <li>ACSM 파일을 창에 끌어다 놓기. 여러 개를 한꺼번에 추가 가능</li>
+        <li>저장 폴더를 확인하고 「내려받기 시작」 누르기</li>
+      </ul>
+
+      <h3 class="ai-sub">쓰기 전에 알아 둘 점</h3>
+      <ul class="plain-list">
+        <li><strong>계정 차단 위험:</strong> Adobe와 ByteBooks가 승인한 프로그램이 아니어서 계정이 차단될 가능성</li>
+        <li><strong>기기 수 제한:</strong> 계정마다 등록할 수 있는 기기 수에 제한</li>
+        <li><strong>계정 없이 등록할 때:</strong> 받은 책이 이 컴퓨터의 등록 자료에 묶이며, 자료가 없어지면 책을 다시 열기 불가</li>
+        <li><strong>인터넷 접속:</strong> 기기 등록과 내려받기를 위해 ByteBooks와 서점 서버에 접속. 「원고 변환」의 원고는 보내지 않음</li>
+        <li><strong>비밀번호:</strong> 등록할 때만 사용하고 저장이나 기록 없음</li>
+      </ul>
+      <p class="note plain">그림을 보며 따라 하려면 <a href="manual.html#acsm">사용법의 「ACSM 받기」</a>를 보세요.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="download" aria-labelledby="h-download">
+    <div class="wrap">
+      <p class="ch-no">5장</p>
       <h2 id="h-download">내려받기</h2>
-      <p class="ch-lead">무료이고 가입이나 설치 프로그램이 없습니다. 항상 최신 릴리스의 파일을 받습니다. 맥은 Homebrew, 윈도우는 Scoop으로 설치하는 방법을 권하며, 명령은 <a href="#install">5장</a>에 있습니다.</p>
+      <p class="ch-lead">무료이고 가입이나 설치 프로그램이 없습니다. 항상 최신 릴리스의 파일을 받습니다. 맥은 Homebrew, 윈도우는 Scoop으로 설치하는 방법을 권하며, 명령은 <a href="#install">6장</a>에 있습니다.</p>
       <div class="cards">
         <div class="card">
           <h3>macOS</h3>
@@ -408,13 +442,13 @@
       </div>
       <p class="note">내려받은 다음에는 <a href="manual.html">그림으로 따라 하는 사용법</a>을 보세요. 설치부터 첫 전자책 만들기까지 예제 파일로 연습할 수 있습니다. 프로그램 창 오른쪽 위의 「도움말」을 눌러도 열립니다.</p>
       <p class="note">변환에는 <a href="https://pandoc.org/">pandoc</a> 이 필요합니다. 컴퓨터에 없으면 프로그램이 알려 주고, 「자동 설치」를 누르면 pandoc 공식 배포판을 받아 둡니다. 관리자 권한은 필요 없습니다.</p>
-      <p class="note plain">본인이 권리를 가졌거나 변환이 허용된 원고에만 사용해 주세요.</p>
+      <p class="note plain">본인이 권리를 가졌거나 변환이 허용된 원고, 본인이 사거나 빌린 책에만 사용해 주세요.</p>
     </div>
   </section>
 
   <section class="ch" id="install" aria-labelledby="h-install">
     <div class="wrap">
-      <p class="ch-no">5장</p>
+      <p class="ch-no">6장</p>
       <h2 id="h-install">설치와 첫 실행</h2>
       <p class="ch-lead">말랑말랑 Text2Epub 는 유료 개발자 인증서로 서명하지 않았습니다. 그래서 처음 열 때 운영체제가 경고를 띄웁니다. 아래 방법으로 한 번만 넘기면 됩니다. 이 페이지의 방법으로 받은 파일에만 쓰세요.</p>
       <div class="cards steps">
@@ -462,7 +496,7 @@ scoop install hossam/mallang-text2epub</pre>
 
   <section class="ch" id="update" aria-labelledby="h-update">
     <div class="wrap">
-      <p class="ch-no">6장</p>
+      <p class="ch-no">7장</p>
       <h2 id="h-update">자동 업데이트</h2>
       <p class="ch-lead">새 버전이 나오면 프로그램이 알려 주고, 단추 하나로 바꿔 줍니다.</p>
       <div class="update">
@@ -484,7 +518,7 @@ scoop install hossam/mallang-text2epub</pre>
 
   <section class="ch" id="feedback" aria-labelledby="h-feedback">
     <div class="wrap">
-      <p class="ch-no">7장</p>
+      <p class="ch-no">8장</p>
       <h2 id="h-feedback">불편한 점 보내기</h2>
       <p class="ch-lead">창 오른쪽 위의 「불편한 점 보내기」에서 제목과 내용을 적어 보내면 GitHub 의 공개 이슈로 등록됩니다.</p>
       <p class="note" style="margin-top:0">제목과 내용, 보낸 GitHub 계정은 누구나 볼 수 있습니다. 함께 보내는 것은 앱 이름과 버전, 운영체제 이름과 버전뿐이고 원고는 붙이지 않습니다. 처음 보낼 때 하는 GitHub 로그인은 macOS 키체인이나 Windows 자격 증명 관리자에만 보관합니다.</p>
@@ -499,7 +533,8 @@ scoop install hossam/mallang-text2epub</pre>
     <div>
       <p>말랑말랑 Text2Epub 는 이광호가 만들어 MIT 라이선스로 공개합니다. 소스와 문제 제보는 <a href="https://github.com/leekh4232/mallang-text2epub">GitHub 저장소</a>에서 받습니다.</p>
       <p>책에 담는 글꼴 Noto Serif KR, Pretendard, Crimson 은 SIL Open Font License 1.1 을 따릅니다. 기본 스타일시트는 pandoc 의 epub.css 를 바탕으로 만들어 GPL-2.0-or-later 를 따릅니다. 변환은 pandoc(GPL)이 하고, 화면은 Qt for Python(LGPL-3.0)으로 만들었습니다. 자세한 내용은 <a href="https://github.com/leekh4232/mallang-text2epub#출처와-라이선스">README 의 출처와 라이선스</a>에 있습니다.</p>
-      <p>본인이 권리를 가졌거나 변환이 허용된 원고에만 사용해 주세요.</p>
+      <p>ACSM 받기는 libgourou(LGPL-3.0-or-later)와 Shelve(MIT)의 코드를 옮겨 고친 것이며, 암호 계산은 cryptography(Apache-2.0 또는 BSD-3-Clause)가 합니다.</p>
+      <p>본인이 권리를 가졌거나 변환이 허용된 원고, 본인이 사거나 빌린 책에만 사용해 주세요.</p>
     </div>
   </div>
 </footer>

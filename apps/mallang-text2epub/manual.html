@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>말랑말랑 Text2Epub 사용법</title>
-<meta name="description" content="말랑말랑 Text2Epub 설치부터 첫 전자책 만들기, 목차 고치기, 글꼴과 스타일 바꾸기까지 그림을 보며 따라 하는 사용법 매뉴얼. 예제 파일을 함께 드립니다.">
+<meta name="description" content="말랑말랑 Text2Epub 설치부터 첫 전자책 만들기, 목차 고치기, 글꼴과 스타일 바꾸기, ACSM 파일로 책 내려받기까지 그림을 보며 따라 하는 사용법 매뉴얼. 예제 파일을 함께 드립니다.">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="말랑말랑 Text2Epub 사용법">
 <meta property="og:description" content="설치부터 첫 전자책 만들기, 목차 고치기, 글꼴과 스타일 바꾸기까지 그림을 보며 따라 하는 사용법 매뉴얼.">
@@ -138,6 +138,7 @@
       <a href="manual.html" aria-current="page">사용법</a>
       <a class="opt" href="#install">설치</a>
       <a class="opt" href="#follow">따라 하기</a>
+      <a class="opt" href="#acsm">ACSM 받기</a>
       <a class="opt" href="#trouble">막힐 때</a>
       <a href="./#download">내려받기</a>
       <a class="opt" href="https://github.com/leekh4232/mallang-text2epub">GitHub</a>
@@ -148,7 +149,7 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">버전 0.2.9 기준 · macOS · Windows</p>
+      <p class="eyebrow">버전 0.3.0 기준 · macOS · Windows</p>
       <h1>그림으로 따라 하는 사용법</h1>
       <p class="lead">txt 원고 한 편이 표지와 목차를 갖춘 전자책이 될 때까지, 화면을 하나씩 보며 따라 합니다. 처음이라면 1장부터 차례로 읽어 주세요.</p>
       <a class="btn" href="examples/mallang-text2epub-example.zip" download>예제 파일 내려받기<small>실습에 쓰는 원고와 표지 · zip</small></a>
@@ -157,7 +158,8 @@
         <li><a href="#tour">2장 화면 둘러보기</a><span>번호로 보는 화면 이름과 하는 일</span></li>
         <li><a href="#follow">3장 따라 하기</a><span><a href="#ex1">첫 전자책</a> · <a href="#ex2">책 정보와 표지</a> · <a href="#ex3">목차 고치기</a> · <a href="#ex4">앞머리가 있는 원고</a> · <a href="#ex5">스타일 바꾸기</a> · <a href="#ex6">나뉜 원고 합치기</a></span></li>
         <li><a href="#features">4장 기능별 사용법</a><span>제목 형식, 메타데이터, 변환 옵션, 글꼴, 기록, 도구 메뉴, 업데이트, 불편한 점 보내기</span></li>
-        <li><a href="#trouble">5장 막힐 때</a><span>자주 생기는 문제와 해결 방법</span></li>
+        <li><a href="#acsm">5장 ACSM 받기</a><span><a href="#acsm-before">알아 둘 점</a> · <a href="#acsm-account">계정 준비</a> · <a href="#acsm-register">등록</a> · <a href="#acsm-get">내려받기</a> · <a href="#acsm-data">등록 자료</a></span></li>
+        <li><a href="#trouble">6장 막힐 때</a><span>자주 생기는 문제와 해결 방법</span></li>
       </ol>
     </div>
   </section>
@@ -172,7 +174,7 @@
       <ul>
         <li>Mac: Apple Silicon(M1 이후) 칩, macOS 14.4 이상</li>
         <li>Windows: Windows 10 또는 11, 64비트</li>
-        <li>인터넷 연결: 프로그램과 pandoc을 내려받을 때만 필요</li>
+        <li>인터넷 연결: 프로그램과 pandoc을 내려받을 때, ACSM 파일로 책을 받을 때 필요</li>
         <li><a href="examples/mallang-text2epub-example.zip" download>예제 파일</a>: 3장 실습용 원고와 표지</li>
       </ul>
       <p>인텔 칩이 든 Mac에서는 실행되지 않습니다. 화면 왼쪽 위 사과 메뉴의 「이 Mac에 관하여」에서 칩 이름을 볼 수 있습니다.</p>
@@ -237,11 +239,11 @@ scoop update mallang-text2epub</pre>
       <ol class="steps">
         <li><p>창 위쪽에 「pandoc 이 없어 변환할 수 없습니다」가 보이면 「자동 설치」를 누릅니다.</p>
           <p>관리자 권한은 필요 없습니다. pandoc 공식 배포판을 홈 폴더의 <code>.config/mallang-text2epub/bin</code>에 받습니다.</p>
-          <figure><a class="frame" href="assets/manual/pandoc-missing.webp"><img src="assets/manual/pandoc-missing.webp" width="480" height="140" loading="lazy" alt="창 위쪽 노란 안내 띠. 자동 설치, 설치 페이지 열기, 직접 지정, 다시 확인 단추가 있고 「자동 설치」에 테두리가 있다."></a><figcaption>pandoc이 없을 때의 안내 띠</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/pandoc-missing.webp"><img src="assets/manual/pandoc-missing.webp" width="480" height="199" loading="lazy" alt="창 위쪽 노란 안내 띠. 자동 설치, 설치 페이지 열기, 직접 지정, 다시 확인 단추가 있고 「자동 설치」에 테두리가 있다."></a><figcaption>pandoc이 없을 때의 안내 띠</figcaption></figure></li>
         <li><p>다 받을 때까지 기다립니다.</p>
-          <figure><a class="frame" href="assets/manual/pandoc-progress.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/pandoc-progress-m.webp" width="420" height="69"><img src="assets/manual/pandoc-progress.webp" width="1600" height="179" loading="lazy" alt="파란 안내 띠에 pandoc 최신판을 받는 중입니다, pandoc 3.15 받는 중 2% (1/47MB)라고 적혀 있고 진행 막대가 있다."></picture></a><figcaption>받는 중 화면. 숫자는 그때의 최신판에 따라 달라집니다.</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/pandoc-progress.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/pandoc-progress-m.webp" width="420" height="69"><img src="assets/manual/pandoc-progress.webp" width="1600" height="255" loading="lazy" alt="파란 안내 띠에 pandoc 최신판을 받는 중입니다, pandoc 3.15 받는 중 2% (1/47MB)라고 적혀 있고 진행 막대가 있다."></picture></a><figcaption>받는 중 화면. 숫자는 그때의 최신판에 따라 달라집니다.</figcaption></figure></li>
         <li><p>「pandoc 을 받았습니다」가 나오면 끝났습니다.</p><p>오른쪽 위 표시도 초록색으로 바뀝니다. 안내 띠는 「✕」를 눌러 닫습니다.</p>
-          <figure><a class="frame" href="assets/manual/pandoc-ready.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/pandoc-ready-m.webp" width="420" height="120"><img src="assets/manual/pandoc-ready.webp" width="1600" height="171" loading="lazy" alt="초록색 안내 띠에 pandoc 을 받았습니다라고 적혀 있고, 창 오른쪽 위에 초록색 글자로 pandoc 3.15라고 표시되어 있다."></picture></a><figcaption>준비가 끝난 화면</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/pandoc-ready.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/pandoc-ready-m.webp" width="420" height="120"><img src="assets/manual/pandoc-ready.webp" width="1600" height="247" loading="lazy" alt="초록색 안내 띠에 pandoc 을 받았습니다라고 적혀 있고, 창 오른쪽 위에 초록색 글자로 pandoc 3.15라고 표시되어 있다."></picture></a><figcaption>준비가 끝난 화면</figcaption></figure></li>
       </ol>
     </div>
   </section>
@@ -250,13 +252,14 @@ scoop update mallang-text2epub</pre>
     <div class="wrap body">
       <p class="ch-no">2장</p>
       <h2 id="h-tour">화면 둘러보기</h2>
-      <p class="ch-lead">창 하나에서 모든 일을 합니다. 왼쪽은 표지, 오른쪽은 설정, 아래쪽은 변환 단추입니다.</p>
-      <figure class="wide"><a class="frame" href="assets/manual/tour.webp"><img src="assets/manual/tour.webp" width="1600" height="1236" loading="lazy" alt="말랑말랑 Text2Epub 전체 화면. 1번부터 13번까지 번호가 붙어 있다. 번호별 설명은 그림 아래 목록에 있다."></a><figcaption>변환을 한 번 마친 화면</figcaption></figure>
+      <p class="ch-lead">맨 위의 탭으로 「원고 변환」과 「ACSM 받기」를 오갑니다. 「원고 변환」의 왼쪽은 표지, 오른쪽은 설정, 아래쪽은 변환 단추입니다. 「ACSM 받기」는 <a href="#acsm">5장</a>에서 설명합니다.</p>
+      <figure class="wide"><a class="frame" href="assets/manual/tour.webp"><img src="assets/manual/tour.webp" width="1600" height="1236" loading="lazy" alt="말랑말랑 Text2Epub 전체 화면. 1번부터 14번까지 번호가 붙어 있다. 번호별 설명은 그림 아래 목록에 있다."></a><figcaption>변환을 한 번 마친 화면</figcaption></figure>
       <ol class="parts">
         <li><strong>pandoc 표시</strong><span>변환에 쓰는 pandoc의 버전. 초록색이면 준비 완료, 빨간색이면 설치 필요</span></li>
         <li><strong>불편한 점 보내기</strong><span>의견을 GitHub 공개 이슈로 등록하는 창</span></li>
         <li><strong>도구</strong><span>업데이트 확인, 화면 테마, 배치 파일 등 덜 쓰는 기능의 메뉴</span></li>
         <li><strong>도움말</strong><span>이 사용법 페이지를 웹 브라우저로 열기(0.2.1부터)</span></li>
+        <li><strong>맨 위 탭</strong><span>「원고 변환」과 「ACSM 받기」 사이의 이동</span></li>
         <li><strong>결과 띠</strong><span>변환이 끝나면 나오는 안내. 파일 이름, 크기, 목차 항목 수와 바로 여는 단추</span></li>
         <li><strong>표지 미리보기</strong><span>책에 들어갈 표지 그림</span></li>
         <li><strong>커버 고르기</strong><span>표지 그림 선택. 옆의 「비우기」는 표지 빼기</span></li>
@@ -293,12 +296,12 @@ scoop update mallang-text2epub</pre>
           <figure><a class="frame" href="assets/manual/ex1-open.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex1-open-m.webp" width="400" height="216"><img src="assets/manual/ex1-open.webp" width="732" height="448" loading="lazy" alt="파일 선택 창. 1번 비 그친 책방.txt가 골라져 있고 2번 열기 단추에 테두리가 있다."></picture></a><figcaption>1 원고 파일, 2 「열기」</figcaption></figure></li>
         <li><p>빈칸이 저절로 채워졌는지 확인합니다.</p>
           <p>원고(1)를 고르면 저장할 위치(2)가 정해집니다. 원고와 같은 폴더에 <code>cover.png</code>나 <code>cover.jpg</code>가 있으면 표지(3, 4)로 자동으로 들어갑니다.</p>
-          <figure><a class="frame" href="assets/manual/ex1-picked.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex1-picked-m.webp" width="430" height="525"><img src="assets/manual/ex1-picked.webp" width="1600" height="862" loading="lazy" alt="원고, 저장할 EPUB, 커버 이미지 칸이 채워지고 왼쪽에 노란 우산이 그려진 표지가 보인다."></picture></a><figcaption>원고를 고른 뒤의 화면</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/ex1-picked.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex1-picked-m.webp" width="430" height="525"><img src="assets/manual/ex1-picked.webp" width="1600" height="920" loading="lazy" alt="원고, 저장할 EPUB, 커버 이미지 칸이 채워지고 왼쪽에 노란 우산이 그려진 표지가 보인다."></picture></a><figcaption>원고를 고른 뒤의 화면</figcaption></figure></li>
         <li><p>오른쪽 아래의 「변환 시작」을 누릅니다.</p>
           <figure><a class="frame" href="assets/manual/ex1-start.webp"><img src="assets/manual/ex1-start.webp" width="480" height="70" loading="lazy" alt="창 아래쪽 「변환 시작」 단추에 테두리가 있다."></a><figcaption>「변환 시작」의 위치</figcaption></figure></li>
         <li><p>초록색 띠에 「EPUB 을 만들었습니다」가 나오면 성공입니다.</p>
           <p>「목차 10항목 · 글꼴 4개」인지 확인합니다. 걸린 시간은 컴퓨터마다 다릅니다.</p>
-          <figure><a class="frame" href="assets/manual/ex1-done.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex1-done-m.webp" width="420" height="178"><img src="assets/manual/ex1-done.webp" width="1600" height="192" loading="lazy" alt="초록색 결과 띠. EPUB 을 만들었습니다 · 비 그친 책방.epub, 크기 7.9MB · 목차 10항목 · 글꼴 4개. 1번 EPUB 열기, 2번 폴더 열기 단추에 테두리가 있다."></picture></a><figcaption>1 바로 읽기, 2 저장된 폴더 보기</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/ex1-done.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex1-done-m.webp" width="420" height="178"><img src="assets/manual/ex1-done.webp" width="1600" height="268" loading="lazy" alt="초록색 결과 띠. EPUB 을 만들었습니다 · 비 그친 책방.epub, 크기 7.9MB · 목차 10항목 · 글꼴 4개. 1번 EPUB 열기, 2번 폴더 열기 단추에 테두리가 있다."></picture></a><figcaption>1 바로 읽기, 2 저장된 폴더 보기</figcaption></figure></li>
         <li><p>「폴더 열기」를 누르고 <code>비 그친 책방.epub</code>을 전자책 뷰어로 엽니다.</p>
           <p>「EPUB 열기」는 컴퓨터에 정해진 기본 뷰어로 바로 여는 단추입니다. Mac에서는 보통 「도서」 앱이 열리고 책이 서재에 추가됩니다. 열 프로그램이 없다면 무료 뷰어 <a href="https://thorium.edrlab.org/">Thorium Reader</a>를 설치해 보세요.</p></li>
       </ol>
@@ -354,7 +357,7 @@ scoop update mallang-text2epub</pre>
           <p>md에 제목과 작가가 적혀 있으면 저장 이름이 「제목ㅣ작가.epub」으로 정해집니다. 실습 2에서 만든 책은 그대로 남습니다. 표지는 같은 폴더의 <code>cover.png</code>로 돌아갑니다.</p>
           <figure><a class="frame" href="assets/manual/ex3-picked.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex3-picked-m.webp" width="490" height="180"><img src="assets/manual/ex3-picked.webp" width="690" height="180" loading="lazy" alt="1번 원고 칸은 비 그친 책방.md, 2번 저장할 EPUB 칸은 비 그친 책방ㅣ연습 작가.epub으로 되어 있다."></picture></a><figcaption>1 md 원고, 2 새 저장 이름</figcaption></figure></li>
         <li><p>「변환 시작」을 누릅니다.</p>
-          <figure><a class="frame" href="assets/manual/ex3-done.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex3-done-m.webp" width="420" height="178"><img src="assets/manual/ex3-done.webp" width="1600" height="192" loading="lazy" alt="초록색 결과 띠에 EPUB 을 만들었습니다 · 비 그친 책방ㅣ연습 작가.epub이라고 적혀 있다."></picture></a><figcaption>변환이 끝난 화면</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/ex3-done.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex3-done-m.webp" width="420" height="178"><img src="assets/manual/ex3-done.webp" width="1600" height="268" loading="lazy" alt="초록색 결과 띠에 EPUB 을 만들었습니다 · 비 그친 책방ㅣ연습 작가.epub이라고 적혀 있다."></picture></a><figcaption>변환이 끝난 화면</figcaption></figure></li>
       </ol>
       <h4>끝났을 때의 화면</h4>
       <p>차례와 본문의 장 제목이 함께 바뀌었습니다.</p>
@@ -439,7 +442,7 @@ rights: "사용법 연습용 예제"
           <pre class="out">산책 일기.md: 도서명 "산책 일기", 2수준(권·본편·에필로그) 2, 장 4, 회차 4, 깨진 줄 제거 0, 잔재 문구 제거 0, 연재 표시 줄 제거 0</pre></li>
         <li><p>프로그램 창에서 <code>산책 일기.md</code>를 열고 「변환 시작」을 누릅니다.</p>
           <p>「목차 6항목」이 나오면 성공입니다.</p>
-          <figure><a class="frame" href="assets/manual/ex6-done.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex6-done-m.webp" width="420" height="178"><img src="assets/manual/ex6-done.webp" width="1600" height="192" loading="lazy" alt="결과 띠에 EPUB 을 만들었습니다 · 산책 일기ㅣ연습 작가.epub, 목차 6항목이라고 적혀 있다."></picture></a><figcaption>합친 원고로 만든 전자책의 결과</figcaption></figure></li>
+          <figure><a class="frame" href="assets/manual/ex6-done.webp"><picture><source media="(max-width: 600px)" srcset="assets/manual/ex6-done-m.webp" width="420" height="178"><img src="assets/manual/ex6-done.webp" width="1600" height="268" loading="lazy" alt="결과 띠에 EPUB 을 만들었습니다 · 산책 일기ㅣ연습 작가.epub, 목차 6항목이라고 적혀 있다."></picture></a><figcaption>합친 원고로 만든 전자책의 결과</figcaption></figure></li>
         <li><p>완성한 전자책을 점검합니다.</p>
           <p><code>ㅣ</code>는 한글 모음 「ㅣ」입니다. 명령을 그대로 복사해 쓰면 틀리지 않습니다.</p>
           <pre>"/Applications/말랑말랑 Text2Epub.app/Contents/MacOS/mallang-text2epub" check_epub "산책 일기ㅣ연습 작가.epub" --title "산책 일기" --author "연습 작가" --toc 6</pre>
@@ -490,6 +493,7 @@ notepad 결과.txt</pre>
           <tr><th scope="row">css</th><td>직접 고른 CSS</td></tr>
           <tr><th scope="row">otf, ttf, woff, woff2</th><td>담을 글꼴</td></tr>
           <tr><th scope="row">bat, cmd</th><td>배치 파일 불러오기</td></tr>
+          <tr><th scope="row">acsm</th><td>「ACSM 받기」의 받을 책 목록</td></tr>
         </tbody>
       </table>
 
@@ -582,9 +586,60 @@ notepad 결과.txt</pre>
     </div>
   </section>
 
-  <section class="ch" id="trouble" aria-labelledby="h-trouble">
+  <section class="ch" id="acsm" aria-labelledby="h-acsm">
     <div class="wrap body">
       <p class="ch-no">5장</p>
+      <h2 id="h-acsm">ACSM 받기</h2>
+      <p class="ch-lead">ACSM 파일은 책이 아니라 책을 내려받는 데 쓰는 작은 표입니다. 전자책 서점이나 도서관에서 이 파일을 받았다면, Adobe 프로그램 없이 EPUB이나 PDF를 내려받을 수 있습니다.</p>
+
+      <h3 id="acsm-before">받기 전에 알아 둘 점</h3>
+      <p class="note"><strong>받은 책에는 DRM(복사 방지 장치)이 그대로 걸려 있어 대부분의 리더에서 열리지 않습니다.</strong> 이 프로그램에는 DRM을 지우거나 푸는 기능이 없습니다. 본인이 사거나 빌린 책에만 사용해 주세요.</p>
+      <ul>
+        <li><strong>계정 차단 위험:</strong> Adobe와 ByteBooks가 승인한 프로그램이 아니어서 계정이 차단될 가능성</li>
+        <li><strong>기기 수 제한:</strong> 계정마다 등록할 수 있는 기기 수에 제한</li>
+        <li><strong>인터넷 접속:</strong> 기기 등록과 내려받기를 위해 ByteBooks와 서점 서버에 접속. 「원고 변환」의 원고는 보내지 않음</li>
+      </ul>
+
+      <h3 id="acsm-account">ByteBooks 계정 준비</h3>
+      <p>ByteBooks는 2026년에 Adobe에서 이 서비스를 넘겨받은 곳입니다. 계정으로 등록하려면 먼저 계정을 준비합니다.</p>
+      <ul>
+        <li>계정이 없을 때: <a href="https://dtsbytebooks.com/register">ByteBooks 가입 페이지</a>에서 만들기</li>
+        <li>Adobe ID를 쓰던 이메일일 때: <a href="https://dtsbytebooks.com/transition-help">계정 옮기기 안내</a>에서 「Already have an Adobe ID account」를 골라 ByteBooks 비밀번호 정하기</li>
+      </ul>
+      <p>Adobe 비밀번호로는 등록할 수 없습니다.</p>
+
+      <h3 id="acsm-register">이 컴퓨터 등록</h3>
+      <p>처음 한 번만 합니다.</p>
+      <ol class="steps">
+        <li><p>맨 위의 「ACSM 받기」(1)를 누르고 「등록하기」(2)를 누릅니다.</p>
+          <figure><a class="frame" href="assets/manual/acsm-start.webp"><img src="assets/manual/acsm-start.webp" width="1600" height="1173" loading="lazy" alt="ACSM 받기 화면. 1번 맨 위의 탭과 2번 「등록하기」 단추에 테두리가 있고, 가운데에 ACSM 파일을 여기에 끌어다 놓으세요라고 적혀 있다."></a><figcaption>1 맨 위의 탭, 2 「등록하기」</figcaption></figure></li>
+        <li><p>ByteBooks 계정의 이메일과 비밀번호(1)를 적고 「등록」(2)을 누릅니다.</p>
+          <p>비밀번호는 등록할 때만 쓰고 저장하지 않습니다.</p>
+          <figure><a class="frame" href="assets/manual/acsm-register.webp"><img src="assets/manual/acsm-register.webp" width="470" height="436" loading="lazy" alt="기기 등록 창. 1번 이메일과 비밀번호 칸, 2번 「등록」 단추에 테두리가 있다. 아래쪽에 계정 없이 등록하는 항목과 계정이 차단될 수 있다는 안내가 있다."></a><figcaption>1 이메일과 비밀번호, 2 「등록」. 이메일은 예시입니다.</figcaption></figure></li>
+        <li><p>「ByteBooks 계정으로 등록됨」이 보이면 끝났습니다.</p></li>
+      </ol>
+      <p class="note"><strong>「계정 없이 등록」을 고르면 받은 책이 이 컴퓨터의 등록 자료에 묶입니다.</strong> 컴퓨터를 바꾸거나 초기화해 이 자료가 없어지면 받은 책을 다시 열 수 없습니다.</p>
+
+      <h3 id="acsm-get">책 내려받기</h3>
+      <ol class="steps">
+        <li><p>ACSM 파일을 창에 끌어다 놓거나 「파일 추가」(1)로 고릅니다.</p>
+          <p>여러 개를 한꺼번에 넣을 수 있고, 넣은 책은 목록(2)에 나옵니다.</p></li>
+        <li><p>저장 폴더(3)를 확인하고 「내려받기 시작」(4)을 누릅니다.</p>
+          <p>폴더를 정하지 않으면 ACSM 파일과 같은 폴더에 저장합니다. 같은 이름의 파일이 있으면 덮어쓰지 않고 이름에 번호를 붙입니다.</p>
+          <figure><a class="frame" href="assets/manual/acsm-list.webp"><img src="assets/manual/acsm-list.webp" width="1600" height="1173" loading="lazy" alt="받을 책 세 권이 목록에 있다. 1번 「파일 추가」, 2번 책 목록, 3번 저장 폴더, 4번 「내려받기 시작」에 테두리가 있다."></a><figcaption>1 「파일 추가」, 2 받을 책, 3 저장 폴더, 4 「내려받기 시작」</figcaption></figure></li>
+        <li><p>위쪽 띠(1)에서 결과를 확인합니다.</p>
+          <p>한 권이 실패해도 나머지는 계속 받습니다. 못 받은 책은 목록에서 까닭을 확인하고 「실패한 1권 다시 받기」(2)를 누릅니다.</p>
+          <figure><a class="frame" href="assets/manual/acsm-done.webp"><img src="assets/manual/acsm-done.webp" width="1600" height="1173" loading="lazy" alt="2권을 받았습니다, 1권은 받지 못했습니다라는 안내 띠에 1번, 「실패한 1권 다시 받기」 단추에 2번 테두리가 있다. 목록에는 책마다 받음 또는 받지 못함과 까닭이 적혀 있다."></a><figcaption>1 결과 띠, 2 「실패한 1권 다시 받기」. 책은 예시입니다.</figcaption></figure></li>
+      </ol>
+
+      <h3 id="acsm-data">등록 자료 보관</h3>
+      <p>등록 자료는 홈 폴더의 <code>.config/mallang-text2epub/acsm</code>에만 둡니다. 계정 이메일과 이 컴퓨터의 열쇠가 들어 있으니 다른 사람에게 보내지 마세요. 「계정 바꾸기」로 다시 등록하면 앞의 자료는 같은 폴더에 날짜를 붙여 남깁니다.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="trouble" aria-labelledby="h-trouble">
+    <div class="wrap body">
+      <p class="ch-no">6장</p>
       <h2 id="h-trouble">막힐 때</h2>
       <p class="ch-lead">자주 생기는 문제를 모았습니다. 여기에 없으면 「기록」 탭의 빨간 글을 먼저 확인해 주세요. 프로그램 창 오른쪽 위의 「도움말」을 누르면 언제든 이 페이지가 열립니다.</p>
 
@@ -630,6 +685,10 @@ notepad 결과.txt</pre>
           <tr><th scope="row">원고 글자가 깨짐</th><td>원고를 메모장이나 텍스트 편집기에서 UTF-8로 다시 저장</td></tr>
           <tr><th scope="row">바꾼 내용이 뷰어에 보이지 않음</th><td>뷰어의 서재에서 예전 책을 지우고 새 파일 열기</td></tr>
           <tr><th scope="row">프로그램을 두 번 켰는데 창이 하나뿐임</th><td>정상 동작. 창은 한 번에 하나만 열리고, 이미 열린 창이 앞으로 나옴</td></tr>
+          <tr><th scope="row">ByteBooks 비밀번호를 먼저 정해야 한다며 등록되지 않음</th><td>Adobe ID를 쓰던 이메일에서 생기는 문제. <a href="#acsm-account">ByteBooks 계정 준비</a>대로 비밀번호를 정한 뒤 그 비밀번호로 등록</td></tr>
+          <tr><th scope="row">등록할 수 있는 기기 수를 넘었다고 나옴</th><td>계정마다 정해진 기기 수를 모두 쓴 상태. ByteBooks에 문의하거나 다른 계정으로 등록</td></tr>
+          <tr><th scope="row">ACSM 파일의 기간이 지났다고 나옴</th><td>책을 산 곳에서 ACSM 파일을 새로 받기</td></tr>
+          <tr><th scope="row">ACSM으로 받은 책이 리더에서 열리지 않음</th><td>DRM이 그대로 걸려 있어 대부분의 리더에서 나오는 정상 동작</td></tr>
           <tr><th scope="row">자동 업데이트가 되지 않음</th><td>Mac은 앱을 「응용 프로그램」 폴더로 옮기고 다시 열기. Windows는 파일을 바꿀 수 있는 폴더에 두기. 직접 받아 쓰던 0.2.7까지의 버전은 <a href="./#download">소개 페이지</a>에서 새 파일을 받고 이전 파일 지우기. 설정은 그대로 이어짐</td></tr>
         </tbody>
       </table>
@@ -639,7 +698,7 @@ notepad 결과.txt</pre>
 
       <h3>더 물어볼 곳</h3>
       <p><a href="https://github.com/leekh4232/mallang-text2epub/issues">GitHub 이슈</a>에서 같은 문제가 있는지 찾아보거나, 프로그램의 「불편한 점 보내기」로 알려 주세요. 명령줄 인자 전체 목록은 <a href="https://github.com/leekh4232/mallang-text2epub#명령줄">README의 명령줄</a>에 있습니다.</p>
-      <p class="note plain">본인이 권리를 가졌거나 변환이 허용된 원고에만 사용해 주세요.</p>
+      <p class="note plain">본인이 권리를 가졌거나 변환이 허용된 원고, 본인이 사거나 빌린 책에만 사용해 주세요.</p>
     </div>
   </section>
 </main>
